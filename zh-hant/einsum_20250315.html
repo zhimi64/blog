@@ -943,41 +943,69 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 
-<div id="lang-switch-bar">
-    <a href="/einsum_20250315.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+
+<div class="lang-switch" role="group" aria-label="语言 / 語言">
+    
+        
+            <a class="lang-switch__item" href="/einsum_20250315.html"
+               hreflang="zh-Hans" title="切换到简体">简体</a>
+        
+    
+        
+            <span class="lang-switch__item is-active" aria-current="true"
+                  title="繁體">繁體</span>
+        
+    
 </div>
 <style>
-#lang-switch-bar {
+.lang-switch {
     position: fixed;
-    bottom: 28px;
-    right: 28px;
+    right: 24px;
+    bottom: 24px;
     z-index: 9999;
-}
-#lang-switch-link {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    background: #2980b9;
-    color: #fff;
-    font-size: 13px;
+    display: inline-flex;
+    padding: 4px;
+    gap: 2px;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 999px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-size: 14px;
     font-weight: 600;
-    text-decoration: none;
-    letter-spacing: 0.5px;
-    box-shadow: 0 2px 8px rgba(41,128,185,0.35);
-    transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+    line-height: 1;
     user-select: none;
 }
-#lang-switch-link:hover {
-    background: #1DAEDF;
-    box-shadow: 0 3px 12px rgba(29,174,223,0.45);
-    transform: scale(1.08);
+.lang-switch__item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    padding: 8px 12px;
+    border-radius: 999px;
+    color: #5a6b7b;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.18s ease, color 0.18s ease;
+}
+.lang-switch__item:hover {
+    background: rgba(41, 128, 185, 0.10);
+    color: #2980b9;
     text-decoration: none;
 }
+.lang-switch__item.is-active {
+    background: #2980b9;
+    color: #fff;
+    cursor: default;
+    box-shadow: 0 2px 6px rgba(41, 128, 185, 0.35);
+}
+@media (max-width: 600px) {
+    .lang-switch { right: 14px; bottom: 14px; }
+    .lang-switch__item { min-width: 40px; padding: 7px 9px; font-size: 13px; }
+}
 </style>
-
 
 
 </body>

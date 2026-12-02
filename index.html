@@ -210,9 +210,6 @@
     
     <p>這裡是我記錄和分享學習經驗的小角落。歡迎光顧(*￣︶￣)</p>
     
-        <p><a href="/zh-hant/index.html" title="切换简繁">简/繁</a></p>
-    
-    
         <ol class="posts">
             <h2 class="latest">Latest Posts</h2>
             
@@ -571,6 +568,71 @@
     </script>
 
 
+
+
+
+<div class="lang-switch" role="group" aria-label="语言 / 語言">
+    
+        
+            <span class="lang-switch__item is-active" aria-current="true"
+                  title="简体">简体</span>
+        
+    
+        
+            <a class="lang-switch__item" href="/zh-hant/index.html"
+               hreflang="zh-Hant" title="切换到繁體">繁體</a>
+        
+    
+</div>
+<style>
+.lang-switch {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 9999;
+    display: inline-flex;
+    padding: 4px;
+    gap: 2px;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 999px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    user-select: none;
+}
+.lang-switch__item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    padding: 8px 12px;
+    border-radius: 999px;
+    color: #5a6b7b;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.18s ease, color 0.18s ease;
+}
+.lang-switch__item:hover {
+    background: rgba(41, 128, 185, 0.10);
+    color: #2980b9;
+    text-decoration: none;
+}
+.lang-switch__item.is-active {
+    background: #2980b9;
+    color: #fff;
+    cursor: default;
+    box-shadow: 0 2px 6px rgba(41, 128, 185, 0.35);
+}
+@media (max-width: 600px) {
+    .lang-switch { right: 14px; bottom: 14px; }
+    .lang-switch__item { min-width: 40px; padding: 7px 9px; font-size: 13px; }
+}
+</style>
 
 
 </body>
