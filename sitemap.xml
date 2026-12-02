@@ -261,4 +261,924 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/least_squares_20220104.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/least_squares_20220104.html"/>
 </url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/diffusion-model.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/diffusion-model.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/diffusion-model.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/diffusion-model.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/diffusion-model.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/diffusion-model.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/variational-autoencoder.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/variational-autoencoder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/variational-autoencoder.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/variational-autoencoder.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/variational-autoencoder.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/variational-autoencoder.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/generative-model.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/generative-model.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/generative-model.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/generative-model.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/generative-model.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/generative-model.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ddpm.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ddpm.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ddpm.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ddpm.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ddpm.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ddpm.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ddim.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ddim.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ddim.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ddim.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ddim.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ddim.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/sheng-cheng-shi-mo-xing.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/sheng-cheng-shi-mo-xing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/sheng-cheng-shi-mo-xing.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/sheng-cheng-shi-mo-xing.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/sheng-cheng-shi-mo-xing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/sheng-cheng-shi-mo-xing.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/kuo-san-mo-xing.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/kuo-san-mo-xing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/kuo-san-mo-xing.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/kuo-san-mo-xing.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/kuo-san-mo-xing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/kuo-san-mo-xing.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/score-based-generation-model.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/score-based-generation-model.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/score-based-generation-model.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/score-based-generation-model.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/score-based-generation-model.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/score-based-generation-model.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/vae.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/vae.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/vae.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/vae.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/vae.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/vae.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/variational-diffusion-model.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/variational-diffusion-model.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/variational-diffusion-model.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/variational-diffusion-model.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/variational-diffusion-model.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/variational-diffusion-model.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/torch.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/torch.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/torch.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/torch.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/torch.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/torch.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/einsum.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/einsum.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/einsum.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/einsum.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/einsum.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/einsum.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/lean.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/lean.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/lean.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/lean.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/lean.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/lean.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/lean-4.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/lean-4.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/lean-4.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/lean-4.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/lean-4.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/lean-4.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/yi-jie-luo-ji.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/yi-jie-luo-ji.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/yi-jie-luo-ji.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/yi-jie-luo-ji.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/yi-jie-luo-ji.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/yi-jie-luo-ji.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ding-li-zheng-ming.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ding-li-zheng-ming.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ding-li-zheng-ming.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ding-li-zheng-ming.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ding-li-zheng-ming.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ding-li-zheng-ming.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/xing-shi-hua-yan-zheng.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/xing-shi-hua-yan-zheng.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/xing-shi-hua-yan-zheng.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/xing-shi-hua-yan-zheng.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/xing-shi-hua-yan-zheng.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/xing-shi-hua-yan-zheng.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/transformer.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/transformer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/transformer.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/transformer.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/transformer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/transformer.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/linear-transformer.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/linear-transformer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/linear-transformer.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/linear-transformer.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/linear-transformer.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/linear-transformer.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/xian-xing-zhu-yi-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/xian-xing-zhu-yi-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/xian-xing-zhu-yi-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/xian-xing-zhu-yi-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/xian-xing-zhu-yi-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/xian-xing-zhu-yi-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/rnn.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/rnn.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/rnn.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/rnn.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/rnn.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/rnn.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/shen-du-xue-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/shen-du-xue-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/shen-du-xue-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/shen-du-xue-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/shen-du-xue-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/shen-du-xue-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/zi-dong-zheng-ming-qi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zi-dong-zheng-ming-qi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zi-dong-zheng-ming-qi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/zi-dong-zheng-ming-qi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zi-dong-zheng-ming-qi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zi-dong-zheng-ming-qi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/shu-xue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/shu-xue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/shu-xue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/shu-xue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/shu-xue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/shu-xue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ming-ti-luo-ji.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ming-ti-luo-ji.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ming-ti-luo-ji.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ming-ti-luo-ji.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ming-ti-luo-ji.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ming-ti-luo-ji.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/duan-kou-ying-she.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/duan-kou-ying-she.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/duan-kou-ying-she.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/duan-kou-ying-she.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/duan-kou-ying-she.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/duan-kou-ying-she.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ssh.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ssh.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ssh.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ssh.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ssh.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ssh.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/iptables.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/iptables.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/iptables.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/iptables.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/iptables.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/iptables.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/netsh.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/netsh.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/netsh.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/netsh.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/netsh.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/netsh.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/linux.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/linux.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/linux.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/linux.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/linux.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/linux.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/windows.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/windows.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/windows.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/windows.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/windows.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/windows.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/fan-xiang-dai-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/fan-xiang-dai-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/fan-xiang-dai-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/fan-xiang-dai-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/fan-xiang-dai-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/fan-xiang-dai-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ji-qi-xue-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ji-qi-xue-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ji-qi-xue-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ji-qi-xue-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ji-qi-xue-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ji-qi-xue-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ren-gong-zhi-neng.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ren-gong-zhi-neng.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ren-gong-zhi-neng.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ren-gong-zhi-neng.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ren-gong-zhi-neng.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ren-gong-zhi-neng.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/sutton.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/sutton.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/sutton.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/sutton.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/sutton.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/sutton.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/bitter-lesson.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/bitter-lesson.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/bitter-lesson.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/bitter-lesson.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/bitter-lesson.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/bitter-lesson.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/gui-mo-ding-lu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/gui-mo-ding-lu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/gui-mo-ding-lu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/gui-mo-ding-lu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/gui-mo-ding-lu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/gui-mo-ding-lu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/llm.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/llm.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/llm.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/llm.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/llm.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/llm.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/da-mo-xing.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/da-mo-xing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/da-mo-xing.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/da-mo-xing.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/da-mo-xing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/da-mo-xing.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/beam-search.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/beam-search.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/beam-search.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/beam-search.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/beam-search.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/beam-search.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/shu-ju-wa-jue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/shu-ju-wa-jue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/shu-ju-wa-jue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/shu-ju-wa-jue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/shu-ju-wa-jue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/shu-ju-wa-jue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ju-bu-min-gan-ha-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ju-bu-min-gan-ha-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ju-bu-min-gan-ha-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ju-bu-min-gan-ha-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ju-bu-min-gan-ha-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ju-bu-min-gan-ha-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/lsh.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/lsh.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/lsh.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/lsh.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/lsh.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/lsh.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/minhash.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/minhash.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/minhash.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/minhash.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/minhash.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/minhash.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/wen-ben-qu-zhong.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/wen-ben-qu-zhong.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/wen-ben-qu-zhong.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/wen-ben-qu-zhong.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/wen-ben-qu-zhong.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/wen-ben-qu-zhong.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/duo-ceng-gan-zhi-ji.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/duo-ceng-gan-zhi-ji.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/duo-ceng-gan-zhi-ji.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/duo-ceng-gan-zhi-ji.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/duo-ceng-gan-zhi-ji.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/duo-ceng-gan-zhi-ji.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ti-du-fan-xiang-chuan-bo.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ti-du-fan-xiang-chuan-bo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ti-du-fan-xiang-chuan-bo.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ti-du-fan-xiang-chuan-bo.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ti-du-fan-xiang-chuan-bo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ti-du-fan-xiang-chuan-bo.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ti-du-xia-jiang.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ti-du-xia-jiang.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ti-du-xia-jiang.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ti-du-xia-jiang.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ti-du-xia-jiang.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ti-du-xia-jiang.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/you-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/you-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/you-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/you-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/you-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/you-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/you-xi-wang.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/you-xi-wang.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/you-xi-wang.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/you-xi-wang.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/you-xi-wang.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/you-xi-wang.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/masterduel.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/masterduel.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/masterduel.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/masterduel.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/masterduel.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/masterduel.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/batch-normalization.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/batch-normalization.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/batch-normalization.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/batch-normalization.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/batch-normalization.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/batch-normalization.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/layer-normalization.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/layer-normalization.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/layer-normalization.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/layer-normalization.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/layer-normalization.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/layer-normalization.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/gui-yi-hua-fang-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/gui-yi-hua-fang-fa.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/gui-yi-hua-fang-fa.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/gui-yi-hua-fang-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/gui-yi-hua-fang-fa.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/gui-yi-hua-fang-fa.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/zi-ran-yu-yan-chu-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zi-ran-yu-yan-chu-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zi-ran-yu-yan-chu-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/zi-ran-yu-yan-chu-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zi-ran-yu-yan-chu-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zi-ran-yu-yan-chu-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/ji-suan-ji-shi-jue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ji-suan-ji-shi-jue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ji-suan-ji-shi-jue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/ji-suan-ji-shi-jue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/ji-suan-ji-shi-jue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/ji-suan-ji-shi-jue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/zhu-yi-li-ji-zhi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zhu-yi-li-ji-zhi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zhu-yi-li-ji-zhi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/zhu-yi-li-ji-zhi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zhu-yi-li-ji-zhi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zhu-yi-li-ji-zhi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/duo-tou-zhu-yi-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/duo-tou-zhu-yi-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/duo-tou-zhu-yi-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/duo-tou-zhu-yi-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/duo-tou-zhu-yi-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/duo-tou-zhu-yi-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/multi-head-attention.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/multi-head-attention.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/multi-head-attention.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/multi-head-attention.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/multi-head-attention.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/multi-head-attention.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/tu-xiang-chu-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/tu-xiang-chu-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/tu-xiang-chu-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/tu-xiang-chu-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/tu-xiang-chu-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/tu-xiang-chu-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/dao-xiang-lu-bo.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/dao-xiang-lu-bo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/dao-xiang-lu-bo.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/dao-xiang-lu-bo.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/dao-xiang-lu-bo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/dao-xiang-lu-bo.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/tu-xiang-lu-bo.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/tu-xiang-lu-bo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/tu-xiang-lu-bo.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/tu-xiang-lu-bo.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/tu-xiang-lu-bo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/tu-xiang-lu-bo.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/zi-dong-kong-zhi-yuan-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zi-dong-kong-zhi-yuan-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zi-dong-kong-zhi-yuan-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/zi-dong-kong-zhi-yuan-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zi-dong-kong-zhi-yuan-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zi-dong-kong-zhi-yuan-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/pid.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/pid.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/pid.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/pid.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/pid.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/pid.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/yin-lu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/yin-lu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/yin-lu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/yin-lu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/yin-lu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/yin-lu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/le-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/le-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/le-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/le-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/le-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/le-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/wu-du-xiang-sheng-lu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/wu-du-xiang-sheng-lu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/wu-du-xiang-sheng-lu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/wu-du-xiang-sheng-lu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/wu-du-xiang-sheng-lu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/wu-du-xiang-sheng-lu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/shi-er-ping-jun-lu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/shi-er-ping-jun-lu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/shi-er-ping-jun-lu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/shi-er-ping-jun-lu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/shi-er-ping-jun-lu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/shi-er-ping-jun-lu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/yin-le.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/yin-le.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/yin-le.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/yin-le.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/yin-le.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/yin-le.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/qian-jing-fen-ge.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/qian-jing-fen-ge.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/qian-jing-fen-ge.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/qian-jing-fen-ge.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/qian-jing-fen-ge.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/qian-jing-fen-ge.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/bei-jing-fen-ge.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/bei-jing-fen-ge.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/bei-jing-fen-ge.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/bei-jing-fen-ge.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/bei-jing-fen-ge.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/bei-jing-fen-ge.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/yun-dong-jian-ce.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/yun-dong-jian-ce.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/yun-dong-jian-ce.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/yun-dong-jian-ce.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/yun-dong-jian-ce.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/yun-dong-jian-ce.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/bei-jing-jian-mo.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/bei-jing-jian-mo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/bei-jing-jian-mo.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/bei-jing-jian-mo.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/bei-jing-jian-mo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/bei-jing-jian-mo.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/vibe.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/vibe.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/vibe.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/vibe.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/vibe.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/vibe.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/zui-xiao-er-cheng-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zui-xiao-er-cheng-fa.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zui-xiao-er-cheng-fa.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/zui-xiao-er-cheng-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zui-xiao-er-cheng-fa.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zui-xiao-er-cheng-fa.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/xian-xing-dai-shu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/xian-xing-dai-shu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/xian-xing-dai-shu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/xian-xing-dai-shu.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/xian-xing-dai-shu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/xian-xing-dai-shu.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/zhi-xian-ni-he.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zhi-xian-ni-he.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zhi-xian-ni-he.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/zhi-xian-ni-he.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/zhi-xian-ni-he.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/zhi-xian-ni-he.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tag/svd.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/svd.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/svd.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tag/svd.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tag/svd.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tag/svd.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/suan-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/suan-fa.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/suan-fa.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/suan-fa.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/suan-fa.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/suan-fa.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/yin-le.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/yin-le.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/yin-le.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/yin-le.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/yin-le.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/yin-le.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/ji-suan-ji-shi-jue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/ji-suan-ji-shi-jue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/ji-suan-ji-shi-jue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/ji-suan-ji-shi-jue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/ji-suan-ji-shi-jue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/ji-suan-ji-shi-jue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/shu-xue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/shu-xue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/shu-xue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/shu-xue.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/shu-xue.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/shu-xue.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/lean-4.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/lean-4.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/lean-4.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/lean-4.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/lean-4.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/lean-4.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/gong-ju.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/gong-ju.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/gong-ju.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/gong-ju.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/gong-ju.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/gong-ju.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/zi-ran-yu-yan-chu-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/zi-ran-yu-yan-chu-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/zi-ran-yu-yan-chu-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/zi-ran-yu-yan-chu-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/zi-ran-yu-yan-chu-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/zi-ran-yu-yan-chu-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/qiu-zhi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/qiu-zhi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/qiu-zhi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/qiu-zhi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/qiu-zhi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/qiu-zhi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/shen-du-xue-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/shen-du-xue-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/shen-du-xue-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/shen-du-xue-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/shen-du-xue-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/shen-du-xue-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/you-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/you-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/you-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/you-xi.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/you-xi.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/you-xi.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/zi-dong-kong-zhi-yuan-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/zi-dong-kong-zhi-yuan-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/zi-dong-kong-zhi-yuan-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/zi-dong-kong-zhi-yuan-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/zi-dong-kong-zhi-yuan-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/zi-dong-kong-zhi-yuan-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/category/le-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/le-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/le-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/category/le-li.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/category/le-li.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/category/le-li.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/tags.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tags.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tags.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/tags.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/tags.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/tags.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/categories.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/categories.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/categories.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/categories.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/categories.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/categories.html"/>
+</url>
 </urlset>
