@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/ddpm_ddim_20250824.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/ddpm_ddim_20250824.html">
+        
         <!-- Site Meta Data -->
-        <title>從DDPM到DDIM：一些擴散模型的必學基礎</title>
+        <title>从DDPM到DDIM：一些扩散模型的必学基础</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././ddpm_ddim_20250824.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 從DDPM到DDIM：一些擴散模型的必學基礎">
+    <meta name="twitter:url" content="/ddpm_ddim_20250824.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 从DDPM到DDIM：一些扩散模型的必学基础">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 從DDPM到DDIM：一些擴散模型的必學基礎"/>
+    <meta property="og:title" content="執迷的博客 ~ 从DDPM到DDIM：一些扩散模型的必学基础"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././ddpm_ddim_20250824.html" rel="bookmark"
-                                                  title="Permalink to 從DDPM到DDIM：一些擴散模型的必學基礎">從DDPM到DDIM：一些擴散模型的必學基礎</a></h2>
+            <h2 class="post_title post_detail"><a href="/ddpm_ddim_20250824.html" rel="bookmark"
+                                                  title="Permalink to 从DDPM到DDIM：一些扩散模型的必学基础">从DDPM到DDIM：一些扩散模型的必学基础</a></h2>
             
     
             <p>
@@ -260,35 +270,35 @@
 </div>
 <section class="level2" id="前言">
 <h2 class="anchored" data-anchor-id="前言">前言</h2>
-<p>想寫篇文章回顧兩個重要工作。一個是DDPM<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>，另一個是DDIM<span class="citation" data-cites="song2020denoising"><sup>[<a href="#ref-song2020denoising" role="doc-biblioref">2</a>]</sup></span>.</p>
-<p>DDPM<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>展現了擴散模型的強大生成能力，圖像質量可與當時主流GAN媲美。它逐步將圖像轉化為噪聲，再訓練神經網絡學習逆向去噪過程。</p>
-<p>DDPM原本需要上千步迭代生成圖像，效率低。後續提出的DDIM<span class="citation" data-cites="song2020denoising"><sup>[<a href="#ref-song2020denoising" role="doc-biblioref">2</a>]</sup></span>證明了推理步數可以壓縮，提升了實用性。</p>
-<p>本文會梳理從DDPM到DDIM的關鍵推導過程，統一兩篇文章的數學符號，讓推理過程更加清晰容易理解。</p>
-<p>講故事的順序是：</p>
+<p>想写篇文章回顾两个重要工作。一个是DDPM<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>，另一个是DDIM<span class="citation" data-cites="song2020denoising"><sup>[<a href="#ref-song2020denoising" role="doc-biblioref">2</a>]</sup></span>.</p>
+<p>DDPM<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>展现了扩散模型的强大生成能力，图像质量可与当时主流GAN媲美。它逐步将图像转化为噪声，再训练神经网络学习逆向去噪过程。</p>
+<p>DDPM原本需要上千步迭代生成图像，效率低。后续提出的DDIM<span class="citation" data-cites="song2020denoising"><sup>[<a href="#ref-song2020denoising" role="doc-biblioref">2</a>]</sup></span>证明了推理步数可以压缩，提升了实用性。</p>
+<p>本文会梳理从DDPM到DDIM的关键推导过程，统一两篇文章的数学符号，让推理过程更加清晰容易理解。</p>
+<p>讲故事的顺序是：</p>
 <ol type="1">
-<li>先介紹樣本的前向過程，說明樣本是如何擴散變成噪聲的。</li>
-<li>然後介紹反向過程，說明模型是如何去噪的。</li>
-<li>接著說明根據反向過程，如何推導出擴散模型的優化目標。</li>
-<li>最後，演示如何用代碼訓練出一個去噪模型，並且展示如何用這個模型採樣。</li>
+<li>先介绍样本的前向过程，说明样本是如何扩散变成噪声的。</li>
+<li>然后介绍反向过程，说明模型是如何去噪的。</li>
+<li>接著说明根据反向过程，如何推导出扩散模型的优化目标。</li>
+<li>最后，演示如何用代码训练出一个去噪模型，并且展示如何用这个模型采样。</li>
 </ol>
-<p>我會對DDPM和DDIM分別重複上面這個流程。</p>
+<p>我会对DDPM和DDIM分别重复上面这个流程。</p>
 </section>
 <section class="level2" id="ddpm">
 <h2 class="anchored" data-anchor-id="ddpm">DDPM</h2>
-<p>首先看一下DDPM。設初始圖像為<span class="math inline">\(\vx_0\)</span>，擴散模型會在每一步<span class="math inline">\(t=1,2,3,4,\dots,T\)</span>添加噪聲，將<span class="math inline">\(\vx_{t-1}\)</span>變成<span class="math inline">\(\vx_t\)</span>，最終得到<span class="math inline">\(\vx_T\)</span>. 這個逐步加噪聲的過程叫作前向過程。</p>
-<p>根據這個定義，前向過程是馬爾科夫過程，即<span class="math inline">\(q(\vx_t|\vx_0, \vx_1, \dots, \vx_{t-1}) = q(\vx_t|\vx_{t-1})\)</span>.</p>
-<p>在本文中，我會用Python代碼做一些簡單的演示和實驗。下面的代碼將T設為1000.</p>
+<p>首先看一下DDPM。设初始图像为<span class="math inline">\(\vx_0\)</span>，扩散模型会在每一步<span class="math inline">\(t=1,2,3,4,\dots,T\)</span>添加噪声，将<span class="math inline">\(\vx_{t-1}\)</span>变成<span class="math inline">\(\vx_t\)</span>，最终得到<span class="math inline">\(\vx_T\)</span>. 这个逐步加噪声的过程叫作前向过程。</p>
+<p>根据这个定义，前向过程是马尔科夫过程，即<span class="math inline">\(q(\vx_t|\vx_0, \vx_1, \dots, \vx_{t-1}) = q(\vx_t|\vx_{t-1})\)</span>.</p>
+<p>在本文中，我会用Python代码做一些简单的演示和实验。下面的代码将T设为1000.</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a aria-hidden="true" href="#cb2-1" tabindex="-1"></a><span class="im">import</span> torch </span>
 <span id="cb2-2"><a aria-hidden="true" href="#cb2-2" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np </span>
 <span id="cb2-3"><a aria-hidden="true" href="#cb2-3" tabindex="-1"></a>T <span class="op">=</span> <span class="dv">1000</span> </span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <section class="level3" id="前向過程">
-<h3 class="anchored" data-anchor-id="前向過程">前向過程</h3>
-<p>DDPM規定了前向過程的具體形式： <span id="eq-forward-step"><span class="math display">\[
+<h3 class="anchored" data-anchor-id="前向過程">前向过程</h3>
+<p>DDPM规定了前向过程的具体形式： <span id="eq-forward-step"><span class="math display">\[
 q(\vx_t|\vx_{t-1}):=\N (\vx_{t}; \sqrt{1 - \beta_t}\vx_{t-1}, \beta_t \mI)
 \tag{1}
-\]</span></span> 其中<span class="math inline">\(\beta_t\)</span>通常取較小正實數。根據該公式定義，前向過程的每一步會將均值向原點收縮，隨後在收縮後的位置疊加隨機噪聲。</p>
-<p><a class="quarto-xref" href="#eq-forward-step">式 1</a>有這樣一個性質：不僅每一步加噪過程是正態分佈，而且這些步驟叠加之後，<span class="math inline">\(t\)</span>時間的樣本<span class="math inline">\(x_t\)</span>也服從正態分佈。</p>
-<p>給定任意的時間步<span class="math inline">\(t\)</span>，我們可以知道<span class="math inline">\(t\)</span>時間的樣本服從： <span id="eq-forward-x0-xt"><span class="math display">\[
+\]</span></span> 其中<span class="math inline">\(\beta_t\)</span>通常取较小正实数。根据该公式定义，前向过程的每一步会将均值向原点收缩，随后在收缩后的位置叠加随机噪声。</p>
+<p><a class="quarto-xref" href="#eq-forward-step">式 1</a>有这样一个性质：不仅每一步加噪过程是正态分布，而且这些步骤叠加之后，<span class="math inline">\(t\)</span>时间的样本<span class="math inline">\(x_t\)</span>也服从正态分布。</p>
+<p>给定任意的时间步<span class="math inline">\(t\)</span>，我们可以知道<span class="math inline">\(t\)</span>时间的样本服从： <span id="eq-forward-x0-xt"><span class="math display">\[
 q(\vx_t | \vx_0) = \N(\vx_t; \sqrt{\bar\alpha_t}\vx_0, (1- \bar\alpha_t)\mI),
 \tag{2}
 \]</span></span> 其中<span class="math inline">\(\alpha_t := 1 - \beta_t\)</span>, <span class="math inline">\(\bar\alpha_t := \prod^t_{t=1}\alpha_s\)</span>.</p>
@@ -302,24 +312,24 @@ q(\vx_t | \vx_0) = \N(\vx_t; \sqrt{\bar\alpha_t}\vx_0, (1- \bar\alpha_t)\mI),
 <div class="callout-icon-container">
 </div>
 <div class="callout-title-container flex-fill">
-<p><a class="quarto-xref" href="#eq-forward-x0-xt">式 2</a>的證明以及重參數化技巧：</p>
+<p><a class="quarto-xref" href="#eq-forward-x0-xt">式 2</a>的证明以及重参数化技巧：</p>
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>將<a class="quarto-xref" href="#eq-forward-step">式 1</a>重寫得到 <span class="math display">\[
+<p>将<a class="quarto-xref" href="#eq-forward-step">式 1</a>重写得到 <span class="math display">\[
 q(\vx_t|\vx_{t-1}):=\N (\vx_{t}; \sqrt{\alpha_t}\vx_{t-1}, (1 - \alpha_t) \mI)
 \]</span></p>
-<p>已知<span class="math inline">\(\vx_{t-1}\)</span>，想要采樣<span class="math inline">\(\vx_t\)</span>，該怎麽做呢？<strong>重參數化技巧</strong>引入一個隨機變量<span class="math inline">\(\vec\epsilon^*_{t-1} \sim \N(\mZero,\mI)\)</span>，這樣采樣：</p>
+<p>已知<span class="math inline">\(\vx_{t-1}\)</span>，想要采样<span class="math inline">\(\vx_t\)</span>，该怎么做呢？<strong>重参数化技巧</strong>引入一个随机变量<span class="math inline">\(\vec\epsilon^*_{t-1} \sim \N(\mZero,\mI)\)</span>，这样采样：</p>
 <p><span class="math display">\[
 \vx_t = \sqrt{\alpha_t} \vx_{t-1} + \sqrt{1 - \alpha_t} \vec\epsilon^*_{t-1}
 \]</span></p>
-<p>這樣做的好處是，如果我們需要，我們可以根據這個式子對<span class="math inline">\(\vx_{t-1},\alpha_t\)</span>等參數求導。</p>
-<p>利用這個技巧，<a class="quarto-xref" href="#eq-forward-x0-xt">式 2</a>的證明就變得顯然了（以下所有<span class="math inline">\(\vec\epsilon\)</span>都獨立同分佈地採樣於<span class="math inline">\(\N(\mZero,\mI)\)</span>）： <span id="eq-xt-reparam"><span class="math display">\[
+<p>这样做的好处是，如果我们需要，我们可以根据这个式子对<span class="math inline">\(\vx_{t-1},\alpha_t\)</span>等参数求导。</p>
+<p>利用这个技巧，<a class="quarto-xref" href="#eq-forward-x0-xt">式 2</a>的证明就变得显然了（以下所有<span class="math inline">\(\vec\epsilon\)</span>都独立同分布地采样于<span class="math inline">\(\N(\mZero,\mI)\)</span>）： <span id="eq-xt-reparam"><span class="math display">\[
 \begin{aligned}
 \vx_t &amp;= \sqrt{\alpha_t} \vx_{t-1} + \sqrt{1 - \alpha_t} \vec\epsilon^*_{t-1} \\
 &amp;= \sqrt{\alpha_t}(\sqrt{\alpha_{t-1}}\vx_{t-2} + \sqrt{1 - \alpha_{t-1}}\vec\epsilon^*_{t-2}) + \sqrt{1 - \alpha_t} \vec\epsilon^*_{t-1}\\
 &amp;= \sqrt{\alpha_t\alpha_{t-1}} \vx_{t-2} + \sqrt{\alpha_t - \alpha_t \alpha_{t-1}} \vec\epsilon^*_{t-2} + \sqrt{1 - \alpha_t}\vec\epsilon^*_{t-1} \\
-&amp;\text{兩個高斯變量相加} \\
+&amp;\text{两个高斯变量相加} \\
 &amp;= \sqrt{\alpha_t\alpha_{t-1}} \vx_{t-2} + \sqrt{\sqrt{\alpha_t - \alpha_t \alpha_{t-1}}^2 + \sqrt{1 - \alpha_t}^2} \vec\epsilon_{t-2} \\
 &amp;= \sqrt{\alpha_t\alpha_{t-1}} \vx_{t-2} + \sqrt{\alpha_t - \alpha_t\alpha_{t-1} + 1 - \alpha_t}\vec\epsilon_{t-2} \\
 &amp;= \sqrt{\alpha_t \alpha_{t-1}} \vx_{t-2} + \sqrt{1 - \alpha_t\alpha_{t-1}} \vec\epsilon_{t-2} \\
@@ -336,32 +346,32 @@ q(\vx_t|\vx_{t-1}):=\N (\vx_{t}; \sqrt{\alpha_t}\vx_{t-1}, (1 - \alpha_t) \mI)
 </div>
 </div>
 </div>
-<p>因此，利用重參數化技巧，根據<a class="quarto-xref" href="#eq-forward-x0-xt">式 2</a>有 <span id="eq-xt-reparam-2"><span class="math display">\[
+<p>因此，利用重参数化技巧，根据<a class="quarto-xref" href="#eq-forward-x0-xt">式 2</a>有 <span id="eq-xt-reparam-2"><span class="math display">\[
 \vx_t = \sqrt{\bar\alpha_t}\vx_0 + \sqrt{1 - \bar\alpha_t}\vec\epsilon, ~~\text{其中}\vec\epsilon \sim \N(\mZero,\mI)
 \tag{4}
 \]</span></span></p>
-<p>讓我們從一個簡單的情況開始分析。假設我們的樣本空間是一維實數。設<span class="math inline">\(\vx_0\)</span>的先驗分佈是：有一定的概率是<span class="math inline">\(-3\)</span>，有一定的概率是<span class="math inline">\(3\)</span>. 代碼實現是：</p>
+<p>让我们从一个简单的情况开始分析。假设我们的样本空间是一维实数。设<span class="math inline">\(\vx_0\)</span>的先验分布是：有一定的概率是<span class="math inline">\(-3\)</span>，有一定的概率是<span class="math inline">\(3\)</span>. 代码实现是：</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-hidden="true" href="#cb3-1" tabindex="-1"></a><span class="kw">def</span> sample_from_prior():</span>
 <span id="cb3-2"><a aria-hidden="true" href="#cb3-2" tabindex="-1"></a>    <span class="cf">if</span> np.random.rand() <span class="op">&lt;</span> <span class="fl">0.2</span>: <span class="cf">return</span> <span class="op">-</span><span class="dv">3</span></span>
 <span id="cb3-3"><a aria-hidden="true" href="#cb3-3" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">3</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>雖然它很簡單，但是方便我們畫圖，展示擴散的過程。 同時它也是非常貼切的：在無數像素的組合中，只有少數的特定組合排列在人類看來是有意義的；對應到我們的這個例子，在<span class="math inline">\((-\infty,\infty)\)</span>這個無窮長的數軸上，合理的樣本點只有<span class="math inline">\(-3\)</span>和<span class="math inline">\(3\)</span>. 圖像生成任務的挑戰性就在於，我們要在無窮的組合中盡可能貼近那些少數的組合，偏離一點都會讓人覺得不真實。</p>
-<p>根據<a class="quarto-xref" href="#eq-forward-step">式 1</a>、<a class="quarto-xref" href="#eq-forward-x0-xt">式 2</a>，擴散過程的代碼可以寫爲：</p>
+<p>虽然它很简单，但是方便我们画图，展示扩散的过程。 同时它也是非常贴切的：在无数像素的组合中，只有少数的特定组合排列在人类看来是有意义的；对应到我们的这个例子，在<span class="math inline">\((-\infty,\infty)\)</span>这个无穷长的数轴上，合理的样本点只有<span class="math inline">\(-3\)</span>和<span class="math inline">\(3\)</span>. 图像生成任务的挑战性就在于，我们要在无穷的组合中尽可能贴近那些少数的组合，偏离一点都会让人觉得不真实。</p>
+<p>根据<a class="quarto-xref" href="#eq-forward-step">式 1</a>、<a class="quarto-xref" href="#eq-forward-x0-xt">式 2</a>，扩散过程的代码可以写为：</p>
 <div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a aria-hidden="true" href="#cb4-1" tabindex="-1"></a>beta <span class="op">=</span> torch.linspace(<span class="fl">1e-4</span>, <span class="fl">0.02</span>, T <span class="op">+</span> <span class="dv">1</span>) </span>
 <span id="cb4-2"><a aria-hidden="true" href="#cb4-2" tabindex="-1"></a>alpha <span class="op">=</span> <span class="dv">1</span> <span class="op">-</span> beta </span>
 <span id="cb4-3"><a aria-hidden="true" href="#cb4-3" tabindex="-1"></a>alpha_bar <span class="op">=</span> torch.cumprod(alpha, dim<span class="op">=</span><span class="dv">0</span>)</span>
 <span id="cb4-4"><a aria-hidden="true" href="#cb4-4" tabindex="-1"></a></span>
 <span id="cb4-5"><a aria-hidden="true" href="#cb4-5" tabindex="-1"></a><span class="kw">def</span> single_step_forward(x_prev, t, epsilon):</span>
-<span id="cb4-6"><a aria-hidden="true" href="#cb4-6" tabindex="-1"></a>    <span class="co">'''如果你已知 x_{t-1} ，要採樣 x_t，可以使用這個函數'''</span></span>
+<span id="cb4-6"><a aria-hidden="true" href="#cb4-6" tabindex="-1"></a>    <span class="co">'''如果你已知 x_{t-1} ，要采样 x_t，可以使用这个函数'''</span></span>
 <span id="cb4-7"><a aria-hidden="true" href="#cb4-7" tabindex="-1"></a>    mean <span class="op">=</span> np.sqrt(<span class="dv">1</span> <span class="op">-</span> beta[t]) <span class="op">*</span> x_prev</span>
 <span id="cb4-8"><a aria-hidden="true" href="#cb4-8" tabindex="-1"></a>    variance <span class="op">=</span> beta[t]</span>
 <span id="cb4-9"><a aria-hidden="true" href="#cb4-9" tabindex="-1"></a>    <span class="cf">return</span> mean <span class="op">+</span> epsilon <span class="op">*</span> np.sqrt(variance)</span>
 <span id="cb4-10"><a aria-hidden="true" href="#cb4-10" tabindex="-1"></a></span>
 <span id="cb4-11"><a aria-hidden="true" href="#cb4-11" tabindex="-1"></a><span class="kw">def</span> forward(x0, t, epsilon):</span>
-<span id="cb4-12"><a aria-hidden="true" href="#cb4-12" tabindex="-1"></a>    <span class="co">'''如果你已知 x_0 ，要採樣 x_t，不關心中間過程，可以使用這個函數'''</span></span>
+<span id="cb4-12"><a aria-hidden="true" href="#cb4-12" tabindex="-1"></a>    <span class="co">'''如果你已知 x_0 ，要采样 x_t，不关心中间过程，可以使用这个函数'''</span></span>
 <span id="cb4-13"><a aria-hidden="true" href="#cb4-13" tabindex="-1"></a>    xt <span class="op">=</span> torch.sqrt(alpha_bar[t]) <span class="op">*</span> x0 <span class="op">+</span> torch.sqrt(<span class="dv">1</span> <span class="op">-</span> alpha_bar[t]) <span class="op">*</span> epsilon</span>
 <span id="cb4-14"><a aria-hidden="true" href="#cb4-14" tabindex="-1"></a>    <span class="cf">return</span> xt  </span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>現在我們畫圖看看，看樣本在擴散模型的前向過程中是如何擴散的。</p>
-<p>繪圖代碼</p>
+<p>现在我们画图看看，看样本在扩散模型的前向过程中是如何扩散的。</p>
+<p>绘图代码</p>
 <div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a aria-hidden="true" href="#cb5-1" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt </span>
 <span id="cb5-2"><a aria-hidden="true" href="#cb5-2" tabindex="-1"></a></span>
 <span id="cb5-3"><a aria-hidden="true" href="#cb5-3" tabindex="-1"></a><span class="kw">def</span> plot_forward():</span>
@@ -378,13 +388,13 @@ q(\vx_t|\vx_{t-1}):=\N (\vx_{t}; \sqrt{\alpha_t}\vx_{t-1}, (1 - \alpha_t) \mI)
 <span id="cb5-14"><a aria-hidden="true" href="#cb5-14" tabindex="-1"></a>    plt.show()</span>
 <span id="cb5-15"><a aria-hidden="true" href="#cb5-15" tabindex="-1"></a>plot_forward()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div>
-<p><img class="img-fluid" src="ddpm_ddim_20250824/figure-html/cell-5-output-1.png"/></p>
+<p><img class="img-fluid" src="/assets/ddpm_ddim_20250824/figure-html/cell-5-output-1.png"/></p>
 </div>
-<p>圖的最左端是初始樣本，初始樣本有1/2的概率在+3的位置初始化，也有1/2的概率在-3的位置初始化。但是它們隨著時間<span class="math inline">\(t\)</span>的推進，最終成為服從標準正態分佈的噪聲。</p>
+<p>图的最左端是初始样本，初始样本有1/2的概率在+3的位置初始化，也有1/2的概率在-3的位置初始化。但是它们随著时间<span class="math inline">\(t\)</span>的推进，最终成为服从标准正态分布的噪声。</p>
 </section>
 <section class="level3" id="反向過程">
-<h3 class="anchored" data-anchor-id="反向過程">反向過程</h3>
-<p>反向過程求的是<span class="math inline">\(q(\vx_{t-1}|\vx_t)\)</span>，但這個式子是難解的，需要我們用一個神經網絡去擬合。設這個近似模型為<span class="math inline">\(p_\vtheta(\vx_{t-1}|\vx_t)\)</span>.</p>
+<h3 class="anchored" data-anchor-id="反向過程">反向过程</h3>
+<p>反向过程求的是<span class="math inline">\(q(\vx_{t-1}|\vx_t)\)</span>，但这个式子是难解的，需要我们用一个神经网络去拟合。设这个近似模型为<span class="math inline">\(p_\vtheta(\vx_{t-1}|\vx_t)\)</span>.</p>
 <div class="callout callout-style-simple callout-none no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -399,12 +409,12 @@ q(\vx_t|\vx_{t-1}):=\N (\vx_{t}; \sqrt{\alpha_t}\vx_{t-1}, (1 - \alpha_t) \mI)
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>在擴散模型的相關論文中，習慣用<span class="math inline">\(q\)</span>表示真實的數據分佈，用<span class="math inline">\(p\)</span>表示模型近似的分佈。</p>
+<p>在扩散模型的相关论文中，习惯用<span class="math inline">\(q\)</span>表示真实的数据分布，用<span class="math inline">\(p\)</span>表示模型近似的分布。</p>
 </div>
 </div>
 </div>
 </div>
-<p>我們將<span class="math inline">\(p_\vtheta(\vx_{t-1}|\vx_t)\)</span>的近似對象設為<span class="math inline">\(q(\vx_{t-1}|\vx_{t}, \vx_0)\)</span>. （不妨稱<span class="math inline">\(q(\vx_{t-1}|\vx_{t}, \vx_0)\)</span>為反向過程的真實分佈。）可以證明 <span id="eq-gt-backward"><span class="math display">\[
+<p>我们将<span class="math inline">\(p_\vtheta(\vx_{t-1}|\vx_t)\)</span>的近似对象设为<span class="math inline">\(q(\vx_{t-1}|\vx_{t}, \vx_0)\)</span>. （不妨称<span class="math inline">\(q(\vx_{t-1}|\vx_{t}, \vx_0)\)</span>为反向过程的真实分布。）可以证明 <span id="eq-gt-backward"><span class="math display">\[
 q(\vx_{t-1} |\vx_t, \vx_0) = \N(\vx_{t-1}; \tilde \vmu_{t}(\vx_t, \vx_0), \tilde{\beta}_t \mI),
 \tag{5}
 \]</span></span> 其中 <span id="eq-tilde-mu"><span class="math display">\[
@@ -412,14 +422,14 @@ q(\vx_{t-1} |\vx_t, \vx_0) = \N(\vx_{t-1}; \tilde \vmu_{t}(\vx_t, \vx_0), \tilde
 \]</span></span> <span id="eq-tilde-beta"><span class="math display">\[
 \tilde{\beta_t}:=\frac{1 - \bar{\alpha}_{t-1}}{1 - \bar\alpha_t}\beta_t \tag{7}
 \]</span></span></p>
-<p>證明</p>
+<p>证明</p>
 <p><span id="eq-gt-denoise"><span class="math display">\[
 \begin{aligned}
 q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \frac{q(\vx_t|\vx_{t-1}, \vx_0) q(\vx_{t-1}|\vx_0)}{q(\vx_t|\vx_0)} \\
 &amp;= \frac{\mathcal N(\vx_t; \sqrt{\alpha_t}\vx_{t-1}, (1 - \alpha_t)\mI)\mathcal N(\vx_{t-1}; \sqrt{\bar{\alpha}_{t-1}}\vx_0, (1 - \bar\alpha_{t-1})\mI)}{\mathcal N(\vx_t;\sqrt{\bar\alpha_t}\vx_0, (1 - \bar\alpha_t)\mI)} \\
 &amp;\propto \exp\left\{-\left[ \frac{(\vx_t - \sqrt{\alpha_t}\vx_{t-1})^2}{2(1 - \alpha_t)} + \frac{(\vx_{t-1} - \sqrt{\bar\alpha_{t-1}}\vx_0)^2}{2(1 - \bar\alpha_{t-1})} - \frac{(\vx_t - \sqrt{\bar\alpha_t}\vx_0)^2}{2(1 - \bar\alpha_t)} \right] \right\} \\
 &amp;= \exp\left\{-\frac{1}{2}\left[ \frac{(\vx_t - \sqrt{\alpha_t}\vx_{t-1})^2}{1 - \alpha_t} + \frac{(\vx_{t-1} - \sqrt{\bar\alpha_{t-1}}\vx_0)^2}{1 - \bar\alpha_{t-1}} - \frac{(\vx_t - \sqrt{\bar\alpha_t}\vx_0)^2}{1 - \bar\alpha_t} \right] \right\} \\
-&amp; \text{把與}\vx_t,\vx_0\text{有關的常數項摘出來} \\
+&amp; \text{把与}\vx_t,\vx_0\text{有关的常数项摘出来} \\
 &amp;= \exp\left\{ -\frac{1}{2}\left[\frac{-2\sqrt{\alpha_t} \vx_t \vx_{t-1} + \alpha_t \vx^2_{t-1}}{1 - \alpha_t} + \frac{\vx^2_{t-1} - 2\sqrt{\bar\alpha_{t-1}}\vx_{t-1}\vx_0}{1 - \bar\alpha_{t-1}} + C(\vx_t, \vx_0)\right] \right\} \\
 &amp;\propto \exp\left\{-\frac{1}{2} \left[ -\frac{2\sqrt{\alpha_t}\vx_t\vx_{t-1}}{1 - \alpha_t} + \frac{\alpha_t\vx^2_{t-1}}{1 - \alpha_t} + \frac{\vx_{t-1}^2}{1 - \bar\alpha_{t-1}} - \frac{2\sqrt{\bar\alpha_{t-1}}\vx_{t-1}\vx_0}{1 - \bar\alpha_{t-1}} \right]\right\} \\
 &amp;= \exp\left\{-\frac{1}{2} \left[(\frac{\alpha_t}{1 - \alpha_t} + \frac{1}{1 - \bar\alpha_{t-1}})\vx^2_{t-1} - 2 \left(\frac{\sqrt{\alpha_t}\vx_t}{1 - \alpha_t} + \frac{\sqrt{\bar\alpha_{t-1}}\vx_0}{1 - \bar\alpha_{t-1}}\right)\vx_{t-1}\right] \right\}\\
@@ -434,20 +444,20 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \frac{q(\vx_t|\vx_{t-1}, \vx_0) q(\vx_{t-1}|\vx
 \end{aligned}
 \tag{8}
 \]</span></span></p>
-<p>接著考慮模型<span class="math inline">\(p_\vtheta(\vx_{t-1}|\vx)\)</span>的設計，設其為一個正態分佈<span class="math inline">\(\N(\vx_{t-1};\vmu_\vtheta(\vx_t, t), \mSigma_\vtheta(\vx_t, t))\)</span>.</p>
-<p><span class="math inline">\(\mSigma_\vtheta(\vx_t, t)=\sigma_t^2\mI\)</span>有兩種選擇，一種是設<span class="math inline">\(\sigma_t^2=\beta_t\)</span>；另一種是設<span class="math inline">\(\sigma_t^2=\tilde \beta_t\)</span>。論文<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>表示兩種選擇的效果差不多。</p>
-<p>為什麼協方差矩陣有兩種選擇</p>
-<p>這個坑留著以後再填😼</p>
-<p>至於<span class="math inline">\(\vmu_\vtheta(\vx_t, t)\)</span>的設計，通過將<span class="math inline">\(\vx_0\)</span>的預測值填入<a class="quarto-xref" href="#eq-tilde-mu">式 6</a>即可得到。但是DDPM採取了一種間接的方法，預測噪聲<span class="math inline">\(\vepsilon\)</span>，然後代入<a class="quarto-xref" href="#eq-xt-reparam">式 3</a>得到<span class="math inline">\(\vx_0\)</span>，從而可以推導出： <span id="eq-mu-theta"><span class="math display">\[
+<p>接著考虑模型<span class="math inline">\(p_\vtheta(\vx_{t-1}|\vx)\)</span>的设计，设其为一个正态分布<span class="math inline">\(\N(\vx_{t-1};\vmu_\vtheta(\vx_t, t), \mSigma_\vtheta(\vx_t, t))\)</span>.</p>
+<p><span class="math inline">\(\mSigma_\vtheta(\vx_t, t)=\sigma_t^2\mI\)</span>有两种选择，一种是设<span class="math inline">\(\sigma_t^2=\beta_t\)</span>；另一种是设<span class="math inline">\(\sigma_t^2=\tilde \beta_t\)</span>。论文<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>表示两种选择的效果差不多。</p>
+<p>为什么协方差矩阵有两种选择</p>
+<p>这个坑留著以后再填😼</p>
+<p>至于<span class="math inline">\(\vmu_\vtheta(\vx_t, t)\)</span>的设计，通过将<span class="math inline">\(\vx_0\)</span>的预测值填入<a class="quarto-xref" href="#eq-tilde-mu">式 6</a>即可得到。但是DDPM采取了一种间接的方法，预测噪声<span class="math inline">\(\vepsilon\)</span>，然后代入<a class="quarto-xref" href="#eq-xt-reparam">式 3</a>得到<span class="math inline">\(\vx_0\)</span>，从而可以推导出： <span id="eq-mu-theta"><span class="math display">\[
 \vmu_\vtheta(\vx_t, t)=\frac{1}{\sqrt{\alpha_t}}\left(\vx_t - \frac{\beta_t}{\sqrt{1 - \bar\alpha_t}}\vec\epsilon_\vtheta(\vx_t, t)\right),
 \tag{9}
-\]</span></span> 論文<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>表示這樣做效果比較好。</p>
-<p><a class="quarto-xref" href="#eq-mu-theta">式 9</a>的證明</p>
+\]</span></span> 论文<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>表示这样做效果比较好。</p>
+<p><a class="quarto-xref" href="#eq-mu-theta">式 9</a>的证明</p>
 <p>由<a class="quarto-xref" href="#eq-xt-reparam">式 3</a>可得</p>
 <p><span class="math display">\[
 \vx_0 = \frac{1}{\sqrt{\bar\alpha_t}}(\vx_t - \sqrt{1 - \bar\alpha_t}\vepsilon)
 \]</span></p>
-<p>代入<span class="math inline">\(\tilde\vmu_t\)</span>的定義：</p>
+<p>代入<span class="math inline">\(\tilde\vmu_t\)</span>的定义：</p>
 <p><span class="math display">\[
 \begin{aligned}
 \tilde\vmu_t (\vx_t, \vx_0) &amp;= \frac{\sqrt{\bar\alpha_{t-1}}\beta_t}{1 - \bar\alpha_t} \vx_0 + \frac{\sqrt{\alpha_t}(1 - \bar\alpha_{t-1})}{1 - \bar\alpha_t}\vx_t \\
@@ -458,8 +468,8 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \frac{q(\vx_t|\vx_{t-1}, \vx_0) q(\vx_{t-1}|\vx
 &amp;= \frac{1}{\sqrt{\alpha_t}}\left(\vx_t - \frac{\beta_t}{\sqrt{1 - \bar\alpha_t}}\vepsilon\right)
 \end{aligned},
 \]</span></p>
-<p>將上式中的<span class="math inline">\(\vepsilon\)</span>替換為模型預測的噪聲，就得到了<a class="quarto-xref" href="#eq-mu-theta">式 9</a></p>
-<p>我設計了下面這樣的一個Pytorch模型來實現<a class="quarto-xref" href="#eq-mu-theta">式 9</a>。模型結構和細節是隨便拍的。</p>
+<p>将上式中的<span class="math inline">\(\vepsilon\)</span>替换为模型预测的噪声，就得到了<a class="quarto-xref" href="#eq-mu-theta">式 9</a></p>
+<p>我设计了下面这样的一个Pytorch模型来实现<a class="quarto-xref" href="#eq-mu-theta">式 9</a>。模型结构和细节是随便拍的。</p>
 <div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a aria-hidden="true" href="#cb6-1" tabindex="-1"></a><span class="im">import</span> torch</span>
 <span id="cb6-2"><a aria-hidden="true" href="#cb6-2" tabindex="-1"></a><span class="im">import</span> torch.nn <span class="im">as</span> nn </span>
 <span id="cb6-3"><a aria-hidden="true" href="#cb6-3" tabindex="-1"></a></span>
@@ -478,7 +488,7 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \frac{q(\vx_t|\vx_{t-1}, \vx_0) q(\vx_{t-1}|\vx
 <span id="cb6-16"><a aria-hidden="true" href="#cb6-16" tabindex="-1"></a>        </span>
 <span id="cb6-17"><a aria-hidden="true" href="#cb6-17" tabindex="-1"></a><span class="kw">def</span> pred_noise(theta, xt, t):</span>
 <span id="cb6-18"><a aria-hidden="true" href="#cb6-18" tabindex="-1"></a>    t <span class="op">=</span> t <span class="op">/</span> T </span>
-<span id="cb6-19"><a aria-hidden="true" href="#cb6-19" tabindex="-1"></a>    <span class="co"># 為了便於模型學習，增加了一些特徵比如x_t * t</span></span>
+<span id="cb6-19"><a aria-hidden="true" href="#cb6-19" tabindex="-1"></a>    <span class="co"># 为了便于模型学习，增加了一些特征比如x_t * t</span></span>
 <span id="cb6-20"><a aria-hidden="true" href="#cb6-20" tabindex="-1"></a>    vx <span class="op">=</span> torch.stack([t, t<span class="op">**</span><span class="dv">2</span>, t<span class="op">**</span><span class="dv">3</span>, xt, xt<span class="op">**</span><span class="dv">2</span>, xt<span class="op">**</span><span class="dv">3</span>, xt<span class="op">*</span>t, xt<span class="op">*</span>t<span class="op">**</span><span class="dv">2</span>]).<span class="bu">float</span>().permute(<span class="dv">1</span>, <span class="dv">0</span>)</span>
 <span id="cb6-21"><a aria-hidden="true" href="#cb6-21" tabindex="-1"></a>    ret <span class="op">=</span> theta.layers(vx) <span class="op">*</span> <span class="dv">3</span></span>
 <span id="cb6-22"><a aria-hidden="true" href="#cb6-22" tabindex="-1"></a>    bs, dim <span class="op">=</span> ret.shape </span>
@@ -486,8 +496,8 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \frac{q(\vx_t|\vx_{t-1}, \vx_0) q(\vx_{t-1}|\vx
 <span id="cb6-24"><a aria-hidden="true" href="#cb6-24" tabindex="-1"></a>    <span class="cf">return</span> ret.flatten()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </section>
 <section class="level3" id="優化目標">
-<h3 class="anchored" data-anchor-id="優化目標">優化目標</h3>
-<p>優化目標是最大化似然，即最小化：</p>
+<h3 class="anchored" data-anchor-id="優化目標">优化目标</h3>
+<p>优化目标是最大化似然，即最小化：</p>
 <p><span class="math display">\[
 \begin{aligned}
 \E[-\log p_\vtheta(\vx_0)] &amp;\leq \E_q\left[-\log \frac{p_\vtheta(\vx_{0:T})}{q(\vx_{1:T}|\vx_0)}\right] \\
@@ -496,7 +506,7 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \frac{q(\vx_t|\vx_{t-1}, \vx_0) q(\vx_{t-1}|\vx
 \end{aligned}
 \]</span></p>
 <p><span class="math inline">\(L\)</span></p>
-<p>可以簡化為： <span id="eq-ddpm-loss"><span class="math display">\[
+<p>可以简化为： <span id="eq-ddpm-loss"><span class="math display">\[
 L_\text{simple}(\vtheta) := \E_{t, \vx_0, \vec\epsilon}\left [
 \Vert
 \vec\epsilon - \vec\epsilon_\vtheta(\vx_t, t)
@@ -514,7 +524,7 @@ L_\text{simple}(\vtheta) := \E_{t, \vx_0, \vec\epsilon}\left [
 <div class="callout-icon-container">
 </div>
 <div class="callout-title-container flex-fill">
-<p>損失函數的推導細節</p>
+<p>损失函数的推导细节</p>
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -525,7 +535,7 @@ L &amp;= \E_q\left[-\log \frac{p_\vtheta(\vx_{0:T})}{q(\vx_{1:T}|\vx_0)}\right] 
 &amp;= \E_q\left[-\log p(\vx_T) - \sum_{t&gt;1}\log \frac{p_\vtheta(\vx_{t-1}|\vx_t)}{q(\vx_t|\vx_{t-1})}-\log \frac{p_\vtheta(\vx_0|\vx_1)}{q(\vx_1|\vx_0)}\right] \\
 &amp; \left(\text{注意到}q(\vx_t|\vx_{t-1}) = {q(\vx_{t-1}|\vx_t, \vx_0)\cdot q(\vx_{t}|\vx_0)\over q(\vx_{t-1}|\vx_0)}\right)\\
 &amp;= \E_q\left[ -\log p(\vx_T) - \sum_{t&gt;1} \log \left(\frac{p_\vtheta(\vx_{t-1}|\vx_t)}{q(\vx_{t-1}|\vx_t, \vx_0)}\cdot \frac{\color{red}q(\vx_{t-1}|\vx_0)}{\color{red} q(\vx_t|\vx_0)}\right) - \log \frac{p_\vtheta(\vx_0|\vx_1)}{q(\vx_1|\vx_0)} \right] \\
-&amp; \left(求和式的紅色部分，中間項會與相鄰項相互抵消\right)\\
+&amp; \left(求和式的红色部分，中间项会与相邻项相互抵消\right)\\
 &amp;= \E_q\left[ -\log \frac{p(\vx_T)}{q(\vx_T|\vx_0)} - \sum_{t&gt;1}\log \frac{p_\vtheta(\vx_{t-1}|\vx_t)}{q(\vx_{t-1}|\vx_t, \vx_0)} - \log p_\vtheta(\vx_0|\vx_1 ) \right]\\
 &amp;= \E_q\left[
 \underbrace{{\KL(q(\vx_T|\vx_0)\Vert p(\vx_T))}}_{L_T} + \sum_{t&gt;1} \underbrace{\KL(q(\vx_{t-1}|\vx_t, \vx_0)\Vert p_\vtheta(\vx_{t-1}|\vx_t))}_{L_{t-1}} - \underbrace{\log p_\vtheta(\vx_0|\vx_1)}_{L_0}
@@ -533,13 +543,13 @@ L &amp;= \E_q\left[-\log \frac{p_\vtheta(\vx_{0:T})}{q(\vx_{1:T}|\vx_0)}\right] 
 \end{aligned}
 \tag{11}
 \]</span></span></p>
-<p>可以看到損失分為三部分：</p>
+<p>可以看到损失分为三部分：</p>
 <ol type="1">
-<li><span class="math inline">\(L_T\)</span>：由於<span class="math inline">\(p(\vx_T)\)</span>被設計為標準正態分佈，沒有任何可學習參數，因此<span class="math inline">\(L_T\)</span>為常量，不影響模型訓練。</li>
-<li><span class="math inline">\(L_0\)</span>：<span class="math inline">\(L_0\)</span>本可以合併到<span class="math inline">\(L_{t-1}\)</span>中去，但為什麼要把它單獨拎出來討論呢？因為<span class="math inline">\(\vx_0\)</span>作為圖像經常是離散的，其像素值可能是0~255的整數。可能需要我們特殊對待。當然你也可以不在乎這種細節，那麼<span class="math inline">\(L_0\)</span>就和<span class="math inline">\(L_{t-1}\)</span>沒什麼區別。</li>
-<li>接下來我們討論<span class="math inline">\(L_{t-1}\)</span>。</li>
+<li><span class="math inline">\(L_T\)</span>：由于<span class="math inline">\(p(\vx_T)\)</span>被设计为标准正态分布，没有任何可学习参数，因此<span class="math inline">\(L_T\)</span>为常量，不影响模型训练。</li>
+<li><span class="math inline">\(L_0\)</span>：<span class="math inline">\(L_0\)</span>本可以合并到<span class="math inline">\(L_{t-1}\)</span>中去，但为什么要把它单独拎出来讨论呢？因为<span class="math inline">\(\vx_0\)</span>作为图像经常是离散的，其像素值可能是0~255的整数。可能需要我们特殊对待。当然你也可以不在乎这种细节，那么<span class="math inline">\(L_0\)</span>就和<span class="math inline">\(L_{t-1}\)</span>没什么区别。</li>
+<li>接下来我们讨论<span class="math inline">\(L_{t-1}\)</span>。</li>
 </ol>
-<p>根據<a href="https://stats.stackexchange.com/questions/60680/kl-divergence-between-two-multivariate-gaussians">多元高斯分佈的KL散度公式</a>，有：</p>
+<p>根据<a href="https://stats.stackexchange.com/questions/60680/kl-divergence-between-two-multivariate-gaussians">多元高斯分布的KL散度公式</a>，有：</p>
 <p><span class="math display">\[
 L_{t-1} \doteq \E_q\left[
     \frac{1}{2\sigma_t^2}
@@ -548,8 +558,8 @@ L_{t-1} \doteq \E_q\left[
     \Vert^2
 \right]
 \]</span></p>
-<p>其中<span class="math inline">\(\doteq\)</span>表示左右相差一個常數。</p>
-<p>前面提到模型被設計為預測噪聲<span class="math inline">\(\vepsilon\)</span>，套用<a class="quarto-xref" href="#eq-mu-theta">式 9</a>，得到 <span id="eq-loss-tminus1"><span class="math display">\[
+<p>其中<span class="math inline">\(\doteq\)</span>表示左右相差一个常数。</p>
+<p>前面提到模型被设计为预测噪声<span class="math inline">\(\vepsilon\)</span>，套用<a class="quarto-xref" href="#eq-mu-theta">式 9</a>，得到 <span id="eq-loss-tminus1"><span class="math display">\[
 \begin{aligned}
 L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert \frac{1}{\sqrt{\alpha_t}} (\vx_t - \frac{\beta_t}{\sqrt{1 - \bar\alpha_t}} \vepsilon_\vtheta(\vx_t, t)) -  \frac{1}{\sqrt{\alpha_t}} (\vx_t - \frac{\beta_t}{\sqrt{1 - \bar\alpha_t}} \vepsilon) \right\Vert^2\right]\\
 &amp;= \E_{\vx_0, \vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert \frac{\beta_t}{\sqrt{\alpha_t}\sqrt{1 - \bar\alpha_t}} (\vepsilon - \vepsilon_\vtheta(\vx_t, t)) \right\Vert^2\right]\\
@@ -557,15 +567,15 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 \end{aligned}
 \tag{12}
 \]</span></span></p>
-<p>這是一個帶權重版本的<a class="quarto-xref" href="#eq-ddpm-loss">式 10</a>，權重取決於<span class="math inline">\(t\)</span>. 但是論文<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>表明去掉權重的<a class="quarto-xref" href="#eq-ddpm-loss">式 10</a>更能鼓勵模型學習高噪聲條件下的預測任務。</p>
-<p>至此，我們就解釋了<a class="quarto-xref" href="#eq-ddpm-loss">式 10</a>是怎麼來的。</p>
+<p>这是一个带权重版本的<a class="quarto-xref" href="#eq-ddpm-loss">式 10</a>，权重取决于<span class="math inline">\(t\)</span>. 但是论文<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>表明去掉权重的<a class="quarto-xref" href="#eq-ddpm-loss">式 10</a>更能鼓励模型学习高噪声条件下的预测任务。</p>
+<p>至此，我们就解释了<a class="quarto-xref" href="#eq-ddpm-loss">式 10</a>是怎么来的。</p>
 </div>
 </div>
 </div>
 </div>
-<p>現在我們已經有了損失函數，那麽就開始訓練吧。</p>
-<p>因爲模型很小，問題簡單，因此訓練很快，只需要幾十秒就能完成。</p>
-<p>模型訓練</p>
+<p>现在我们已经有了损失函数，那么就开始训练吧。</p>
+<p>因为模型很小，问题简单，因此训练很快，只需要几十秒就能完成。</p>
+<p>模型训练</p>
 <div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a aria-hidden="true" href="#cb7-1" tabindex="-1"></a>loss_list <span class="op">=</span> []</span>
 <span id="cb7-2"><a aria-hidden="true" href="#cb7-2" tabindex="-1"></a>lr <span class="op">=</span> <span class="fl">5e-3</span></span>
 <span id="cb7-3"><a aria-hidden="true" href="#cb7-3" tabindex="-1"></a>batch_size <span class="op">=</span> <span class="dv">8092</span></span>
@@ -585,19 +595,19 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 <span id="cb7-17"><a aria-hidden="true" href="#cb7-17" tabindex="-1"></a>            p <span class="op">-=</span> lr <span class="op">*</span> p.grad</span>
 <span id="cb7-18"><a aria-hidden="true" href="#cb7-18" tabindex="-1"></a>            p.grad.zero_()</span>
 <span id="cb7-19"><a aria-hidden="true" href="#cb7-19" tabindex="-1"></a>    loss_list.append(loss.item())</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>訓練損失曲綫</p>
+<p>训练损失曲线</p>
 <div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a aria-hidden="true" href="#cb8-1" tabindex="-1"></a>plt.plot(loss_list)</span>
 <span id="cb8-2"><a aria-hidden="true" href="#cb8-2" tabindex="-1"></a>plt.xlabel(<span class="st">'Iteration'</span>)</span>
 <span id="cb8-3"><a aria-hidden="true" href="#cb8-3" tabindex="-1"></a>plt.ylabel(<span class="st">'Loss'</span>)</span>
 <span id="cb8-4"><a aria-hidden="true" href="#cb8-4" tabindex="-1"></a>plt.show()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div>
-<p><img class="img-fluid" src="ddpm_ddim_20250824/figure-html/cell-8-output-1.png"/></p>
+<p><img class="img-fluid" src="/assets/ddpm_ddim_20250824/figure-html/cell-8-output-1.png"/></p>
 </div>
 </section>
 <section class="level3" id="採樣">
-<h3 class="anchored" data-anchor-id="採樣">採樣</h3>
-<p>現在我們已經訓練好了模型，接下來就可以採樣了。採樣的過程是從<span class="math inline">\(t=T\)</span>開始，利用<a class="quarto-xref" href="#eq-mu-theta">式 9</a>，逐步向<span class="math inline">\(t=0\)</span>反向推進。</p>
-<p>輸入<span class="math inline">\(\vx_t\)</span>和對噪聲的預測，計算<span class="math inline">\(\vx_{t-1}\)</span>的方式實現如下：</p>
+<h3 class="anchored" data-anchor-id="採樣">采样</h3>
+<p>现在我们已经训练好了模型，接下来就可以采样了。采样的过程是从<span class="math inline">\(t=T\)</span>开始，利用<a class="quarto-xref" href="#eq-mu-theta">式 9</a>，逐步向<span class="math inline">\(t=0\)</span>反向推进。</p>
+<p>输入<span class="math inline">\(\vx_t\)</span>和对噪声的预测，计算<span class="math inline">\(\vx_{t-1}\)</span>的方式实现如下：</p>
 <div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a aria-hidden="true" href="#cb9-1" tabindex="-1"></a><span class="im">from</span> typing <span class="im">import</span> Literal </span>
 <span id="cb9-2"><a aria-hidden="true" href="#cb9-2" tabindex="-1"></a></span>
 <span id="cb9-3"><a aria-hidden="true" href="#cb9-3" tabindex="-1"></a><span class="kw">def</span> ddpm_backward(</span>
@@ -614,7 +624,7 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 <span id="cb9-14"><a aria-hidden="true" href="#cb9-14" tabindex="-1"></a></span>
 <span id="cb9-15"><a aria-hidden="true" href="#cb9-15" tabindex="-1"></a>    xt_prev <span class="op">=</span> <span class="dv">1</span> <span class="op">/</span> torch.sqrt(alpha[t]) <span class="op">*</span> (xt <span class="op">-</span> (<span class="dv">1</span> <span class="op">-</span> alpha[t]) <span class="op">/</span> torch.sqrt(<span class="dv">1</span> <span class="op">-</span> alpha_bar[t]) <span class="op">*</span> noise_pred) <span class="op">+</span> sigma_t_sq<span class="op">**</span><span class="fl">0.5</span> <span class="op">*</span> torch.randn_like(xt) </span>
 <span id="cb9-16"><a aria-hidden="true" href="#cb9-16" tabindex="-1"></a>    <span class="cf">return</span> xt_prev </span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>接著我們代入我們訓練好的模型來預測噪聲，採樣鏈路就通了。</p>
+<p>接著我们代入我们训练好的模型来预测噪声，采样链路就通了。</p>
 <div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a aria-hidden="true" href="#cb10-1" tabindex="-1"></a><span class="at">@torch.inference_mode</span>()</span>
 <span id="cb10-2"><a aria-hidden="true" href="#cb10-2" tabindex="-1"></a><span class="kw">def</span> denoise(t, batch_size, xT):</span>
 <span id="cb10-3"><a aria-hidden="true" href="#cb10-3" tabindex="-1"></a>    <span class="cf">if</span> t <span class="op">==</span> T: <span class="cf">return</span> [(T, xT)]</span>
@@ -630,31 +640,31 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 <span id="cb10-13"><a aria-hidden="true" href="#cb10-13" tabindex="-1"></a>batch_size <span class="op">=</span> <span class="dv">50</span> </span>
 <span id="cb10-14"><a aria-hidden="true" href="#cb10-14" tabindex="-1"></a>xT <span class="op">=</span> torch.randn(batch_size)</span>
 <span id="cb10-15"><a aria-hidden="true" href="#cb10-15" tabindex="-1"></a>sample_trace <span class="op">=</span> denoise(<span class="dv">0</span>, batch_size, xT<span class="op">=</span>xT)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>繪圖代碼</p>
+<p>绘图代码</p>
 <div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a aria-hidden="true" href="#cb11-1" tabindex="-1"></a><span class="cf">for</span> b <span class="kw">in</span> <span class="bu">range</span>(batch_size):</span>
 <span id="cb11-2"><a aria-hidden="true" href="#cb11-2" tabindex="-1"></a>    plt.plot([it[<span class="dv">0</span>] <span class="cf">for</span> it <span class="kw">in</span> sample_trace], [it[<span class="dv">1</span>][b] <span class="cf">for</span> it <span class="kw">in</span> sample_trace], alpha<span class="op">=</span><span class="fl">0.2</span>)</span>
-<span id="cb11-3"><a aria-hidden="true" href="#cb11-3" tabindex="-1"></a><span class="co"># x軸反轉</span></span>
+<span id="cb11-3"><a aria-hidden="true" href="#cb11-3" tabindex="-1"></a><span class="co"># x轴反转</span></span>
 <span id="cb11-4"><a aria-hidden="true" href="#cb11-4" tabindex="-1"></a>plt.xlim(T, <span class="dv">0</span>)</span>
 <span id="cb11-5"><a aria-hidden="true" href="#cb11-5" tabindex="-1"></a>plt.xlabel(<span class="st">'t'</span>)</span>
 <span id="cb11-6"><a aria-hidden="true" href="#cb11-6" tabindex="-1"></a>plt.ylabel(<span class="st">'x'</span>)</span>
 <span id="cb11-7"><a aria-hidden="true" href="#cb11-7" tabindex="-1"></a>plt.show()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div>
-<p><img class="img-fluid" src="ddpm_ddim_20250824/figure-html/cell-11-output-1.png"/></p>
+<p><img class="img-fluid" src="/assets/ddpm_ddim_20250824/figure-html/cell-11-output-1.png"/></p>
 </div>
-<p>用我們訓練好的模型，可以繪製出如圖所示的採樣過程。可以看到，出發點服從標準正態分佈。對於任意出發點，模型都很好地給出了一條反向去噪路線，最終把它們推到一個合適的終點。</p>
+<p>用我们训练好的模型，可以绘制出如图所示的采样过程。可以看到，出发点服从标准正态分布。对于任意出发点，模型都很好地给出了一条反向去噪路线，最终把它们推到一个合适的终点。</p>
 </section>
 </section>
 <section class="level2" id="ddpm的採樣可以跳步嗎">
-<h2 class="anchored" data-anchor-id="ddpm的採樣可以跳步嗎">DDPM的採樣可以跳步嗎</h2>
-<p>在訓練的時候，我們設置了<span class="math inline">\(T=1000\)</span>的擴散步長，這使得我們在採樣的時候也得採樣<span class="math inline">\(1000\)</span>步。對於真實的任務，這會非常花時間。</p>
-<p>但是，很幸運，DDPM的採樣是可以跳步的。</p>
-<p>回想起我們是怎麼訓練和採樣的。我們以<span class="math inline">\(\vx_t\)</span>和<span class="math inline">\(t\)</span>作為輸入，預測<span class="math inline">\(\vx_0\)</span>。然後我們以預測的<span class="math inline">\(\vx_0\)</span>代入<a class="quarto-xref" href="#eq-tilde-mu">式 6</a>得到對<span class="math inline">\(\vx_{t-1}\)</span>的預測. 這一套流程完全可以推廣到跳步採樣的情形。</p>
-<p>我們仔細觀察<a class="quarto-xref" href="#eq-mu-theta">式 9</a>（複製粘貼到這）： <span class="math display">\[
+<h2 class="anchored" data-anchor-id="ddpm的採樣可以跳步嗎">DDPM的采样可以跳步吗</h2>
+<p>在训练的时候，我们设置了<span class="math inline">\(T=1000\)</span>的扩散步长，这使得我们在采样的时候也得采样<span class="math inline">\(1000\)</span>步。对于真实的任务，这会非常花时间。</p>
+<p>但是，很幸运，DDPM的采样是可以跳步的。</p>
+<p>回想起我们是怎么训练和采样的。我们以<span class="math inline">\(\vx_t\)</span>和<span class="math inline">\(t\)</span>作为输入，预测<span class="math inline">\(\vx_0\)</span>。然后我们以预测的<span class="math inline">\(\vx_0\)</span>代入<a class="quarto-xref" href="#eq-tilde-mu">式 6</a>得到对<span class="math inline">\(\vx_{t-1}\)</span>的预测. 这一套流程完全可以推广到跳步采样的情形。</p>
+<p>我们仔细观察<a class="quarto-xref" href="#eq-mu-theta">式 9</a>（复制粘贴到这）： <span class="math display">\[
 \vmu_\vtheta(\vx_t, t)=\frac{1}{\sqrt{\alpha_t}}\left(\vx_t - \frac{\beta_t}{\sqrt{1 - \bar\alpha_t}}\vec\epsilon_\vtheta(\vx_t, t)\right)
 \]</span></p>
 <p>注意到公式使用了<span class="math inline">\(\alpha_t\)</span>和<span class="math inline">\(\beta_t = 1 - \alpha_t\)</span>，而<span class="math inline">\(\alpha_t = {\bar\alpha_t\over \bar\alpha_{t-1}}\)</span>.</p>
-<p>顯然，只要我們將所有的<span class="math inline">\(\alpha_t\)</span>替換為<span class="math inline">\({\bar\alpha_t \over \bar\alpha_{t-k}}\)</span>，就可以得到跳<span class="math inline">\(k\)</span>步採樣時的公式。</p>
-<p>據此，我可以寫出如下的跳步採樣邏輯（使用先前訓練好的模型，但是只在採樣的時候跳步）。</p>
+<p>显然，只要我们将所有的<span class="math inline">\(\alpha_t\)</span>替换为<span class="math inline">\({\bar\alpha_t \over \bar\alpha_{t-k}}\)</span>，就可以得到跳<span class="math inline">\(k\)</span>步采样时的公式。</p>
+<p>据此，我可以写出如下的跳步采样逻辑（使用先前训练好的模型，但是只在采样的时候跳步）。</p>
 <div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a aria-hidden="true" href="#cb12-1" tabindex="-1"></a><span class="kw">def</span> ddpm_backward(</span>
 <span id="cb12-2"><a aria-hidden="true" href="#cb12-2" tabindex="-1"></a>    xt, </span>
 <span id="cb12-3"><a aria-hidden="true" href="#cb12-3" tabindex="-1"></a>    noise_pred,</span>
@@ -662,9 +672,9 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 <span id="cb12-5"><a aria-hidden="true" href="#cb12-5" tabindex="-1"></a>    i,</span>
 <span id="cb12-6"><a aria-hidden="true" href="#cb12-6" tabindex="-1"></a>):</span>
 <span id="cb12-7"><a aria-hidden="true" href="#cb12-7" tabindex="-1"></a>    <span class="co">'''</span></span>
-<span id="cb12-8"><a aria-hidden="true" href="#cb12-8" tabindex="-1"></a><span class="co">    DDPM的跳步採樣策略。</span></span>
-<span id="cb12-9"><a aria-hidden="true" href="#cb12-9" tabindex="-1"></a><span class="co">    這裡tau是一個[0, 1, 2, 3, ... T]的子序列，例如</span></span>
-<span id="cb12-10"><a aria-hidden="true" href="#cb12-10" tabindex="-1"></a><span class="co">    [0, 2, 4, 6, ..., T]，決定了如何跳步</span></span>
+<span id="cb12-8"><a aria-hidden="true" href="#cb12-8" tabindex="-1"></a><span class="co">    DDPM的跳步采样策略。</span></span>
+<span id="cb12-9"><a aria-hidden="true" href="#cb12-9" tabindex="-1"></a><span class="co">    这里tau是一个[0, 1, 2, 3, ... T]的子序列，例如</span></span>
+<span id="cb12-10"><a aria-hidden="true" href="#cb12-10" tabindex="-1"></a><span class="co">    [0, 2, 4, 6, ..., T]，决定了如何跳步</span></span>
 <span id="cb12-11"><a aria-hidden="true" href="#cb12-11" tabindex="-1"></a><span class="co">    '''</span></span>
 <span id="cb12-12"><a aria-hidden="true" href="#cb12-12" tabindex="-1"></a>    <span class="cf">assert</span> i <span class="op">&gt;</span> <span class="dv">0</span> </span>
 <span id="cb12-13"><a aria-hidden="true" href="#cb12-13" tabindex="-1"></a>    t <span class="op">=</span> tau[i]</span>
@@ -677,7 +687,7 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 <span id="cb12-20"><a aria-hidden="true" href="#cb12-20" tabindex="-1"></a></span>
 <span id="cb12-21"><a aria-hidden="true" href="#cb12-21" tabindex="-1"></a><span class="at">@torch.inference_mode</span>()</span>
 <span id="cb12-22"><a aria-hidden="true" href="#cb12-22" tabindex="-1"></a><span class="kw">def</span> denoise(t, batch_size, step_size, xT): </span>
-<span id="cb12-23"><a aria-hidden="true" href="#cb12-23" tabindex="-1"></a>    <span class="co"># 該函數示範了如何利用ddpm_backward進行採樣。</span></span>
+<span id="cb12-23"><a aria-hidden="true" href="#cb12-23" tabindex="-1"></a>    <span class="co"># 该函数示范了如何利用ddpm_backward进行采样。</span></span>
 <span id="cb12-24"><a aria-hidden="true" href="#cb12-24" tabindex="-1"></a>    <span class="cf">if</span> t <span class="op">==</span> T: <span class="cf">return</span> [(T, xT)]</span>
 <span id="cb12-25"><a aria-hidden="true" href="#cb12-25" tabindex="-1"></a>    </span>
 <span id="cb12-26"><a aria-hidden="true" href="#cb12-26" tabindex="-1"></a>    tau <span class="op">=</span> <span class="bu">list</span>(<span class="bu">range</span>(T))[::step_size] <span class="op">+</span> [T]</span>
@@ -687,8 +697,8 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 <span id="cb12-30"><a aria-hidden="true" href="#cb12-30" tabindex="-1"></a>    epsilon <span class="op">=</span> pred_noise(theta, x_next, torch.ones(batch_size) <span class="op">*</span> t_next)</span>
 <span id="cb12-31"><a aria-hidden="true" href="#cb12-31" tabindex="-1"></a>    x_t <span class="op">=</span> ddpm_backward(x_next, epsilon, tau, tau.index(t) <span class="op">+</span> <span class="dv">1</span>)</span>
 <span id="cb12-32"><a aria-hidden="true" href="#cb12-32" tabindex="-1"></a>    <span class="cf">return</span> [(t, x_t), (t_next, x_next), <span class="op">*</span>history]</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>下面的圖像顯示了，訓練好的DDPM模型允許我們在採樣時跳步，但不損失太多採樣質量。</p>
-<p>繪圖代碼</p>
+<p>下面的图像显示了，训练好的DDPM模型允许我们在采样时跳步，但不损失太多采样质量。</p>
+<p>绘图代码</p>
 <div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a aria-hidden="true" href="#cb13-1" tabindex="-1"></a><span class="kw">def</span> plot_denoise(step_size):</span>
 <span id="cb13-2"><a aria-hidden="true" href="#cb13-2" tabindex="-1"></a>    sample_trace <span class="op">=</span> denoise(<span class="dv">0</span>, batch_size, step_size<span class="op">=</span>step_size, xT<span class="op">=</span>xT)</span>
 <span id="cb13-3"><a aria-hidden="true" href="#cb13-3" tabindex="-1"></a>    ax <span class="op">=</span> plt.gca()</span>
@@ -698,7 +708,7 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 <span id="cb13-7"><a aria-hidden="true" href="#cb13-7" tabindex="-1"></a>            [it[<span class="dv">1</span>][b] <span class="cf">for</span> it <span class="kw">in</span> sample_trace], </span>
 <span id="cb13-8"><a aria-hidden="true" href="#cb13-8" tabindex="-1"></a>            alpha<span class="op">=</span><span class="fl">0.2</span></span>
 <span id="cb13-9"><a aria-hidden="true" href="#cb13-9" tabindex="-1"></a>        )</span>
-<span id="cb13-10"><a aria-hidden="true" href="#cb13-10" tabindex="-1"></a>    <span class="co"># x軸反轉</span></span>
+<span id="cb13-10"><a aria-hidden="true" href="#cb13-10" tabindex="-1"></a>    <span class="co"># x轴反转</span></span>
 <span id="cb13-11"><a aria-hidden="true" href="#cb13-11" tabindex="-1"></a>    ax.set_ylim(<span class="op">-</span><span class="dv">4</span>, <span class="dv">4</span>)</span>
 <span id="cb13-12"><a aria-hidden="true" href="#cb13-12" tabindex="-1"></a>    ax.set_xlim(T, <span class="dv">0</span>)</span>
 <span id="cb13-13"><a aria-hidden="true" href="#cb13-13" tabindex="-1"></a>    ax.set_xlabel(<span class="st">'t'</span>)</span>
@@ -724,9 +734,9 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 <span id="cb13-33"><a aria-hidden="true" href="#cb13-33" tabindex="-1"></a>plot_denoise(<span class="dv">128</span>)</span>
 <span id="cb13-34"><a aria-hidden="true" href="#cb13-34" tabindex="-1"></a>plt.show()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div>
-<p><img class="img-fluid" src="ddpm_ddim_20250824/figure-html/cell-13-output-1.png"/></p>
+<p><img class="img-fluid" src="/assets/ddpm_ddim_20250824/figure-html/cell-13-output-1.png"/></p>
 </div>
-<p>到此，我說明了DDPM的一種可行的跳步技巧。我想借這個簡單的分析引出DDIM這篇文章。我們將會看到對DDPM模型的採樣不必局限於原論文的馬爾科夫鏈的形式。</p>
+<p>到此，我说明了DDPM的一种可行的跳步技巧。我想借这个简单的分析引出DDIM这篇文章。我们将会看到对DDPM模型的采样不必局限于原论文的马尔科夫链的形式。</p>
 <div class="callout callout-style-simple callout-none no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -741,8 +751,8 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>本文將符號統一到DDPM論文<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>的形式，與DDIM<span class="citation" data-cites="song2020denoising"><sup>[<a href="#ref-song2020denoising" role="doc-biblioref">2</a>]</sup></span>的主要差異是，DDIM中的<span class="math inline">\(\alpha_t\)</span>對應DDPM中的<span class="math inline">\(\bar\alpha_t\)</span>.</p>
-<p>如果讀者對照原論文閱讀，請留心這一差異。</p>
+<p>本文将符号统一到DDPM论文<span class="citation" data-cites="ho2020denoising"><sup>[<a href="#ref-ho2020denoising" role="doc-biblioref">1</a>]</sup></span>的形式，与DDIM<span class="citation" data-cites="song2020denoising"><sup>[<a href="#ref-song2020denoising" role="doc-biblioref">2</a>]</sup></span>的主要差异是，DDIM中的<span class="math inline">\(\alpha_t\)</span>对应DDPM中的<span class="math inline">\(\bar\alpha_t\)</span>.</p>
+<p>如果读者对照原论文阅读，请留心这一差异。</p>
 </div>
 </div>
 </div>
@@ -750,21 +760,21 @@ L_{t-1} &amp;\doteq \E_{\vx_0,\vepsilon} \left[\frac{1}{2\sigma_t^2} \left\Vert 
 </section>
 <section class="level2" id="ddim">
 <h2 class="anchored" data-anchor-id="ddim">DDIM</h2>
-<p>回想起DDPM首先假設<span class="math inline">\(q(\vx_t|\vx_0, \vx_1, \dots, \vx_{t-1}) = q(\vx_t|\vx_{t-1})\)</span>，並且規定了<span class="math inline">\(q(\vx_t|\vx_{t-1})\)</span>的具體形式，然後得到<span class="math inline">\(q(\vx_t|\vx_0) = \N(\vx_t; \sqrt{\bar\alpha_t}\vx_0, (1 - \bar\alpha_t)\mI).\)</span> 但是反過來思考，對於同一個<span class="math inline">\(q(\vx_t|\vx_0)\)</span>，前向過程可以有很多種。</p>
-<p>例如我們先前討論了從<span class="math inline">\(\vx_{t-k}\)</span>到<span class="math inline">\(\vx_t\)</span>的跳步。我們完全可以認為<span class="math inline">\(\vx_t\)</span>是直接由<span class="math inline">\(\vx_{t-k}\)</span>生成的，而<span class="math inline">\(t-k\)</span>和<span class="math inline">\(t\)</span>之間的樣本並不存在。這並不會改變<span class="math inline">\(q(\vx_t|\vx_0).\)</span></p>
-<p>前向過程甚至不必是馬爾科夫過程，比如可以是<span class="math inline">\(q(\vx_t|\vx_{t-1}, \vx_0)\)</span>的形式。</p>
+<p>回想起DDPM首先假设<span class="math inline">\(q(\vx_t|\vx_0, \vx_1, \dots, \vx_{t-1}) = q(\vx_t|\vx_{t-1})\)</span>，并且规定了<span class="math inline">\(q(\vx_t|\vx_{t-1})\)</span>的具体形式，然后得到<span class="math inline">\(q(\vx_t|\vx_0) = \N(\vx_t; \sqrt{\bar\alpha_t}\vx_0, (1 - \bar\alpha_t)\mI).\)</span> 但是反过来思考，对于同一个<span class="math inline">\(q(\vx_t|\vx_0)\)</span>，前向过程可以有很多种。</p>
+<p>例如我们先前讨论了从<span class="math inline">\(\vx_{t-k}\)</span>到<span class="math inline">\(\vx_t\)</span>的跳步。我们完全可以认为<span class="math inline">\(\vx_t\)</span>是直接由<span class="math inline">\(\vx_{t-k}\)</span>生成的，而<span class="math inline">\(t-k\)</span>和<span class="math inline">\(t\)</span>之间的样本并不存在。这并不会改变<span class="math inline">\(q(\vx_t|\vx_0).\)</span></p>
+<p>前向过程甚至不必是马尔科夫过程，比如可以是<span class="math inline">\(q(\vx_t|\vx_{t-1}, \vx_0)\)</span>的形式。</p>
 <section class="level3" id="前向過程-1">
-<h3 class="anchored" data-anchor-id="前向過程-1">前向過程</h3>
-<p>綜上所述，DDIM只關心邊際分佈為</p>
+<h3 class="anchored" data-anchor-id="前向過程-1">前向过程</h3>
+<p>综上所述，DDIM只关心边际分布为</p>
 <p><span class="math display">\[
 q(\vx_t|\vx_0) = \N(\vx_t; \sqrt{\bar\alpha_t}\vx_0, (1 - \bar\alpha_t)\mI)
 \]</span></p>
-<p>的擴散模型。只要邊際分佈滿足這個條件，前向過程的具體形式不重要。</p>
+<p>的扩散模型。只要边际分布满足这个条件，前向过程的具体形式不重要。</p>
 </section>
 <section class="level3" id="反向過程-1">
-<h3 class="anchored" data-anchor-id="反向過程-1">反向過程</h3>
-<p>和DDPM一樣，DDIM同樣是先給出<span class="math inline">\(q(\vx_{t-1}|\vx_t, \vx_0)\)</span>，然後用<span class="math inline">\(p_\vtheta(\vx_{t-1}|\vx_t)\)</span>去擬合它。</p>
-<p>因為DDIM不假設<span class="math inline">\(q(\vx_t|\vx_{t-1})\)</span>的具體形式，所以<span class="math inline">\(q(\vx_{t-1}|\vx_t, \vx_0)\)</span>推導方式和DDPM的區別很大。這裡先引用一些有用的公式。</p>
+<h3 class="anchored" data-anchor-id="反向過程-1">反向过程</h3>
+<p>和DDPM一样，DDIM同样是先给出<span class="math inline">\(q(\vx_{t-1}|\vx_t, \vx_0)\)</span>，然后用<span class="math inline">\(p_\vtheta(\vx_{t-1}|\vx_t)\)</span>去拟合它。</p>
+<p>因为DDIM不假设<span class="math inline">\(q(\vx_t|\vx_{t-1})\)</span>的具体形式，所以<span class="math inline">\(q(\vx_{t-1}|\vx_t, \vx_0)\)</span>推导方式和DDPM的区别很大。这里先引用一些有用的公式。</p>
 <div class="callout callout-style-simple callout-none no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -779,7 +789,7 @@ q(\vx_t|\vx_0) = \N(\vx_t; \sqrt{\bar\alpha_t}\vx_0, (1 - \bar\alpha_t)\mI)
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>此處摘錄<em>PRML</em>一書中2.115節的相關結論如下：</p>
+<p>此处摘录<em>PRML</em>一书中2.115节的相关结论如下：</p>
 <p>如果已知</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -787,14 +797,14 @@ p(\vx) &amp;= \N(\vx|\vmu, \Lambda^{-1})\\
 p(\vy|\vx) &amp;= \N(\vy|A\vx+\vec b , L^{-1})
 \end{aligned}
 \]</span></p>
-<p>那麼 <span class="math display">\[
+<p>那么 <span class="math display">\[
 p(\vy) = \N(\vy|A\vmu+\vec b, L^{-1} + A\Lambda^{-1}A^T)
 \]</span></p>
 </div>
 </div>
 </div>
 </div>
-<p>根據以上結論，我們嘗試回答這個問題：</p>
+<p>根据以上结论，我们尝试回答这个问题：</p>
 <p>已知</p>
 <p><span class="math display">\[
 q(\vx_t| \vx_0) = \N(\vx_t; \sqrt{\bar\alpha_t}\vx_0, (1- \bar\alpha_t)\mI)
@@ -803,15 +813,15 @@ q(\vx_t| \vx_0) = \N(\vx_t; \sqrt{\bar\alpha_t}\vx_0, (1- \bar\alpha_t)\mI)
 <p><span class="math display">\[
 q(\vx_{t-1}|\vx_0) = \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0, (1- \bar\alpha_{t-1})\mI),
 \]</span></p>
-<p>問<span class="math inline">\(q(\vx_{t-1}|\vx_t, \vx_0)\)</span>應該是什麼？</p>
-<p>假設</p>
+<p>问<span class="math inline">\(q(\vx_{t-1}|\vx_t, \vx_0)\)</span>应该是什么？</p>
+<p>假设</p>
 <p><span class="math display">\[
 q(\vx_{t-1}|\vx_t, \vx_0) := \N(\vx_{t-1}; A\vx_t + \vec b, \Sigma_3),
 \]</span></p>
-<p>但是<span class="math inline">\(A,\vec b,\Sigma_3\)</span>是矩陣或者向量，參數太多。為了使方程有解，我們需要減少未知參數量，改為這樣構造 <span id="eq-gt-denoise-construct"><span class="math display">\[
+<p>但是<span class="math inline">\(A,\vec b,\Sigma_3\)</span>是矩阵或者向量，参数太多。为了使方程有解，我们需要减少未知参数量，改为这样构造 <span id="eq-gt-denoise-construct"><span class="math display">\[
 q(\vx_{t-1}|\vx_t, \vx_0) := \N(\vx_{t-1}; a\vx_t + b, \sigma_t^2\mI). ~~(a &gt; 0)
 \tag{13}
-\]</span></span> 於是我們可以得到這樣的方程。</p>
+\]</span></span> 于是我们可以得到这样的方程。</p>
 <p><span class="math display">\[
 \left\{
 \begin{aligned}
@@ -820,7 +830,7 @@ q(\vx_{t-1}|\vx_t, \vx_0) := \N(\vx_{t-1}; a\vx_t + b, \sigma_t^2\mI). ~~(a &gt;
 \end{aligned}
 \right.
 \]</span></p>
-<p>假設<span class="math inline">\(\sigma_t\)</span>是一個由我們自行決定的參數，那麼未知數就只有<span class="math inline">\(a\)</span>和<span class="math inline">\(b\)</span>. 解得 <span class="math display">\[
+<p>假设<span class="math inline">\(\sigma_t\)</span>是一个由我们自行决定的参数，那么未知数就只有<span class="math inline">\(a\)</span>和<span class="math inline">\(b\)</span>. 解得 <span class="math display">\[
 \left\{
 \begin{aligned}
 a &amp;= \sqrt{\frac{1 - \bar\alpha_{t-1} - \sigma_t^2}{1 - \bar\alpha_t}} \\
@@ -834,8 +844,8 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; a\vx_t + b, \sigma_t^2\mI) \\
     &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \sqrt{\frac{1 - \bar\alpha_{t-1} - \sigma_t^2}{1 - \bar\alpha_t}}(\vx_t - \sqrt{\bar\alpha_t}\vx_0), \sigma_t^2\mI) \\
 \end{aligned}
 \]</span></p>
-<p>就像DDPM做的那樣，將上式中的<span class="math inline">\(\vx_0\)</span>替換為我們的預測值，我們就可以構造出從<span class="math inline">\(\vx_t\)</span>到<span class="math inline">\(\vx_{t-1}\)</span>的反向過程。可以直接預測<span class="math inline">\(\vx_0\)</span>，也可以通過預測<span class="math inline">\(\vepsilon\)</span>間接預測<span class="math inline">\(\vx_0\)</span>.</p>
-<p>我們說DDPM是DDIM的特例。將<span class="math inline">\(\sigma_t^2\)</span>設為<span class="math inline">\(\tilde{\beta_t}:=\frac{1 - \bar{\alpha}_{t-1}}{1 - \bar\alpha_t}\beta_t\)</span>，我們就能看到這一點。這個時候</p>
+<p>就像DDPM做的那样，将上式中的<span class="math inline">\(\vx_0\)</span>替换为我们的预测值，我们就可以构造出从<span class="math inline">\(\vx_t\)</span>到<span class="math inline">\(\vx_{t-1}\)</span>的反向过程。可以直接预测<span class="math inline">\(\vx_0\)</span>，也可以通过预测<span class="math inline">\(\vepsilon\)</span>间接预测<span class="math inline">\(\vx_0\)</span>.</p>
+<p>我们说DDPM是DDIM的特例。将<span class="math inline">\(\sigma_t^2\)</span>设为<span class="math inline">\(\tilde{\beta_t}:=\frac{1 - \bar{\alpha}_{t-1}}{1 - \bar\alpha_t}\beta_t\)</span>，我们就能看到这一点。这个时候</p>
 <p><span class="math display">\[
 \begin{aligned}
 q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \sqrt{\frac{1 - \bar\alpha_{t-1} - \sigma_t^2}{1 - \bar\alpha_t}}(\vx_t - \sqrt{\bar\alpha_t}\vx_0), \sigma_t^2\mI) \\
@@ -851,18 +861,18 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \s
 &amp;= \N(\vx_{t-1}; \frac{\sqrt{\bar\alpha_{t-1}}\beta_t}{1 - \bar\alpha_t}\vx_0 +  \frac{\sqrt{\alpha_t}(1 - \bar\alpha_{t-1})}{1 - \bar\alpha_t}\vx_t , \tilde{\beta_t}\mI) \\
 \end{aligned}
 \]</span></p>
-<p>總而言之，DDIM在反向過程中引入了一個<span class="math inline">\(\sigma_t\)</span>作為參數。而DDPM是<span class="math inline">\(\sigma^2_t = \tilde{\beta}_t\)</span>時的特例。</p>
-<p>那麼，<span class="math inline">\(\sigma_t\)</span>參數的選擇是否影響優化目標？是否需要我們重新訓練DDPM模型呢？</p>
+<p>总而言之，DDIM在反向过程中引入了一个<span class="math inline">\(\sigma_t\)</span>作为参数。而DDPM是<span class="math inline">\(\sigma^2_t = \tilde{\beta}_t\)</span>时的特例。</p>
+<p>那么，<span class="math inline">\(\sigma_t\)</span>参数的选择是否影响优化目标？是否需要我们重新训练DDPM模型呢？</p>
 </section>
 <section class="level3" id="優化目標-1">
-<h3 class="anchored" data-anchor-id="優化目標-1">優化目標</h3>
-<p>簡單來說，重新選擇<span class="math inline">\(\sigma_t\)</span>參數不需要重新訓練DDPM模型。因為DDPM的訓練目標是以<span class="math inline">\(\vx_t\)</span>和<span class="math inline">\(t\)</span>作為輸入，預測<span class="math inline">\(\vx_0\)</span>. 只要<span class="math inline">\(\vx_t\)</span>的分佈沒有改變，那就不需要重新訓練。</p>
-<p>唯一的區別是，<span class="math inline">\(\sigma_t\)</span>可能會影響不同時刻的損失的權重。類似<a class="quarto-xref" href="#eq-loss-tminus1">式 12</a>的討論，<span class="math inline">\(\sigma_t\)</span>可能會出現在權重項中。但是同樣的，我們在實際的簡化版損失函數中會將權重刪除。</p>
+<h3 class="anchored" data-anchor-id="優化目標-1">优化目标</h3>
+<p>简单来说，重新选择<span class="math inline">\(\sigma_t\)</span>参数不需要重新训练DDPM模型。因为DDPM的训练目标是以<span class="math inline">\(\vx_t\)</span>和<span class="math inline">\(t\)</span>作为输入，预测<span class="math inline">\(\vx_0\)</span>. 只要<span class="math inline">\(\vx_t\)</span>的分布没有改变，那就不需要重新训练。</p>
+<p>唯一的区别是，<span class="math inline">\(\sigma_t\)</span>可能会影响不同时刻的损失的权重。类似<a class="quarto-xref" href="#eq-loss-tminus1">式 12</a>的讨论，<span class="math inline">\(\sigma_t\)</span>可能会出现在权重项中。但是同样的，我们在实际的简化版损失函数中会将权重删除。</p>
 </section>
 <section class="level3" id="採樣-1">
-<h3 class="anchored" data-anchor-id="採樣-1">採樣</h3>
-<p>接下來，我們用代碼實現DDIM的採樣過程。 和前面一樣，我們會特別關注在子序列<code>tau</code>上的跳步採樣。</p>
-<p>同時，正如DDIM特地指出的，<span class="math inline">\(\sigma_t\)</span>可以有各種不同的選擇。例如<span class="math inline">\(\sigma_t\)</span>可以取為0，這時候採樣過程將會完全失去隨機性。</p>
+<h3 class="anchored" data-anchor-id="採樣-1">采样</h3>
+<p>接下来，我们用代码实现DDIM的采样过程。 和前面一样，我们会特别关注在子序列<code>tau</code>上的跳步采样。</p>
+<p>同时，正如DDIM特地指出的，<span class="math inline">\(\sigma_t\)</span>可以有各种不同的选择。例如<span class="math inline">\(\sigma_t\)</span>可以取为0，这时候采样过程将会完全失去随机性。</p>
 <div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a aria-hidden="true" href="#cb14-1" tabindex="-1"></a><span class="im">from</span> typing <span class="im">import</span> Literal </span>
 <span id="cb14-2"><a aria-hidden="true" href="#cb14-2" tabindex="-1"></a></span>
 <span id="cb14-3"><a aria-hidden="true" href="#cb14-3" tabindex="-1"></a><span class="kw">def</span> ddim_backward(</span>
@@ -879,21 +889,21 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \s
 <span id="cb14-14"><a aria-hidden="true" href="#cb14-14" tabindex="-1"></a>    alpha_prod <span class="op">=</span> alpha_bar[t] <span class="op">/</span> alpha_bar[t_prev]</span>
 <span id="cb14-15"><a aria-hidden="true" href="#cb14-15" tabindex="-1"></a>    tilde_beta <span class="op">=</span> (<span class="dv">1</span> <span class="op">-</span> alpha_bar[t_prev]) <span class="op">/</span> (<span class="dv">1</span> <span class="op">-</span> alpha_bar[t]) <span class="op">*</span> (<span class="dv">1</span> <span class="op">-</span> alpha_prod)</span>
 <span id="cb14-16"><a aria-hidden="true" href="#cb14-16" tabindex="-1"></a></span>
-<span id="cb14-17"><a aria-hidden="true" href="#cb14-17" tabindex="-1"></a>    <span class="co"># 我們允許sigma_t取0</span></span>
+<span id="cb14-17"><a aria-hidden="true" href="#cb14-17" tabindex="-1"></a>    <span class="co"># 我们允许sigma_t取0</span></span>
 <span id="cb14-18"><a aria-hidden="true" href="#cb14-18" tabindex="-1"></a>    sigma_t_sq <span class="op">=</span> tilde_beta <span class="cf">if</span> sigma_style <span class="op">==</span> <span class="st">'ddpm'</span> <span class="cf">else</span> <span class="dv">0</span> </span>
 <span id="cb14-19"><a aria-hidden="true" href="#cb14-19" tabindex="-1"></a></span>
 <span id="cb14-20"><a aria-hidden="true" href="#cb14-20" tabindex="-1"></a>    x0_pred <span class="op">=</span> (xt <span class="op">-</span> (<span class="dv">1</span> <span class="op">-</span> alpha_bar[t])<span class="op">**</span><span class="fl">0.5</span> <span class="op">*</span> noise_pred) <span class="op">/</span> (alpha_bar[t]<span class="op">**</span><span class="fl">0.5</span>)</span>
 <span id="cb14-21"><a aria-hidden="true" href="#cb14-21" tabindex="-1"></a></span>
 <span id="cb14-22"><a aria-hidden="true" href="#cb14-22" tabindex="-1"></a>    xt_prev <span class="op">=</span> (</span>
-<span id="cb14-23"><a aria-hidden="true" href="#cb14-23" tabindex="-1"></a>        <span class="co"># 1. 對x0的預測</span></span>
+<span id="cb14-23"><a aria-hidden="true" href="#cb14-23" tabindex="-1"></a>        <span class="co"># 1. 对x0的预测</span></span>
 <span id="cb14-24"><a aria-hidden="true" href="#cb14-24" tabindex="-1"></a>        alpha_bar[t_prev]<span class="op">**</span><span class="fl">0.5</span> <span class="op">*</span> x0_pred </span>
-<span id="cb14-25"><a aria-hidden="true" href="#cb14-25" tabindex="-1"></a>        <span class="co"># 2. 從x0到xt的向量</span></span>
+<span id="cb14-25"><a aria-hidden="true" href="#cb14-25" tabindex="-1"></a>        <span class="co"># 2. 从x0到xt的向量</span></span>
 <span id="cb14-26"><a aria-hidden="true" href="#cb14-26" tabindex="-1"></a>        <span class="op">+</span> <span class="bu">max</span>(<span class="dv">0</span>, <span class="dv">1</span> <span class="op">-</span> alpha_bar[t_prev] <span class="op">-</span> sigma_t_sq)<span class="op">**</span><span class="fl">0.5</span> <span class="op">*</span> noise_pred </span>
-<span id="cb14-27"><a aria-hidden="true" href="#cb14-27" tabindex="-1"></a>        <span class="co"># 3. 隨機噪聲</span></span>
+<span id="cb14-27"><a aria-hidden="true" href="#cb14-27" tabindex="-1"></a>        <span class="co"># 3. 随机噪声</span></span>
 <span id="cb14-28"><a aria-hidden="true" href="#cb14-28" tabindex="-1"></a>        <span class="op">+</span> sigma_t_sq<span class="op">**</span><span class="fl">0.5</span> <span class="op">*</span> torch.randn_like(xt)</span>
 <span id="cb14-29"><a aria-hidden="true" href="#cb14-29" tabindex="-1"></a>    )</span>
 <span id="cb14-30"><a aria-hidden="true" href="#cb14-30" tabindex="-1"></a>    <span class="cf">return</span> xt_prev </span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>同樣地，我們基於<code>ddim_backward</code>實現一個完整的denoise過程：</p>
+<p>同样地，我们基于<code>ddim_backward</code>实现一个完整的denoise过程：</p>
 <div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a aria-hidden="true" href="#cb15-1" tabindex="-1"></a><span class="at">@torch.inference_mode</span>()</span>
 <span id="cb15-2"><a aria-hidden="true" href="#cb15-2" tabindex="-1"></a><span class="kw">def</span> denoise(t, batch_size, step_size, xT, sigma_style<span class="op">=</span><span class="st">'ddpm'</span>):</span>
 <span id="cb15-3"><a aria-hidden="true" href="#cb15-3" tabindex="-1"></a>    <span class="cf">if</span> t <span class="op">==</span> T: <span class="cf">return</span> [(T, xT)]</span>
@@ -910,8 +920,8 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \s
 <span id="cb15-14"><a aria-hidden="true" href="#cb15-14" tabindex="-1"></a>batch_size <span class="op">=</span> <span class="dv">50</span> </span>
 <span id="cb15-15"><a aria-hidden="true" href="#cb15-15" tabindex="-1"></a>xT <span class="op">=</span> torch.randn(batch_size)</span>
 <span id="cb15-16"><a aria-hidden="true" href="#cb15-16" tabindex="-1"></a>sample_trace_1 <span class="op">=</span> denoise(<span class="dv">0</span>, batch_size, step_size<span class="op">=</span><span class="dv">1</span>, xT<span class="op">=</span>xT)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>至此我們就實現了DDIM採樣。這裡繪製一張圖來展示採樣過程。</p>
-<p>繪圖代碼</p>
+<p>至此我们就实现了DDIM采样。这里绘制一张图来展示采样过程。</p>
+<p>绘图代码</p>
 <div class="sourceCode" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a aria-hidden="true" href="#cb16-1" tabindex="-1"></a><span class="kw">def</span> plot_denoise(step_size, sigma_style<span class="op">=</span><span class="st">'ddpm'</span>):</span>
 <span id="cb16-2"><a aria-hidden="true" href="#cb16-2" tabindex="-1"></a>    sample_trace <span class="op">=</span> denoise(<span class="dv">0</span>, batch_size, step_size<span class="op">=</span>step_size, xT<span class="op">=</span>xT, sigma_style<span class="op">=</span>sigma_style)</span>
 <span id="cb16-3"><a aria-hidden="true" href="#cb16-3" tabindex="-1"></a>    ax <span class="op">=</span> plt.gca()</span>
@@ -921,7 +931,7 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \s
 <span id="cb16-7"><a aria-hidden="true" href="#cb16-7" tabindex="-1"></a>            [it[<span class="dv">1</span>][b] <span class="cf">for</span> it <span class="kw">in</span> sample_trace], </span>
 <span id="cb16-8"><a aria-hidden="true" href="#cb16-8" tabindex="-1"></a>            alpha<span class="op">=</span><span class="fl">0.2</span></span>
 <span id="cb16-9"><a aria-hidden="true" href="#cb16-9" tabindex="-1"></a>        )</span>
-<span id="cb16-10"><a aria-hidden="true" href="#cb16-10" tabindex="-1"></a>    <span class="co"># x軸反轉</span></span>
+<span id="cb16-10"><a aria-hidden="true" href="#cb16-10" tabindex="-1"></a>    <span class="co"># x轴反转</span></span>
 <span id="cb16-11"><a aria-hidden="true" href="#cb16-11" tabindex="-1"></a>    ax.set_ylim(<span class="op">-</span><span class="dv">4</span>, <span class="dv">4</span>)</span>
 <span id="cb16-12"><a aria-hidden="true" href="#cb16-12" tabindex="-1"></a>    ax.set_xlim(T, <span class="dv">0</span>)</span>
 <span id="cb16-13"><a aria-hidden="true" href="#cb16-13" tabindex="-1"></a>    ax.set_xlabel(<span class="st">'t'</span>)</span>
@@ -932,10 +942,10 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \s
 <span id="cb16-18"><a aria-hidden="true" href="#cb16-18" tabindex="-1"></a>plot_denoise(<span class="dv">1</span>)</span>
 <span id="cb16-19"><a aria-hidden="true" href="#cb16-19" tabindex="-1"></a>plt.show()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div>
-<p><img class="img-fluid" src="ddpm_ddim_20250824/figure-html/cell-16-output-1.png"/></p>
+<p><img class="img-fluid" src="/assets/ddpm_ddim_20250824/figure-html/cell-16-output-1.png"/></p>
 </div>
-<p>這裡再重複展示一次跳步採樣。跳步採樣是DDIM論文的貢獻之一。（但是在我看來比較顯然）</p>
-<p>繪圖代碼</p>
+<p>这里再重复展示一次跳步采样。跳步采样是DDIM论文的贡献之一。（但是在我看来比较显然）</p>
+<p>绘图代码</p>
 <div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a aria-hidden="true" href="#cb17-1" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">16</span>, <span class="dv">8</span>)) </span>
 <span id="cb17-2"><a aria-hidden="true" href="#cb17-2" tabindex="-1"></a>plt.subplot(<span class="dv">241</span>)</span>
 <span id="cb17-3"><a aria-hidden="true" href="#cb17-3" tabindex="-1"></a>plot_denoise(<span class="dv">2</span>)</span>
@@ -955,19 +965,19 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \s
 <span id="cb17-17"><a aria-hidden="true" href="#cb17-17" tabindex="-1"></a>plot_denoise(<span class="dv">256</span>)</span>
 <span id="cb17-18"><a aria-hidden="true" href="#cb17-18" tabindex="-1"></a>plt.show()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div>
-<p><img class="img-fluid" src="ddpm_ddim_20250824/figure-html/cell-17-output-1.png"/></p>
+<p><img class="img-fluid" src="/assets/ddpm_ddim_20250824/figure-html/cell-17-output-1.png"/></p>
 </div>
-<p>實驗結果顯示我們可以增加跳步幅度，成倍減小採樣開銷，同時採樣質量看起來還可以。</p>
-<p>接下來的圖片展示了<span class="math inline">\(\sigma_t\)</span>設為<span class="math inline">\(0\)</span>這一特殊情況。可以看到，非常特別的：</p>
+<p>实验结果显示我们可以增加跳步幅度，成倍减小采样开销，同时采样质量看起来还可以。</p>
+<p>接下来的图片展示了<span class="math inline">\(\sigma_t\)</span>设为<span class="math inline">\(0\)</span>这一特殊情况。可以看到，非常特别的：</p>
 <ol type="1">
-<li>採樣過程變得特別平滑，失去了隨機性。</li>
-<li>採樣的終點強烈的由出發點決定。從某個latent出發，就一定會落在相近的某個採樣結果上。
+<li>采样过程变得特别平滑，失去了随机性。</li>
+<li>采样的终点强烈的由出发点决定。从某个latent出发，就一定会落在相近的某个采样结果上。
 <ul>
-<li>這是一個優點：允許我們對latent進行插值。</li>
-<li>相比之下，在DDPM中，從任意位置出發，終點的隨機性更強。對出發點的插值沒什麼意義。</li>
+<li>这是一个优点：允许我们对latent进行插值。</li>
+<li>相比之下，在DDPM中，从任意位置出发，终点的随机性更强。对出发点的插值没什么意义。</li>
 </ul></li>
 </ol>
-<p>繪圖代碼</p>
+<p>绘图代码</p>
 <div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a aria-hidden="true" href="#cb18-1" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">16</span>, <span class="dv">8</span>)) </span>
 <span id="cb18-2"><a aria-hidden="true" href="#cb18-2" tabindex="-1"></a>plt.subplot(<span class="dv">241</span>)</span>
 <span id="cb18-3"><a aria-hidden="true" href="#cb18-3" tabindex="-1"></a>plot_denoise(<span class="dv">1</span>, sigma_style<span class="op">=</span><span class="st">'ddim'</span>)</span>
@@ -987,10 +997,10 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \s
 <span id="cb18-17"><a aria-hidden="true" href="#cb18-17" tabindex="-1"></a>plot_denoise(<span class="dv">128</span>, sigma_style<span class="op">=</span><span class="st">'ddim'</span>)</span>
 <span id="cb18-18"><a aria-hidden="true" href="#cb18-18" tabindex="-1"></a>plt.show()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div>
-<p><img class="img-fluid" src="ddpm_ddim_20250824/figure-html/cell-18-output-1.png"/></p>
+<p><img class="img-fluid" src="/assets/ddpm_ddim_20250824/figure-html/cell-18-output-1.png"/></p>
 </div>
-<p>最後，我通過實驗驗證<span class="math inline">\(\sigma_t=0\)</span>時，反向過程失去隨機性。從下面的圖片可以看到，參數一樣，不管採樣幾次，採樣軌跡都是相同的。</p>
-<p>繪圖代碼</p>
+<p>最后，我通过实验验证<span class="math inline">\(\sigma_t=0\)</span>时，反向过程失去随机性。从下面的图片可以看到，参数一样，不管采样几次，采样轨迹都是相同的。</p>
+<p>绘图代码</p>
 <div class="sourceCode" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a aria-hidden="true" href="#cb19-1" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">16</span>, <span class="dv">8</span>)) </span>
 <span id="cb19-2"><a aria-hidden="true" href="#cb19-2" tabindex="-1"></a>plt.subplot(<span class="dv">241</span>)</span>
 <span id="cb19-3"><a aria-hidden="true" href="#cb19-3" tabindex="-1"></a>plot_denoise(<span class="dv">32</span>, sigma_style<span class="op">=</span><span class="st">'ddim'</span>)</span>
@@ -1010,17 +1020,17 @@ q(\vx_{t-1}|\vx_t, \vx_0) &amp;= \N(\vx_{t-1}; \sqrt{\bar\alpha_{t-1}}\vx_0 + \s
 <span id="cb19-17"><a aria-hidden="true" href="#cb19-17" tabindex="-1"></a>plot_denoise(<span class="dv">32</span>, sigma_style<span class="op">=</span><span class="st">'ddim'</span>)</span>
 <span id="cb19-18"><a aria-hidden="true" href="#cb19-18" tabindex="-1"></a>plt.show()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div>
-<p><img class="img-fluid" src="ddpm_ddim_20250824/figure-html/cell-19-output-1.png"/></p>
+<p><img class="img-fluid" src="/assets/ddpm_ddim_20250824/figure-html/cell-19-output-1.png"/></p>
 </div>
 </section>
 </section>
 <section class="level2" id="後記">
-<h2 class="anchored" data-anchor-id="後記">後記</h2>
-<p>本文介紹了DDPM和DDIM這兩篇重要的文章。文章裡面用簡單的離散型概率分佈作了簡單的演示和實驗，感覺結果比展示圖像生成模型直觀多了。而且運行也非常快。</p>
-<p>費工夫寫完這篇文章，我自己的收穫也蠻多的😺擴散模型出來多年了，但我認為它們仍然值得啃一啃。</p>
-<p><strong>審美觀很重要。</strong></p>
-<p>過去我們已經見過許多風靡一時但是最終落伍的技術了。在技術迭代的進程裡面，怎麼找到那條主線，看見主題，就關係到審美能力的問題。</p>
-<p>前段時間有人問我，「新的論文這麼多，怎麼才能看得過來？」我認為答案是「培養好自己的審美，只看你認為優美的工作。」因為若干年後回顧，我們將發現技術發展的主幹上，關鍵的工作就只有幾個。</p>
+<h2 class="anchored" data-anchor-id="後記">后记</h2>
+<p>本文介绍了DDPM和DDIM这两篇重要的文章。文章里面用简单的离散型概率分布作了简单的演示和实验，感觉结果比展示图像生成模型直观多了。而且运行也非常快。</p>
+<p>费工夫写完这篇文章，我自己的收获也蛮多的😺扩散模型出来多年了，但我认为它们仍然值得啃一啃。</p>
+<p><strong>审美观很重要。</strong></p>
+<p>过去我们已经见过许多风靡一时但是最终落伍的技术了。在技术迭代的进程里面，怎么找到那条主线，看见主题，就关系到审美能力的问题。</p>
+<p>前段时间有人问我，「新的论文这么多，怎么才能看得过来？」我认为答案是「培养好自己的审美，只看你认为优美的工作。」因为若干年后回顾，我们将发现技术发展的主干上，关键的工作就只有几个。</p>
 </section>
 <div class="default" id="quarto-appendix">
 <section class="level2" id="参考文献">
@@ -1472,27 +1482,27 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 計算機視覺">[ 計算機視覺 ]</a></span>
                 <span class="post_date">2025-08-24</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#Diffusion Model, </a></span>
+                            <span><a href="/">#Diffusion Model, </a></span>
                         
-                            <span><a href="./">#Variational Autoencoder, </a></span>
+                            <span><a href="/">#Variational Autoencoder, </a></span>
                         
-                            <span><a href="./">#Generative Model, </a></span>
+                            <span><a href="/">#Generative Model, </a></span>
                         
-                            <span><a href="./">#DDPM, </a></span>
+                            <span><a href="/">#DDPM, </a></span>
                         
-                            <span><a href="./">#DDIM, </a></span>
+                            <span><a href="/">#DDIM, </a></span>
                         
-                            <span><a href="./">#生成式模型, </a></span>
+                            <span><a href="/">#生成式模型, </a></span>
                         
-                            <span><a href="./">#擴散模型, </a></span>
+                            <span><a href="/">#擴散模型, </a></span>
                         
                     
                 </div>
@@ -1501,30 +1511,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././ddpm_ddim_20250824.html&text=從DDPM到DDIM：一些擴散模型的必學基礎&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/ddpm_ddim_20250824.html&text=从DDPM到DDIM：一些扩散模型的必学基础&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././ddpm_ddim_20250824.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/ddpm_ddim_20250824.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././ddpm_ddim_20250824.html&t=從DDPM到DDIM：一些擴散模型的必學基礎"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/ddpm_ddim_20250824.html&t=从DDPM到DDIM：一些扩散模型的必学基础"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././ddpm_ddim_20250824.html&title=從DDPM到DDIM：一些擴散模型的必學基礎"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/ddpm_ddim_20250824.html&title=从DDPM到DDIM：一些扩散模型的必学基础"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=從DDPM到DDIM：一些擴散模型的必學基礎&amp;body=Viens découvrir un article à propos de [從DDPM到DDIM：一些擴散模型的必學基礎] sur le site de 執迷. ././ddpm_ddim_20250824.html"
+                            href="mailto:?subject=从DDPM到DDIM：一些扩散模型的必学基础&amp;body=Viens découvrir un article à propos de [从DDPM到DDIM：一些扩散模型的必学基础] sur le site de 執迷. /ddpm_ddim_20250824.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -1571,7 +1581,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./ddpm_ddim_20250824_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/ddpm_ddim_20250824.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

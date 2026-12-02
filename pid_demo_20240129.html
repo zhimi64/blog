@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/pid_demo_20240129.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/pid_demo_20240129.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/pid_demo_20240129.html">
+        
         <!-- Site Meta Data -->
-        <title>基於PID控制器的循跡小車簡單演示</title>
+        <title>基于PID控制器的循迹小车简单演示</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././pid_demo_20240129.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 基於PID控制器的循跡小車簡單演示">
+    <meta name="twitter:url" content="/pid_demo_20240129.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 基于PID控制器的循迹小车简单演示">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 基於PID控制器的循跡小車簡單演示"/>
+    <meta property="og:title" content="執迷的博客 ~ 基于PID控制器的循迹小车简单演示"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././pid_demo_20240129.html" rel="bookmark"
-                                                  title="Permalink to 基於PID控制器的循跡小車簡單演示">基於PID控制器的循跡小車簡單演示</a></h2>
+            <h2 class="post_title post_detail"><a href="/pid_demo_20240129.html" rel="bookmark"
+                                                  title="Permalink to 基于PID控制器的循迹小车简单演示">基于PID控制器的循迹小车简单演示</a></h2>
             
     
             <p>
@@ -231,8 +241,8 @@
 <h2 id="toc-title">目录</h2>
 <ul>
 <li><a class="nav-link active" data-scroll-target="#pid演示程序" href="#pid演示程序" id="toc-pid演示程序">PID演示程序</a></li>
-<li><a class="nav-link" data-scroll-target="#pid簡介" href="#pid簡介" id="toc-pid簡介">PID簡介</a></li>
-<li><a class="nav-link" data-scroll-target="#後記" href="#後記" id="toc-後記">後記</a></li>
+<li><a class="nav-link" data-scroll-target="#pid簡介" href="#pid簡介" id="toc-pid簡介">PID简介</a></li>
+<li><a class="nav-link" data-scroll-target="#後記" href="#後記" id="toc-後記">后记</a></li>
 </ul>
 </nav>
 </div>
@@ -347,21 +357,21 @@ function execute(){
 <table class="table caption-top" data-quarto-postprocess="true">
 <thead>
 <tr class="header">
-<th data-quarto-table-cell-role="th">變量</th>
-<th data-quarto-table-cell-role="th">數值</th>
+<th data-quarto-table-cell-role="th">变量</th>
+<th data-quarto-table-cell-role="th">数值</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>比例控制系數(<span class="math inline">\(P\)</span>)</td>
+<td>比例控制系数(<span class="math inline">\(P\)</span>)</td>
 <td><input id="input_P" value="-0.006"/></td>
 </tr>
 <tr class="even">
-<td>積分控制系數(<span class="math inline">\(I\)</span>)</td>
+<td>积分控制系数(<span class="math inline">\(I\)</span>)</td>
 <td><input id="input_I" value="-0.0008"/></td>
 </tr>
 <tr class="odd">
-<td>微分控制系數(<span class="math inline">\(D\)</span>)</td>
+<td>微分控制系数(<span class="math inline">\(D\)</span>)</td>
 <td><input id="input_D" value="-0.00002"/></td>
 </tr>
 <tr class="even">
@@ -369,27 +379,27 @@ function execute(){
 <td><input id="input_target" value="24"/></td>
 </tr>
 <tr class="odd">
-<td>小車前進速度</td>
+<td>小车前进速度</td>
 <td><input id="input_V" value="2"/></td>
 </tr>
 <tr class="even">
-<td>場地寬度</td>
+<td>场地宽度</td>
 <td><input id="input_width" value="640"/></td>
 </tr>
 <tr class="odd">
-<td>場地高度</td>
+<td>场地高度</td>
 <td><input id="input_height" value="480"/></td>
 </tr>
 </tbody>
 </table>
 <button id="submit" onclick="mainInit()" type="button">
-提交參數
+提交参数
 </button>
 </form>
-<p>我已經把程序的初始參數調到一個比較舒服的狀態😉。但你可以試著挑戰下更高的車輛速度或更窄的場地高度。</p>
-<p>修改輸入參數，按下“提交參數”按鈕，下方的畫面會按新參數輸出仿真結果。</p>
+<p>我已经把程序的初始参数调到一个比较舒服的状态😉。但你可以试著挑战下更高的车辆速度或更窄的场地高度。</p>
+<p>修改输入参数，按下“提交参数”按钮，下方的画面会按新参数输出仿真结果。</p>
 <canvas height="480" id="mainCanvas" width="640">
-抱歉，此瀏覽器不支持HTML5
+抱歉，此浏览器不支持HTML5
 </canvas>
 <script type="text/javascript">
 mainInit();
@@ -397,35 +407,35 @@ setInterval("execute()", 13);
 </script>
 </section>
 <section class="level2" id="pid簡介">
-<h2 class="anchored" data-anchor-id="pid簡介">PID簡介</h2>
-<p>本頁面以控制小車沿著規定藍色軌道外沿行走爲例，演示了PID控制算法的運用。上方的畫面展示了仿真環境中小車的運行過程。讀者可以修改輸入參數，按下“提交參數”按鈕，重新輸出仿真結果。</p>
-<p>仿真程序在小車的前方設置了一個虛擬的灰度傳感器。畫面的左上角顯示了它接收到的灰度信號大小。假設在初始狀態下小車位於軌道上。如果小車右轉，那麽灰度傳感器將覆蓋藍色軌道，使得灰度增大。反之，傳感器覆蓋白色地面，灰度減小。因此，只要能平滑地控制小車的轉向，使灰度值始終保持在適中的數值附近，就能使小車始終沿著軌道邊緣運動。</p>
-<p>總而言之，在這個仿真的例子中，我們直接控制的量是小車的前進角度，而觀測的量是灰度傳感器的數值。</p>
-<p>仿真采用了經典的PID控制方法。僞代碼為</p>
+<h2 class="anchored" data-anchor-id="pid簡介">PID简介</h2>
+<p>本页面以控制小车沿著规定蓝色轨道外沿行走为例，演示了PID控制算法的运用。上方的画面展示了仿真环境中小车的运行过程。读者可以修改输入参数，按下“提交参数”按钮，重新输出仿真结果。</p>
+<p>仿真程序在小车的前方设置了一个虚拟的灰度传感器。画面的左上角显示了它接收到的灰度信号大小。假设在初始状态下小车位于轨道上。如果小车右转，那么灰度传感器将覆盖蓝色轨道，使得灰度增大。反之，传感器覆盖白色地面，灰度减小。因此，只要能平滑地控制小车的转向，使灰度值始终保持在适中的数值附近，就能使小车始终沿著轨道边缘运动。</p>
+<p>总而言之，在这个仿真的例子中，我们直接控制的量是小车的前进角度，而观测的量是灰度传感器的数值。</p>
+<p>仿真采用了经典的PID控制方法。伪代码为</p>
 <div class="sourceCode" id="cb1">
 <div class="sourceCode" id="cb1"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="co">/*</span></span>
-<span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a><span class="co">全局變量：</span></span>
-<span id="cb1-3"><a aria-hidden="true" href="#cb1-3" tabindex="-1"></a><span class="co"> - ierror：誤差的纍積，初始化為0；</span></span>
-<span id="cb1-4"><a aria-hidden="true" href="#cb1-4" tabindex="-1"></a><span class="co"> - error_pre：初始誤差，初始化為0；</span></span>
-<span id="cb1-5"><a aria-hidden="true" href="#cb1-5" tabindex="-1"></a><span class="co">輸入  </span></span>
-<span id="cb1-6"><a aria-hidden="true" href="#cb1-6" tabindex="-1"></a><span class="co"> - value：觀測到的灰度值；</span></span>
-<span id="cb1-7"><a aria-hidden="true" href="#cb1-7" tabindex="-1"></a><span class="co"> - target：目標灰度值；</span></span>
-<span id="cb1-8"><a aria-hidden="true" href="#cb1-8" tabindex="-1"></a><span class="co"> - PID參數（P、I、D）；</span></span>
+<span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a><span class="co">全局变量：</span></span>
+<span id="cb1-3"><a aria-hidden="true" href="#cb1-3" tabindex="-1"></a><span class="co"> - ierror：误差的累积，初始化为0；</span></span>
+<span id="cb1-4"><a aria-hidden="true" href="#cb1-4" tabindex="-1"></a><span class="co"> - error_pre：初始误差，初始化为0；</span></span>
+<span id="cb1-5"><a aria-hidden="true" href="#cb1-5" tabindex="-1"></a><span class="co">输入  </span></span>
+<span id="cb1-6"><a aria-hidden="true" href="#cb1-6" tabindex="-1"></a><span class="co"> - value：观测到的灰度值；</span></span>
+<span id="cb1-7"><a aria-hidden="true" href="#cb1-7" tabindex="-1"></a><span class="co"> - target：目标灰度值；</span></span>
+<span id="cb1-8"><a aria-hidden="true" href="#cb1-8" tabindex="-1"></a><span class="co"> - PID参数（P、I、D）；</span></span>
 <span id="cb1-9"><a aria-hidden="true" href="#cb1-9" tabindex="-1"></a><span class="co">*/</span></span>
 <span id="cb1-10"><a aria-hidden="true" href="#cb1-10" tabindex="-1"></a><span class="kw">var</span> verror <span class="op">=</span> value <span class="op">-</span> target<span class="op">;</span>  <span class="co">//  误差，越暗值越大</span></span>
 <span id="cb1-11"><a aria-hidden="true" href="#cb1-11" tabindex="-1"></a>ierror <span class="op">+=</span> verror<span class="op">;</span></span>
-<span id="cb1-12"><a aria-hidden="true" href="#cb1-12" tabindex="-1"></a><span class="kw">var</span> derror <span class="op">=</span> verror <span class="op">-</span> error_pre<span class="op">;</span>  <span class="co">//  數值的變化率 </span></span>
+<span id="cb1-12"><a aria-hidden="true" href="#cb1-12" tabindex="-1"></a><span class="kw">var</span> derror <span class="op">=</span> verror <span class="op">-</span> error_pre<span class="op">;</span>  <span class="co">//  数值的变化率 </span></span>
 <span id="cb1-13"><a aria-hidden="true" href="#cb1-13" tabindex="-1"></a>va <span class="op">=</span> verror <span class="op">*</span> P <span class="op">+</span> ierror <span class="op">*</span> I <span class="op">+</span> derror <span class="op">*</span> D<span class="op">;</span></span>
 <span id="cb1-14"><a aria-hidden="true" href="#cb1-14" tabindex="-1"></a>error_pre <span class="op">=</span> verror<span class="op">;</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </div>
-<p>其中<code>P</code>參數可以説是最爲重要的，它決定了誤差大小和控制量之間的比例。<br/>
-參數<code>I</code>則用於消除纍計誤差。設想這樣一種情況：車輛的方向盤歪了一點。因此當你想擺正方向的時候，車輛實際上卻在悄悄地左轉。這樣微小的轉向也許一開始看不出來，但是隨著時間的纍積，方向的偏差會越來越大。參數<code>I</code>將誤差的纍積反饋到控制量，從而抑制誤差的纍積；<br/>
-參數<code>D</code>則可以用來加快控制系統的反應速度。<code>D</code>將誤差的變化率作用於控制量，使得車輛可以在感知到偏差增大的時候，提前采取措施。</p>
+<p>其中<code>P</code>参数可以说是最为重要的，它决定了误差大小和控制量之间的比例。<br/>
+参数<code>I</code>则用于消除累计误差。设想这样一种情况：车辆的方向盘歪了一点。因此当你想摆正方向的时候，车辆实际上却在悄悄地左转。这样微小的转向也许一开始看不出来，但是随著时间的累积，方向的偏差会越来越大。参数<code>I</code>将误差的累积反馈到控制量，从而抑制误差的累积；<br/>
+参数<code>D</code>则可以用来加快控制系统的反应速度。<code>D</code>将误差的变化率作用于控制量，使得车辆可以在感知到偏差增大的时候，提前采取措施。</p>
 </section>
 <section class="level2" id="後記">
-<h2 class="anchored" data-anchor-id="後記">後記</h2>
-<p>本文最初寫於2017年五月30日，那時我還是學生。我在一堂實驗課上調著PID參數，效果離預期還有一定差距就下課了。課後沒有辦法拿實物再做實驗，於是就簡單寫個程序模擬下。當時比較菜（當然現在也是），所以寫完程序的時候很開心。稍微冷靜下來看一看，這個仿真在很多方面並不完善。 首先車輛在運動、轉彎的時候都有慣性。我的仿真沒有考慮這點。如果能加一個運動模型到程序裏會更好； 其次，在真實的車輛/機器人上，受控制的是輪胎的轉速差、車輛的轉向機構，從而間接控制車輛的運動方向。受能力所限，這個仿真也沒法準確模擬這些細節。</p>
-<p>今天將這篇文章重新整理一下，但也不去過分修飾了。回頭看這份粗糙的作品，還是能感覺到當時的趣味，足矣。</p>
+<h2 class="anchored" data-anchor-id="後記">后记</h2>
+<p>本文最初写于2017年五月30日，那时我还是学生。我在一堂实验课上调著PID参数，效果离预期还有一定差距就下课了。课后没有办法拿实物再做实验，于是就简单写个程序模拟下。当时比较菜（当然现在也是），所以写完程序的时候很开心。稍微冷静下来看一看，这个仿真在很多方面并不完善。 首先车辆在运动、转弯的时候都有惯性。我的仿真没有考虑这点。如果能加一个运动模型到程序里会更好； 其次，在真实的车辆/机器人上，受控制的是轮胎的转速差、车辆的转向机构，从而间接控制车辆的运动方向。受能力所限，这个仿真也没法准确模拟这些细节。</p>
+<p>今天将这篇文章重新整理一下，但也不去过分修饰了。回头看这份粗糙的作品，还是能感觉到当时的趣味，足矣。</p>
 </section>
 </main>
 <!-- /main column -->
@@ -854,17 +864,17 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 自動控制原理">[ 自動控制原理 ]</a></span>
                 <span class="post_date">2024-01-29</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#自動控制原理, </a></span>
+                            <span><a href="/">#自動控制原理, </a></span>
                         
-                            <span><a href="./">#PID, </a></span>
+                            <span><a href="/">#PID, </a></span>
                         
                     
                 </div>
@@ -873,30 +883,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././pid_demo_20240129.html&text=基於PID控制器的循跡小車簡單演示&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/pid_demo_20240129.html&text=基于PID控制器的循迹小车简单演示&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././pid_demo_20240129.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/pid_demo_20240129.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././pid_demo_20240129.html&t=基於PID控制器的循跡小車簡單演示"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/pid_demo_20240129.html&t=基于PID控制器的循迹小车简单演示"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././pid_demo_20240129.html&title=基於PID控制器的循跡小車簡單演示"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/pid_demo_20240129.html&title=基于PID控制器的循迹小车简单演示"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=基於PID控制器的循跡小車簡單演示&amp;body=Viens découvrir un article à propos de [基於PID控制器的循跡小車簡單演示] sur le site de 執迷. ././pid_demo_20240129.html"
+                            href="mailto:?subject=基于PID控制器的循迹小车简单演示&amp;body=Viens découvrir un article à propos de [基于PID控制器的循迹小车简单演示] sur le site de 執迷. /pid_demo_20240129.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -943,7 +953,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./pid_demo_20240129_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/pid_demo_20240129.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

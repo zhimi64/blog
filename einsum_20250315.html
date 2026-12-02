@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/einsum_20250315.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/einsum_20250315.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/einsum_20250315.html">
+        
         <!-- Site Meta Data -->
-        <title>對 torch 中 einsum 函數的一些分析</title>
+        <title>对 torch 中 einsum 函数的一些分析</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././einsum_20250315.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 對 torch 中 einsum 函數的一些分析">
+    <meta name="twitter:url" content="/einsum_20250315.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 对 torch 中 einsum 函数的一些分析">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 對 torch 中 einsum 函數的一些分析"/>
+    <meta property="og:title" content="執迷的博客 ~ 对 torch 中 einsum 函数的一些分析"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././einsum_20250315.html" rel="bookmark"
-                                                  title="Permalink to 對 torch 中 einsum 函數的一些分析">對 torch 中 einsum 函數的一些分析</a></h2>
+            <h2 class="post_title post_detail"><a href="/einsum_20250315.html" rel="bookmark"
+                                                  title="Permalink to 对 torch 中 einsum 函数的一些分析">对 torch 中 einsum 函数的一些分析</a></h2>
             
     
             <p>
@@ -230,39 +240,39 @@
 
 <section class="level2" id="背景">
 <h2 class="anchored" data-anchor-id="背景">背景</h2>
-<p>PyTorch 和 NumPy 等庫都提供了 <code>einsum</code> 函數。einsum，全稱 Einstein summation convention（愛因斯坦求和約定），是一個方便而強大的工具。</p>
-<p>我們熟悉的矩陣乘法、轉置、求矩陣的跡等操作都可視為 einsum 的特例。除此之外，它還可以表示更複雜的運算，例如將矩陣乘法、轉置等操作複合在一起表示為一個操作。</p>
-<p>先從矩陣乘法說起。我們可以這樣用 einsum 表示矩陣乘法：</p>
+<p>PyTorch 和 NumPy 等库都提供了 <code>einsum</code> 函数。einsum，全称 Einstein summation convention（爱因斯坦求和约定），是一个方便而强大的工具。</p>
+<p>我们熟悉的矩阵乘法、转置、求矩阵的迹等操作都可视为 einsum 的特例。除此之外，它还可以表示更复杂的运算，例如将矩阵乘法、转置等操作复合在一起表示为一个操作。</p>
+<p>先从矩阵乘法说起。我们可以这样用 einsum 表示矩阵乘法：</p>
 <div class="cell" data-execution_count="1" id="49b499c2">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="im">import</span> torch</span>
 <span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a>a <span class="op">=</span> torch.rand(<span class="dv">2</span>, <span class="dv">2</span>)</span>
 <span id="cb1-3"><a aria-hidden="true" href="#cb1-3" tabindex="-1"></a>b <span class="op">=</span> torch.rand(<span class="dv">2</span>, <span class="dv">2</span>)</span>
 <span id="cb1-4"><a aria-hidden="true" href="#cb1-4" tabindex="-1"></a>c <span class="op">=</span> torch.einsum(<span class="st">'ij,jk-&gt;ik'</span>, a, b)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </div>
-<p>在 <code>ij,jk-&gt;ik</code> 這個式子中，<code>j</code> 在 <code>-&gt;</code> 左側重複使用，且沒有出現在 <code>-&gt;</code> 右側，因此我們需要對 <code>j</code> 求和。由此可知 <code>einsum('ij,jk-&gt;ik', a, b)</code> 的實際含義為 <span class="math inline">\(c_{ik}=\sum_j a_{ij} b_{jk}\)</span>，等同於矩陣乘法。</p>
-<p>下面我們簡單驗證一下計算的正確性。</p>
+<p>在 <code>ij,jk-&gt;ik</code> 这个式子中，<code>j</code> 在 <code>-&gt;</code> 左侧重复使用，且没有出现在 <code>-&gt;</code> 右侧，因此我们需要对 <code>j</code> 求和。由此可知 <code>einsum('ij,jk-&gt;ik', a, b)</code> 的实际含义为 <span class="math inline">\(c_{ik}=\sum_j a_{ij} b_{jk}\)</span>，等同于矩阵乘法。</p>
+<p>下面我们简单验证一下计算的正确性。</p>
 <div class="cell" data-execution_count="2" id="cffb6143">
 <div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a aria-hidden="true" href="#cb2-1" tabindex="-1"></a>eps <span class="op">=</span> <span class="fl">1e-5</span></span>
 <span id="cb2-2"><a aria-hidden="true" href="#cb2-2" tabindex="-1"></a><span class="cf">assert</span> (c <span class="op">-</span> a <span class="op">@</span> b).<span class="bu">abs</span>().mean() <span class="op">&lt;</span> eps</span>
-<span id="cb2-3"><a aria-hidden="true" href="#cb2-3" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'檢查通過'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
+<span id="cb2-3"><a aria-hidden="true" href="#cb2-3" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'检查通过'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>檢查通過</code></pre>
+<pre><code>检查通过</code></pre>
 </div>
 </div>
-<p>上面的程式碼中，<code>a @ b</code> 是 PyTorch 中計算 <code>a</code> 和 <code>b</code> 矩陣乘法時的一般寫法。可以看到我們用 einsum 得到的計算結果與標準寫法的計算結果是一致的。</p>
-<p>程式碼 <code>torch.einsum('ij,jk-&gt;ik', a, b)</code> 使用了 <code>-&gt;</code> 符號分隔輸入和輸出。這被稱為<strong>顯式的 einsum</strong>。你也可以不使用 <code>-&gt;</code>，只給出輸入的索引，這被稱為<strong>隱式的 einsum</strong>。例如 <code>torch.einsum('ij,jk', a, b)</code>。注意因為隱式的 einsum 不指定輸出的索引，因此輸出的索引將會按字母表順序排列。</p>
-<p>為了簡便起見，這篇文章裡我只討論顯式的 einsum。基於以上介紹的基礎規則，我想在這篇文章中分享一些有趣的發現和思考：</p>
+<p>上面的程式码中，<code>a @ b</code> 是 PyTorch 中计算 <code>a</code> 和 <code>b</code> 矩阵乘法时的一般写法。可以看到我们用 einsum 得到的计算结果与标准写法的计算结果是一致的。</p>
+<p>程式码 <code>torch.einsum('ij,jk-&gt;ik', a, b)</code> 使用了 <code>-&gt;</code> 符号分隔输入和输出。这被称为<strong>显式的 einsum</strong>。你也可以不使用 <code>-&gt;</code>，只给出输入的索引，这被称为<strong>隐式的 einsum</strong>。例如 <code>torch.einsum('ij,jk', a, b)</code>。注意因为隐式的 einsum 不指定输出的索引，因此输出的索引将会按字母表顺序排列。</p>
+<p>为了简便起见，这篇文章里我只讨论显式的 einsum。基于以上介绍的基础规则，我想在这篇文章中分享一些有趣的发现和思考：</p>
 <ol type="1">
-<li><strong>順序無關性</strong>：einsum 的輸入參數的順序是可交換的；</li>
-<li><strong>手寫 einsum 函數</strong>：如何基於 Python 實現一個基礎的 einsum 函數；</li>
-<li><strong>einsum 的梯度</strong>：einsum 函數的梯度仍然可以用 einsum 表示；</li>
+<li><strong>顺序无关性</strong>：einsum 的输入参数的顺序是可交换的；</li>
+<li><strong>手写 einsum 函数</strong>：如何基于 Python 实现一个基础的 einsum 函数；</li>
+<li><strong>einsum 的梯度</strong>：einsum 函数的梯度仍然可以用 einsum 表示；</li>
 </ol>
 </section>
 <section class="level2" id="順序無關性">
-<h2 class="anchored" data-anchor-id="順序無關性">順序無關性</h2>
-<p>einsum 函數的要點是：1. 根據索引從輸入參數中取數，計算累積的乘積；2. 對重名的，在輸出中沒有出現的索引求和。</p>
-<p><strong>可以看到 einsum 的規則和輸入參數的順序沒有關係。</strong> 因此，einsum 函數的輸入參數是可以交換順序的。</p>
-<p>例如，雖然矩陣乘法沒有交換律，但是基於 einsum 計算矩陣乘法時，你可以交換參數的順序。</p>
+<h2 class="anchored" data-anchor-id="順序無關性">顺序无关性</h2>
+<p>einsum 函数的要点是：1. 根据索引从输入参数中取数，计算累积的乘积；2. 对重名的，在输出中没有出现的索引求和。</p>
+<p><strong>可以看到 einsum 的规则和输入参数的顺序没有关系。</strong> 因此，einsum 函数的输入参数是可以交换顺序的。</p>
+<p>例如，虽然矩阵乘法没有交换律，但是基于 einsum 计算矩阵乘法时，你可以交换参数的顺序。</p>
 <div class="cell" data-execution_count="3" id="cdacc7a3">
 <div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a aria-hidden="true" href="#cb4-1" tabindex="-1"></a><span class="cf">for</span> _ <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">100</span>):</span>
 <span id="cb4-2"><a aria-hidden="true" href="#cb4-2" tabindex="-1"></a>    a <span class="op">=</span> torch.rand(<span class="dv">2</span>, <span class="dv">2</span>)</span>
@@ -270,16 +280,16 @@
 <span id="cb4-4"><a aria-hidden="true" href="#cb4-4" tabindex="-1"></a>    c <span class="op">=</span> torch.einsum(<span class="st">'ij,jk-&gt;ik'</span>, a, b)  <span class="co"># 正序</span></span>
 <span id="cb4-5"><a aria-hidden="true" href="#cb4-5" tabindex="-1"></a>    d <span class="op">=</span> torch.einsum(<span class="st">'jk,ij-&gt;ik'</span>, b, a)  <span class="co"># 反序</span></span>
 <span id="cb4-6"><a aria-hidden="true" href="#cb4-6" tabindex="-1"></a>    <span class="cf">assert</span> (c <span class="op">-</span> d).<span class="bu">abs</span>().mean() <span class="op">&lt;</span> eps</span>
-<span id="cb4-7"><a aria-hidden="true" href="#cb4-7" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'檢查通過'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
+<span id="cb4-7"><a aria-hidden="true" href="#cb4-7" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'检查通过'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>檢查通過</code></pre>
+<pre><code>检查通过</code></pre>
 </div>
 </div>
 </section>
 <section class="level2" id="手寫-einsum">
-<h2 class="anchored" data-anchor-id="手寫-einsum">手寫 einsum</h2>
-<p>einsum 函數的計算是這樣一個過程：一個遍歷所有索引，計算輸入元素的乘積，然後求和的過程。如果我們有一個函數能夠遍歷所有的索引，那會很方便。</p>
-<p>我們先來實現這樣的一個函數 <code>iter_elements</code>：</p>
+<h2 class="anchored" data-anchor-id="手寫-einsum">手写 einsum</h2>
+<p>einsum 函数的计算是这样一个过程：一个遍历所有索引，计算输入元素的乘积，然后求和的过程。如果我们有一个函数能够遍历所有的索引，那会很方便。</p>
+<p>我们先来实现这样的一个函数 <code>iter_elements</code>：</p>
 <div class="cell" data-execution_count="4" id="1e13f781">
 <div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a aria-hidden="true" href="#cb6-1" tabindex="-1"></a><span class="im">import</span> torch</span>
 <span id="cb6-2"><a aria-hidden="true" href="#cb6-2" tabindex="-1"></a></span>
@@ -302,7 +312,7 @@
 (1, 2)</code></pre>
 </div>
 </div>
-<p>上面的程式碼實現了一個遍歷所有可能索引的函數 <code>iter_elements</code>。對於尺寸為 <span class="math inline">\(2\times 3\)</span> 的矩陣，這個函數輸出了所有可能的六個索引。這是一個非常方便的函數。接下來我們就基於它在 einsum 函數中遍歷每一個元素。</p>
+<p>上面的程式码实现了一个遍历所有可能索引的函数 <code>iter_elements</code>。对于尺寸为 <span class="math inline">\(2\times 3\)</span> 的矩阵，这个函数输出了所有可能的六个索引。这是一个非常方便的函数。接下来我们就基于它在 einsum 函数中遍历每一个元素。</p>
 <div class="cell" data-execution_count="5" id="1aa6814f">
 <div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a aria-hidden="true" href="#cb8-1" tabindex="-1"></a><span class="kw">def</span> einsum_forward(equation, <span class="op">*</span>operands):</span>
 <span id="cb8-2"><a aria-hidden="true" href="#cb8-2" tabindex="-1"></a>    input_dims, output_dim <span class="op">=</span> equation.split(<span class="st">'-&gt;'</span>)</span>
@@ -310,7 +320,7 @@
 <span id="cb8-4"><a aria-hidden="true" href="#cb8-4" tabindex="-1"></a></span>
 <span id="cb8-5"><a aria-hidden="true" href="#cb8-5" tabindex="-1"></a>    <span class="co"># 收集所有的索引名</span></span>
 <span id="cb8-6"><a aria-hidden="true" href="#cb8-6" tabindex="-1"></a>    index_names <span class="op">=</span> <span class="bu">list</span>(<span class="bu">set</span>(<span class="st">''</span>.join(input_dims)))</span>
-<span id="cb8-7"><a aria-hidden="true" href="#cb8-7" tabindex="-1"></a>    <span class="co"># 收集每個索引名對應的維度大小</span></span>
+<span id="cb8-7"><a aria-hidden="true" href="#cb8-7" tabindex="-1"></a>    <span class="co"># 收集每个索引名对应的维度大小</span></span>
 <span id="cb8-8"><a aria-hidden="true" href="#cb8-8" tabindex="-1"></a>    sizes <span class="op">=</span> [<span class="op">-</span><span class="dv">1</span>] <span class="op">*</span> <span class="bu">len</span>(index_names)</span>
 <span id="cb8-9"><a aria-hidden="true" href="#cb8-9" tabindex="-1"></a>    <span class="cf">for</span> shape, tensor <span class="kw">in</span> <span class="bu">zip</span>(input_dims, operands):</span>
 <span id="cb8-10"><a aria-hidden="true" href="#cb8-10" tabindex="-1"></a>        <span class="cf">for</span> index_name, size <span class="kw">in</span> <span class="bu">zip</span>(shape, tensor.shape):</span>
@@ -318,27 +328,27 @@
 <span id="cb8-12"><a aria-hidden="true" href="#cb8-12" tabindex="-1"></a>                sizes[index_names.index(index_name)] <span class="op">==</span> size</span>
 <span id="cb8-13"><a aria-hidden="true" href="#cb8-13" tabindex="-1"></a>            sizes[index_names.index(index_name)] <span class="op">=</span> size</span>
 <span id="cb8-14"><a aria-hidden="true" href="#cb8-14" tabindex="-1"></a></span>
-<span id="cb8-15"><a aria-hidden="true" href="#cb8-15" tabindex="-1"></a>    <span class="co"># 計算輸出矩陣的尺寸</span></span>
+<span id="cb8-15"><a aria-hidden="true" href="#cb8-15" tabindex="-1"></a>    <span class="co"># 计算输出矩阵的尺寸</span></span>
 <span id="cb8-16"><a aria-hidden="true" href="#cb8-16" tabindex="-1"></a>    output_size <span class="op">=</span> [sizes[index_names.index(name)] <span class="cf">for</span> name <span class="kw">in</span> output_dim]</span>
-<span id="cb8-17"><a aria-hidden="true" href="#cb8-17" tabindex="-1"></a>    <span class="co"># 將輸出矩陣用 0 初始化</span></span>
+<span id="cb8-17"><a aria-hidden="true" href="#cb8-17" tabindex="-1"></a>    <span class="co"># 将输出矩阵用 0 初始化</span></span>
 <span id="cb8-18"><a aria-hidden="true" href="#cb8-18" tabindex="-1"></a>    output <span class="op">=</span> operands[<span class="dv">0</span>].new_zeros(output_size)</span>
-<span id="cb8-19"><a aria-hidden="true" href="#cb8-19" tabindex="-1"></a>    <span class="co"># 遍歷所有的索引</span></span>
+<span id="cb8-19"><a aria-hidden="true" href="#cb8-19" tabindex="-1"></a>    <span class="co"># 遍历所有的索引</span></span>
 <span id="cb8-20"><a aria-hidden="true" href="#cb8-20" tabindex="-1"></a>    <span class="cf">for</span> idx <span class="kw">in</span> iter_elements(sizes):</span>
-<span id="cb8-21"><a aria-hidden="true" href="#cb8-21" tabindex="-1"></a>        <span class="co"># 映射到輸出矩陣的索引</span></span>
+<span id="cb8-21"><a aria-hidden="true" href="#cb8-21" tabindex="-1"></a>        <span class="co"># 映射到输出矩阵的索引</span></span>
 <span id="cb8-22"><a aria-hidden="true" href="#cb8-22" tabindex="-1"></a>        idx_output <span class="op">=</span> <span class="bu">tuple</span>(idx[index_names.index(name)] <span class="cf">for</span> name <span class="kw">in</span> output_dim)</span>
 <span id="cb8-23"><a aria-hidden="true" href="#cb8-23" tabindex="-1"></a>        prod <span class="op">=</span> <span class="dv">1</span></span>
 <span id="cb8-24"><a aria-hidden="true" href="#cb8-24" tabindex="-1"></a>        <span class="cf">for</span> input_dim, tensor <span class="kw">in</span> <span class="bu">zip</span>(input_dims, operands):</span>
-<span id="cb8-25"><a aria-hidden="true" href="#cb8-25" tabindex="-1"></a>            <span class="co"># 對於每一個輸入 tensor，取得對應的索引</span></span>
+<span id="cb8-25"><a aria-hidden="true" href="#cb8-25" tabindex="-1"></a>            <span class="co"># 对于每一个输入 tensor，取得对应的索引</span></span>
 <span id="cb8-26"><a aria-hidden="true" href="#cb8-26" tabindex="-1"></a>            idx_input <span class="op">=</span> <span class="bu">tuple</span>(idx[index_names.index(name)] <span class="cf">for</span> name <span class="kw">in</span> input_dim)</span>
-<span id="cb8-27"><a aria-hidden="true" href="#cb8-27" tabindex="-1"></a>            <span class="co"># 計算累積的乘積</span></span>
+<span id="cb8-27"><a aria-hidden="true" href="#cb8-27" tabindex="-1"></a>            <span class="co"># 计算累积的乘积</span></span>
 <span id="cb8-28"><a aria-hidden="true" href="#cb8-28" tabindex="-1"></a>            prod <span class="op">=</span> prod <span class="op">*</span> tensor[idx_input]</span>
 <span id="cb8-29"><a aria-hidden="true" href="#cb8-29" tabindex="-1"></a>        <span class="co"># 求和</span></span>
 <span id="cb8-30"><a aria-hidden="true" href="#cb8-30" tabindex="-1"></a>        output[idx_output] <span class="op">+=</span> prod</span>
 <span id="cb8-31"><a aria-hidden="true" href="#cb8-31" tabindex="-1"></a>    <span class="cf">return</span> output</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </div>
-<p>接下來我們編寫一些測試用例，檢查 <code>einsum_forward</code> 和 <code>torch.einsum</code> 的計算結果是否一致。</p>
+<p>接下来我们编写一些测试用例，检查 <code>einsum_forward</code> 和 <code>torch.einsum</code> 的计算结果是否一致。</p>
 <div class="cell" data-execution_count="6" id="f2386404">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a aria-hidden="true" href="#cb9-1" tabindex="-1"></a><span class="co"># 矩陣乘法</span></span>
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a aria-hidden="true" href="#cb9-1" tabindex="-1"></a><span class="co"># 矩阵乘法</span></span>
 <span id="cb9-2"><a aria-hidden="true" href="#cb9-2" tabindex="-1"></a>a <span class="op">=</span> torch.rand((<span class="dv">5</span>, <span class="dv">4</span>))</span>
 <span id="cb9-3"><a aria-hidden="true" href="#cb9-3" tabindex="-1"></a>b <span class="op">=</span> torch.rand((<span class="dv">4</span>, <span class="dv">5</span>))</span>
 <span id="cb9-4"><a aria-hidden="true" href="#cb9-4" tabindex="-1"></a>c <span class="op">=</span> einsum_forward(<span class="st">'ij,jk-&gt;ik'</span>, a, b)</span>
@@ -346,48 +356,48 @@
 <span id="cb9-6"><a aria-hidden="true" href="#cb9-6" tabindex="-1"></a>c3 <span class="op">=</span> a <span class="op">@</span> b</span>
 <span id="cb9-7"><a aria-hidden="true" href="#cb9-7" tabindex="-1"></a><span class="cf">assert</span> (c <span class="op">-</span> c2).<span class="bu">abs</span>().mean() <span class="op">&lt;</span> eps</span>
 <span id="cb9-8"><a aria-hidden="true" href="#cb9-8" tabindex="-1"></a><span class="cf">assert</span> (c <span class="op">-</span> c3).<span class="bu">abs</span>().mean() <span class="op">&lt;</span> eps</span>
-<span id="cb9-9"><a aria-hidden="true" href="#cb9-9" tabindex="-1"></a><span class="co"># 矩陣轉置</span></span>
+<span id="cb9-9"><a aria-hidden="true" href="#cb9-9" tabindex="-1"></a><span class="co"># 矩阵转置</span></span>
 <span id="cb9-10"><a aria-hidden="true" href="#cb9-10" tabindex="-1"></a>a <span class="op">=</span> torch.rand((<span class="dv">5</span>, <span class="dv">4</span>))</span>
 <span id="cb9-11"><a aria-hidden="true" href="#cb9-11" tabindex="-1"></a>b <span class="op">=</span> einsum_forward(<span class="st">'ij-&gt;ji'</span>, a)</span>
 <span id="cb9-12"><a aria-hidden="true" href="#cb9-12" tabindex="-1"></a>b2 <span class="op">=</span> torch.einsum(<span class="st">'ij-&gt;ji'</span>, a)</span>
 <span id="cb9-13"><a aria-hidden="true" href="#cb9-13" tabindex="-1"></a>b3 <span class="op">=</span> a.T</span>
 <span id="cb9-14"><a aria-hidden="true" href="#cb9-14" tabindex="-1"></a><span class="cf">assert</span> (b <span class="op">-</span> b2).<span class="bu">abs</span>().mean() <span class="op">&lt;</span> eps</span>
 <span id="cb9-15"><a aria-hidden="true" href="#cb9-15" tabindex="-1"></a><span class="cf">assert</span> (b <span class="op">-</span> b3).<span class="bu">abs</span>().mean() <span class="op">&lt;</span> eps</span>
-<span id="cb9-16"><a aria-hidden="true" href="#cb9-16" tabindex="-1"></a><span class="co"># 矩陣的跡</span></span>
+<span id="cb9-16"><a aria-hidden="true" href="#cb9-16" tabindex="-1"></a><span class="co"># 矩阵的迹</span></span>
 <span id="cb9-17"><a aria-hidden="true" href="#cb9-17" tabindex="-1"></a>a <span class="op">=</span> torch.rand((<span class="dv">5</span>, <span class="dv">5</span>))</span>
 <span id="cb9-18"><a aria-hidden="true" href="#cb9-18" tabindex="-1"></a>b <span class="op">=</span> einsum_forward(<span class="st">'ii-&gt;'</span>, a)</span>
 <span id="cb9-19"><a aria-hidden="true" href="#cb9-19" tabindex="-1"></a>b2 <span class="op">=</span> torch.einsum(<span class="st">'ii-&gt;'</span>, a)</span>
 <span id="cb9-20"><a aria-hidden="true" href="#cb9-20" tabindex="-1"></a>b3 <span class="op">=</span> torch.trace(a)</span>
 <span id="cb9-21"><a aria-hidden="true" href="#cb9-21" tabindex="-1"></a><span class="cf">assert</span> (b <span class="op">-</span> b2).<span class="bu">abs</span>().mean() <span class="op">&lt;</span> eps</span>
 <span id="cb9-22"><a aria-hidden="true" href="#cb9-22" tabindex="-1"></a><span class="cf">assert</span> (b <span class="op">-</span> b3).<span class="bu">abs</span>().mean() <span class="op">&lt;</span> eps</span>
-<span id="cb9-23"><a aria-hidden="true" href="#cb9-23" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'全部檢查通過。'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
+<span id="cb9-23"><a aria-hidden="true" href="#cb9-23" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'全部检查通过。'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>全部檢查通過。</code></pre>
+<pre><code>全部检查通过。</code></pre>
 </div>
 </div>
 </section>
 <section class="level2" id="einsum-函數的梯度">
-<h2 class="anchored" data-anchor-id="einsum-函數的梯度">einsum 函數的梯度</h2>
-<p>舉一個簡單的例子。假設 <span class="math inline">\(c_{ik} = \sum_{j} a_{ij} b_{jk}\)</span>。對於任意的 <span class="math inline">\(i,j\)</span>，導數 <span class="math inline">\(\frac{\partial L}{\partial c_{ik}}\)</span> 都已知，問如何計算 <span class="math inline">\(\frac{\partial L}{\partial a_{ij}}\)</span> 和 <span class="math inline">\(\frac{\partial L}{\partial b_{jk}}\)</span>？</p>
-<p>顯然 <span class="math display">\[
+<h2 class="anchored" data-anchor-id="einsum-函數的梯度">einsum 函数的梯度</h2>
+<p>举一个简单的例子。假设 <span class="math inline">\(c_{ik} = \sum_{j} a_{ij} b_{jk}\)</span>。对于任意的 <span class="math inline">\(i,j\)</span>，导数 <span class="math inline">\(\frac{\partial L}{\partial c_{ik}}\)</span> 都已知，问如何计算 <span class="math inline">\(\frac{\partial L}{\partial a_{ij}}\)</span> 和 <span class="math inline">\(\frac{\partial L}{\partial b_{jk}}\)</span>？</p>
+<p>显然 <span class="math display">\[
 \frac{\partial L}{\partial a_{ij}} = \sum_k \frac{\partial L}{\partial c_{ik}} b_{jk},
 \]</span> <span class="math display">\[
 \frac{\partial L}{\partial b_{jk}} = \sum_i \frac{\partial L}{\partial c_{ik}} a_{ij}.
 \]</span></p>
-<p>可以看到，在這個例子中，不論是前向的計算還是梯度的計算都可以表示為一系列乘積的和。</p>
-<p>如果你仔細地觀察和理解了 einsum 函數的計算方式，不難得出更一般的結論，一個由 einsum 函數定義的表達式，其對任意一個輸入參數的梯度同樣可以表示為 einsum 函數的形式。</p>
-<p>現在假設 <code>a, b, c</code> 是某個 einsum 操作的輸入，經過操作我們得到輸出 <code>d</code>，如下所示：</p>
+<p>可以看到，在这个例子中，不论是前向的计算还是梯度的计算都可以表示为一系列乘积的和。</p>
+<p>如果你仔细地观察和理解了 einsum 函数的计算方式，不难得出更一般的结论，一个由 einsum 函数定义的表达式，其对任意一个输入参数的梯度同样可以表示为 einsum 函数的形式。</p>
+<p>现在假设 <code>a, b, c</code> 是某个 einsum 操作的输入，经过操作我们得到输出 <code>d</code>，如下所示：</p>
 <div class="cell" data-execution_count="7" id="13b60af3">
 <div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a aria-hidden="true" href="#cb11-1" tabindex="-1"></a>a <span class="op">=</span> torch.rand((<span class="dv">2</span>, <span class="dv">2</span>), requires_grad<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb11-2"><a aria-hidden="true" href="#cb11-2" tabindex="-1"></a>b <span class="op">=</span> torch.rand((<span class="dv">2</span>, <span class="dv">2</span>), requires_grad<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb11-3"><a aria-hidden="true" href="#cb11-3" tabindex="-1"></a>c <span class="op">=</span> torch.rand((<span class="dv">2</span>, <span class="dv">2</span>), requires_grad<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb11-4"><a aria-hidden="true" href="#cb11-4" tabindex="-1"></a>d <span class="op">=</span> torch.einsum(<span class="st">'ij,jk,kl-&gt;il'</span>, a, b, c)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </div>
-<p>假設我們已經知道了 <code>d</code> 的梯度 <code>grad_d</code>：</p>
+<p>假设我们已经知道了 <code>d</code> 的梯度 <code>grad_d</code>：</p>
 <div class="cell" data-execution_count="8" id="d2a2bc27">
-<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a aria-hidden="true" href="#cb12-1" tabindex="-1"></a>grad_d <span class="op">=</span> torch.rand(d.shape)  <span class="co"># 隨機初始化 grad_d，假設它就是梯度</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a aria-hidden="true" href="#cb12-1" tabindex="-1"></a>grad_d <span class="op">=</span> torch.rand(d.shape)  <span class="co"># 随机初始化 grad_d，假设它就是梯度</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </div>
-<p>PyTorch 能很方便地幫我們分別算出 <code>a, b, c</code> 的梯度。</p>
+<p>PyTorch 能很方便地帮我们分别算出 <code>a, b, c</code> 的梯度。</p>
 <div class="cell" data-execution_count="9" id="2abb8410">
 <div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a aria-hidden="true" href="#cb13-1" tabindex="-1"></a>d.backward(grad_d)</span>
 <span id="cb13-2"><a aria-hidden="true" href="#cb13-2" tabindex="-1"></a><span class="bu">print</span>(a.grad.shape, b.grad.shape, c.grad.shape)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
@@ -395,7 +405,7 @@
 <pre><code>torch.Size([2, 2]) torch.Size([2, 2]) torch.Size([2, 2])</code></pre>
 </div>
 </div>
-<p>但是如前所述，einsum 函數的梯度仍然可以組織成 einsum 的形式。讓我們來驗證這一點。</p>
+<p>但是如前所述，einsum 函数的梯度仍然可以组织成 einsum 的形式。让我们来验证这一点。</p>
 <p>首先是 <code>a</code> 的梯度 <span class="math inline">\(\frac{\partial L}{\partial a}\)</span>：</p>
 <div class="cell" data-execution_count="10" id="91303aab">
 <div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a aria-hidden="true" href="#cb15-1" tabindex="-1"></a>grad_a <span class="op">=</span> torch.einsum(<span class="st">'il,jk,kl-&gt;ij'</span>, grad_d, b, c)</span>
@@ -411,12 +421,12 @@
 <div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a aria-hidden="true" href="#cb17-1" tabindex="-1"></a>grad_c <span class="op">=</span> torch.einsum(<span class="st">'il,ij,jk-&gt;kl'</span>, grad_d, a, b)</span>
 <span id="cb17-2"><a aria-hidden="true" href="#cb17-2" tabindex="-1"></a><span class="cf">assert</span> torch.mean(torch.<span class="bu">abs</span>(c.grad <span class="op">-</span> grad_c)) <span class="op">&lt;</span> eps</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </div>
-<p>至此，我們驗證了 <code>a, b, c</code> 三個參數的梯度計算方式，它們都可以用 einsum 函數表示，而且計算結果和 PyTorch 的計算結果一致！</p>
+<p>至此，我们验证了 <code>a, b, c</code> 三个参数的梯度计算方式，它们都可以用 einsum 函数表示，而且计算结果和 PyTorch 的计算结果一致！</p>
 </section>
 <section class="level2" id="總結">
-<h2 class="anchored" data-anchor-id="總結">總結</h2>
-<p>最近在實現自己的深度學習模型時，我設計了一個簡單的模塊，其中一部分用到了 einsum。為了加速這個模塊在梯度反傳階段的計算，我作了詳細的推導，發現 einsum 有一些有趣的性質，於是就記錄下來，形成了這篇文章。</p>
-<p>仔細分析可以發現，其實 einsum 本質上是計算元素間乘積的和的過程。儘管 einsum 的使用方式多種多樣，但只要把握這個本質，其性質也就不難理解了。</p>
+<h2 class="anchored" data-anchor-id="總結">总结</h2>
+<p>最近在实现自己的深度学习模型时，我设计了一个简单的模块，其中一部分用到了 einsum。为了加速这个模块在梯度反传阶段的计算，我作了详细的推导，发现 einsum 有一些有趣的性质，于是就记录下来，形成了这篇文章。</p>
+<p>仔细分析可以发现，其实 einsum 本质上是计算元素间乘积的和的过程。尽管 einsum 的使用方式多种多样，但只要把握这个本质，其性质也就不难理解了。</p>
 </section>
 </main>
 <!-- /main column -->
@@ -845,17 +855,17 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 算法">[ 算法 ]</a></span>
                 <span class="post_date">2025-03-15</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#torch, </a></span>
+                            <span><a href="/">#torch, </a></span>
                         
-                            <span><a href="./">#einsum, </a></span>
+                            <span><a href="/">#einsum, </a></span>
                         
                     
                 </div>
@@ -864,30 +874,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././einsum_20250315.html&text=對 torch 中 einsum 函數的一些分析&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/einsum_20250315.html&text=对 torch 中 einsum 函数的一些分析&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././einsum_20250315.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/einsum_20250315.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././einsum_20250315.html&t=對 torch 中 einsum 函數的一些分析"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/einsum_20250315.html&t=对 torch 中 einsum 函数的一些分析"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././einsum_20250315.html&title=對 torch 中 einsum 函數的一些分析"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/einsum_20250315.html&title=对 torch 中 einsum 函数的一些分析"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=對 torch 中 einsum 函數的一些分析&amp;body=Viens découvrir un article à propos de [對 torch 中 einsum 函數的一些分析] sur le site de 執迷. ././einsum_20250315.html"
+                            href="mailto:?subject=对 torch 中 einsum 函数的一些分析&amp;body=Viens découvrir un article à propos de [对 torch 中 einsum 函数的一些分析] sur le site de 執迷. /einsum_20250315.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -934,7 +944,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./einsum_20250315_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/einsum_20250315.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/port_mapping_20241201.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/port_mapping_20241201.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/port_mapping_20241201.html">
+        
         <!-- Site Meta Data -->
-        <title>記錄一些端口映射的配置命令：iptables、ssh和netsh</title>
+        <title>记录一些端口映射的配置命令：iptables、ssh和netsh</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././port_mapping_20241201.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 記錄一些端口映射的配置命令：iptables、ssh和netsh">
+    <meta name="twitter:url" content="/port_mapping_20241201.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 记录一些端口映射的配置命令：iptables、ssh和netsh">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 記錄一些端口映射的配置命令：iptables、ssh和netsh"/>
+    <meta property="og:title" content="執迷的博客 ~ 记录一些端口映射的配置命令：iptables、ssh和netsh"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././port_mapping_20241201.html" rel="bookmark"
-                                                  title="Permalink to 記錄一些端口映射的配置命令：iptables、ssh和netsh">記錄一些端口映射的配置命令：iptables、ssh和netsh</a></h2>
+            <h2 class="post_title post_detail"><a href="/port_mapping_20241201.html" rel="bookmark"
+                                                  title="Permalink to 记录一些端口映射的配置命令：iptables、ssh和netsh">记录一些端口映射的配置命令：iptables、ssh和netsh</a></h2>
             
     
             <p>
@@ -230,124 +240,124 @@
 <nav class="toc-active" id="TOC" role="doc-toc">
 <h2 id="toc-title">Table of contents</h2>
 <ul>
-<li><a class="nav-link active" data-scroll-target="#前置步驟開啟linux的ip轉發功能" href="#前置步驟開啟linux的ip轉發功能" id="toc-前置步驟開啟linux的ip轉發功能">前置步驟：開啟Linux的IP轉發功能</a></li>
+<li><a class="nav-link active" data-scroll-target="#前置步驟開啟linux的ip轉發功能" href="#前置步驟開啟linux的ip轉發功能" id="toc-前置步驟開啟linux的ip轉發功能">前置步骤：开启Linux的IP转发功能</a></li>
 <li><a class="nav-link" data-scroll-target="#用iptables配置端口映射" href="#用iptables配置端口映射" id="toc-用iptables配置端口映射">用iptables配置端口映射</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#添加規則" href="#添加規則" id="toc-添加規則">添加規則</a></li>
-<li><a class="nav-link" data-scroll-target="#羅列現有的nat規則" href="#羅列現有的nat規則" id="toc-羅列現有的nat規則">羅列現有的NAT規則</a></li>
-<li><a class="nav-link" data-scroll-target="#刪除iptables的nat規則" href="#刪除iptables的nat規則" id="toc-刪除iptables的nat規則">刪除iptables的NAT規則</a></li>
-<li><a class="nav-link" data-scroll-target="#iptables規則的保存" href="#iptables規則的保存" id="toc-iptables規則的保存">iptables規則的保存</a></li>
+<li><a class="nav-link" data-scroll-target="#添加規則" href="#添加規則" id="toc-添加規則">添加规则</a></li>
+<li><a class="nav-link" data-scroll-target="#羅列現有的nat規則" href="#羅列現有的nat規則" id="toc-羅列現有的nat規則">罗列现有的NAT规则</a></li>
+<li><a class="nav-link" data-scroll-target="#刪除iptables的nat規則" href="#刪除iptables的nat規則" id="toc-刪除iptables的nat規則">删除iptables的NAT规则</a></li>
+<li><a class="nav-link" data-scroll-target="#iptables規則的保存" href="#iptables規則的保存" id="toc-iptables規則的保存">iptables规则的保存</a></li>
 </ul></li>
 <li><a class="nav-link" data-scroll-target="#ssh搭建端口映射" href="#ssh搭建端口映射" id="toc-ssh搭建端口映射">SSH搭建端口映射</a>
 <ul class="collapse">
 <li><a class="nav-link" data-scroll-target="#ssh反向代理" href="#ssh反向代理" id="toc-ssh反向代理">SSH反向代理</a></li>
 </ul></li>
 <li><a class="nav-link" data-scroll-target="#在windows的powershell中配置端口映射" href="#在windows的powershell中配置端口映射" id="toc-在windows的powershell中配置端口映射">在Windows的Powershell中配置端口映射</a></li>
-<li><a class="nav-link" data-scroll-target="#注意事項" href="#注意事項" id="toc-注意事項">注意事項</a></li>
+<li><a class="nav-link" data-scroll-target="#注意事項" href="#注意事項" id="toc-注意事項">注意事项</a></li>
 </ul>
 </nav>
 </div>
 <main class="content" id="quarto-document-content">
 
-<p>最近租了一台便宜的雲主機。我想把雲主機的公網ip上的一些端口映射到宿舍台式機上的一些服務上（例如SSH、jupyter lab），這樣就可以遠程登陸管理自己的台式機了。</p>
-<p>我採取的辦法是：</p>
+<p>最近租了一台便宜的云主机。我想把云主机的公网ip上的一些端口映射到宿舍台式机上的一些服务上（例如SSH、jupyter lab），这样就可以远程登陆管理自己的台式机了。</p>
+<p>我采取的办法是：</p>
 <ol type="1">
-<li>使用Zerotier組成一個局域網，使得雲主機和宿舍台式機可以互相訪問；</li>
-<li>使用端口映射，將宿舍台式機的服務暴露到公網ip上；</li>
+<li>使用Zerotier组成一个局域网，使得云主机和宿舍台式机可以互相访问；</li>
+<li>使用端口映射，将宿舍台式机的服务暴露到公网ip上；</li>
 </ol>
-<p>在這個背景下，我寫下這篇筆記來記錄<strong>使用iptables配置端口映射的方法</strong>，同時順帶記錄一下<strong>如何用ssh命令以及Windows下的netsh命令配置端口映射</strong>。這幾種方法都很實用。</p>
+<p>在这个背景下，我写下这篇笔记来记录<strong>使用iptables配置端口映射的方法</strong>，同时顺带记录一下<strong>如何用ssh命令以及Windows下的netsh命令配置端口映射</strong>。这几种方法都很实用。</p>
 <section class="level2" id="前置步驟開啟linux的ip轉發功能">
-<h2 class="anchored" data-anchor-id="前置步驟開啟linux的ip轉發功能">前置步驟：開啟Linux的IP轉發功能</h2>
-<p>在 Linux 系統中，IP 轉發（IP Forwarding）功能允許數據包從一個網絡接口轉發到另一個網絡接口。默認情況下，大多數 Linux 系統將 IP 轉發禁用，防止非路由器設備意外充當路由器。</p>
-<p>請打開<code>/etc/sysctl.conf</code>文件，例如</p>
+<h2 class="anchored" data-anchor-id="前置步驟開啟linux的ip轉發功能">前置步骤：开启Linux的IP转发功能</h2>
+<p>在 Linux 系统中，IP 转发（IP Forwarding）功能允许数据包从一个网络接口转发到另一个网络接口。默认情况下，大多数 Linux 系统将 IP 转发禁用，防止非路由器设备意外充当路由器。</p>
+<p>请打开<code>/etc/sysctl.conf</code>文件，例如</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="fu">sudo</span> nano /etc/sysctl.conf</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>然後添加或確保以下行存在：</p>
+<p>然后添加或确保以下行存在：</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a aria-hidden="true" href="#cb2-1" tabindex="-1"></a><span class="ex">net.ipv4.ip_forward</span> = 1</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>然後加載配置：</p>
+<p>然后加载配置：</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a aria-hidden="true" href="#cb3-1" tabindex="-1"></a><span class="fu">sudo</span> sysctl <span class="at">-p</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </section>
 <section class="level2" id="用iptables配置端口映射">
 <h2 class="anchored" data-anchor-id="用iptables配置端口映射">用iptables配置端口映射</h2>
-<p>在Linux系統上，可以使用iptables命令來配置端口的轉發規則。端口轉發技術允許網絡流量從一個端口轉發到另一個端口，通常是將流量從一個網絡接口轉發到另一個網絡接口上的不同端口。</p>
-<p>例如，假設我們有A主機及其端口P_A, B主機及其端口P_B，我們想將P_A端口映射到B主機的P_B端口。假如P_B端口對應著B主機的ssh服務，那麼經過端口映射，我們可以使用</p>
+<p>在Linux系统上，可以使用iptables命令来配置端口的转发规则。端口转发技术允许网络流量从一个端口转发到另一个端口，通常是将流量从一个网络接口转发到另一个网络接口上的不同端口。</p>
+<p>例如，假设我们有A主机及其端口P_A, B主机及其端口P_B，我们想将P_A端口映射到B主机的P_B端口。假如P_B端口对应著B主机的ssh服务，那么经过端口映射，我们可以使用</p>
 <div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a aria-hidden="true" href="#cb4-1" tabindex="-1"></a><span class="fu">ssh</span> <span class="va">${USER_NAME}</span>@<span class="va">${A}</span> <span class="at">-p</span> <span class="va">${P_A}</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>命令來訪問P_B主機的服務。這裡我用<code>${A}</code>表示A主機的IP地址，<code>${P_A}</code>表示端口號。</p>
+<p>命令来访问P_B主机的服务。这里我用<code>${A}</code>表示A主机的IP地址，<code>${P_A}</code>表示端口号。</p>
 <section class="level3" id="添加規則">
-<h3 class="anchored" data-anchor-id="添加規則">添加規則</h3>
-<p>要實現這個任務，可以在A主機上使用以下命令：</p>
+<h3 class="anchored" data-anchor-id="添加規則">添加规则</h3>
+<p>要实现这个任务，可以在A主机上使用以下命令：</p>
 <div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a aria-hidden="true" href="#cb5-1" tabindex="-1"></a><span class="fu">sudo</span> iptables <span class="at">-t</span> nat <span class="at">-A</span> PREROUTING <span class="at">-p</span> tcp <span class="at">--dport</span> <span class="va">${P_A}</span> <span class="at">-j</span> DNAT <span class="at">--to-destination</span> <span class="va">${B}</span>:<span class="va">${P_B}</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>這裡<code>-t nat</code>選項指定了要操作的表（table）。nat（network address translation）表用於網絡地址轉換，包括源地址轉換（SNAT）和目的地址轉換（DNAT）。<code>-A</code>是Append的縮寫，表示將一條規則添加到指定的鏈（chain）的末尾。PREROUTING是nat表中的一個鏈，用於處理進入（ingress）流量，在路由決策之前應用NAT規則。<code>-p tcp</code>這個選項指定了要匹配的協議類型，這裏是tcp，表示這條規則只適用於TCP協議的流量。<code>--dport</code>指定了要匹配的目的端口。<code>-j</code>是jump的縮寫，指定了匹配規則後的動作。DNAT表示目的地址轉換，即修改流量的目的IP地址。<code>--to-destination</code>選項指定了DNAT的目標地址和端口。</p>
-<p>除了PREROUTING規則，你還需要添加一條命令處理POSTROUTING時的轉發：</p>
+<p>这里<code>-t nat</code>选项指定了要操作的表（table）。nat（network address translation）表用于网络地址转换，包括源地址转换（SNAT）和目的地址转换（DNAT）。<code>-A</code>是Append的缩写，表示将一条规则添加到指定的链（chain）的末尾。PREROUTING是nat表中的一个链，用于处理进入（ingress）流量，在路由决策之前应用NAT规则。<code>-p tcp</code>这个选项指定了要匹配的协议类型，这里是tcp，表示这条规则只适用于TCP协议的流量。<code>--dport</code>指定了要匹配的目的端口。<code>-j</code>是jump的缩写，指定了匹配规则后的动作。DNAT表示目的地址转换，即修改流量的目的IP地址。<code>--to-destination</code>选项指定了DNAT的目标地址和端口。</p>
+<p>除了PREROUTING规则，你还需要添加一条命令处理POSTROUTING时的转发：</p>
 <div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a aria-hidden="true" href="#cb6-1" tabindex="-1"></a><span class="fu">sudo</span> iptables <span class="at">-t</span> nat <span class="at">-A</span> POSTROUTING <span class="at">-p</span> tcp <span class="at">-d</span> <span class="va">${B}</span> <span class="at">--dport</span> <span class="va">${P_B}</span> <span class="at">-j</span> MASQUERADE</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>這裡MASQUERADE是一種特殊的NAT操作，用於動態地將出站流量的源地址替換爲出口接口的地址。這通常用於撥號或移動網絡，其中IP地址可能會變化。</p>
-<p>這時，你就可以從第三個主機C嘗試訪問主機A上的P_A端口了。</p>
-<p>假如不使用第三台機器，而是從主機A上訪問P_A端口，流量會無法轉發到B主機的P_B端口。這是因為來自主機A內部的連接不會經過PREROUTE規則。如果你想處理來自主機A內部的連接，可以增加一條命令：</p>
+<p>这里MASQUERADE是一种特殊的NAT操作，用于动态地将出站流量的源地址替换为出口接口的地址。这通常用于拨号或移动网络，其中IP地址可能会变化。</p>
+<p>这时，你就可以从第三个主机C尝试访问主机A上的P_A端口了。</p>
+<p>假如不使用第三台机器，而是从主机A上访问P_A端口，流量会无法转发到B主机的P_B端口。这是因为来自主机A内部的连接不会经过PREROUTE规则。如果你想处理来自主机A内部的连接，可以增加一条命令：</p>
 <div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a aria-hidden="true" href="#cb7-1" tabindex="-1"></a><span class="fu">sudo</span> iptables <span class="at">-t</span> nat <span class="at">-A</span> OUTPUT <span class="at">-p</span> tcp <span class="at">--dport</span> <span class="va">${P_A}</span> <span class="at">-j</span> DNAT <span class="at">--to-destination</span> <span class="va">${B}</span>:<span class="va">${P_B}</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>這條命令應用於OUTPUT鏈，可以處理從主機A內部發起的連接。</p>
+<p>这条命令应用于OUTPUT链，可以处理从主机A内部发起的连接。</p>
 </section>
 <section class="level3" id="羅列現有的nat規則">
-<h3 class="anchored" data-anchor-id="羅列現有的nat規則">羅列現有的NAT規則</h3>
-<p>可以用如下命令列出所有的NAT規則。</p>
+<h3 class="anchored" data-anchor-id="羅列現有的nat規則">罗列现有的NAT规则</h3>
+<p>可以用如下命令列出所有的NAT规则。</p>
 <div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a aria-hidden="true" href="#cb8-1" tabindex="-1"></a><span class="fu">sudo</span> iptables <span class="at">-t</span> nat <span class="at">-L</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </section>
 <section class="level3" id="刪除iptables的nat規則">
-<h3 class="anchored" data-anchor-id="刪除iptables的nat規則">刪除iptables的NAT規則</h3>
-<p>在羅列NAT規則時，我們可以讓iptables命令顯示每條規則的行號，然後用行號告訴iptables我們想刪除哪條規則：</p>
+<h3 class="anchored" data-anchor-id="刪除iptables的nat規則">删除iptables的NAT规则</h3>
+<p>在罗列NAT规则时，我们可以让iptables命令显示每条规则的行号，然后用行号告诉iptables我们想删除哪条规则：</p>
 <div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a aria-hidden="true" href="#cb9-1" tabindex="-1"></a><span class="fu">sudo</span> iptables <span class="at">--list</span> <span class="at">-t</span> nat <span class="at">-n</span> <span class="at">--line-numbers</span></span>
 <span id="cb9-2"><a aria-hidden="true" href="#cb9-2" tabindex="-1"></a></span>
-<span id="cb9-3"><a aria-hidden="true" href="#cb9-3" tabindex="-1"></a><span class="fu">sudo</span> iptables <span class="at">-t</span> nat <span class="at">-D</span> POSTROUTING 2  <span class="co"># ←刪除POSTROUTING鏈下的第二條規則</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
+<span id="cb9-3"><a aria-hidden="true" href="#cb9-3" tabindex="-1"></a><span class="fu">sudo</span> iptables <span class="at">-t</span> nat <span class="at">-D</span> POSTROUTING 2  <span class="co"># ←删除POSTROUTING链下的第二条规则</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </section>
 <section class="level3" id="iptables規則的保存">
-<h3 class="anchored" data-anchor-id="iptables規則的保存">iptables規則的保存</h3>
-<p>用上面的命令設置的規則在機器重啟後將會丟失，你需要通過額外的命令將iptables的規則保存下來。</p>
-<p>在Ubuntu 18.04 LTS系統上，可以用下面的命令保存iptables的規則：</p>
+<h3 class="anchored" data-anchor-id="iptables規則的保存">iptables规则的保存</h3>
+<p>用上面的命令设置的规则在机器重启后将会丢失，你需要通过额外的命令将iptables的规则保存下来。</p>
+<p>在Ubuntu 18.04 LTS系统上，可以用下面的命令保存iptables的规则：</p>
 <div class="sourceCode" id="cb10"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a aria-hidden="true" href="#cb10-1" tabindex="-1"></a><span class="fu">sudo</span> apt install iptables-persistent</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>執行該命令後，程序將詢問你是否保存規則。</p>
-<p>後續你還可以使用<code>sudo netfilter-persistent save</code>命令，將iptables規則的更改保存下來。</p>
+<p>执行该命令后，程序将询问你是否保存规则。</p>
+<p>后续你还可以使用<code>sudo netfilter-persistent save</code>命令，将iptables规则的更改保存下来。</p>
 </section>
 </section>
 <section class="level2" id="ssh搭建端口映射">
 <h2 class="anchored" data-anchor-id="ssh搭建端口映射">SSH搭建端口映射</h2>
-<p>ssh命令也提供了一個非常方便的搭建端口映射的辦法：</p>
-<div class="sourceCode" id="cb11"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb11-1"><a aria-hidden="true" href="#cb11-1" tabindex="-1"></a><span class="fu">ssh</span> <span class="at">-L</span> <span class="op">&lt;</span>本地的一個空閒端口<span class="op">&gt;</span>:<span class="va">$B</span>:<span class="va">$P_B</span> <span class="op">&lt;</span>用戶名<span class="op">&gt;</span>@<span class="va">$A</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>這段命令會將指定的本地端口映射到B主機的P_B端口。前提是你能登陸A主機，且A主機能夠訪問B主機的P_B端口。</p>
+<p>ssh命令也提供了一个非常方便的搭建端口映射的办法：</p>
+<div class="sourceCode" id="cb11"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb11-1"><a aria-hidden="true" href="#cb11-1" tabindex="-1"></a><span class="fu">ssh</span> <span class="at">-L</span> <span class="op">&lt;</span>本地的一个空闲端口<span class="op">&gt;</span>:<span class="va">$B</span>:<span class="va">$P_B</span> <span class="op">&lt;</span>用户名<span class="op">&gt;</span>@<span class="va">$A</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
+<p>这段命令会将指定的本地端口映射到B主机的P_B端口。前提是你能登陆A主机，且A主机能够访问B主机的P_B端口。</p>
 <section class="level3" id="ssh反向代理">
 <h3 class="anchored" data-anchor-id="ssh反向代理">SSH反向代理</h3>
-<p>除了本地端口轉發（<code>-L</code>），SSH還支持<strong>反向代理</strong>（Remote Port Forwarding，<code>-R</code>）。反向代理的場景與本地端口轉發相反：我們希望將<strong>遠端服務器</strong>上的某個端口映射到<strong>本地機器</strong>上，使得其他人可以通過訪問遠端服務器的端口來訪問本地機器上的服務。</p>
-<p>這在以下場景中特別有用：</p>
+<p>除了本地端口转发（<code>-L</code>），SSH还支持<strong>反向代理</strong>（Remote Port Forwarding，<code>-R</code>）。反向代理的场景与本地端口转发相反：我们希望将<strong>远端服务器</strong>上的某个端口映射到<strong>本地机器</strong>上，使得其他人可以通过访问远端服务器的端口来访问本地机器上的服务。</p>
+<p>这在以下场景中特别有用：</p>
 <ul>
-<li>本地機器沒有公網IP（例如在公司內網或家庭網絡中），但有一台具有公網IP的雲主機；</li>
-<li>希望將本地開發環境（如Jupyter Lab、Web服務）臨時暴露到公網，方便他人訪問；</li>
-<li>需要從外部網絡訪問本地機器上的SSH服務。</li>
+<li>本地机器没有公网IP（例如在公司内网或家庭网络中），但有一台具有公网IP的云主机；</li>
+<li>希望将本地开发环境（如Jupyter Lab、Web服务）临时暴露到公网，方便他人访问；</li>
+<li>需要从外部网络访问本地机器上的SSH服务。</li>
 </ul>
-<p>假設本地機器為C，雲主機為A，我們希望將A主機的端口<code>P_A</code>映射到本地機器C的SSH端口（22），可以使用以下命令：</p>
-<div class="sourceCode" id="cb12"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb12-1"><a aria-hidden="true" href="#cb12-1" tabindex="-1"></a><span class="fu">ssh</span> <span class="at">-R</span> <span class="op">&lt;</span>P_A<span class="op">&gt;</span>:localhost:22 <span class="op">&lt;</span>用戶名<span class="op">&gt;</span>@<span class="va">$A</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>執行後，任何連接到A主機<code>P_A</code>端口的請求都會被轉發到本地機器C的22端口。這樣，即使C機器在防火牆或NAT之後，我們也可以通過雲主機A來訪問C機器的SSH服務。</p>
-<p>爲了確保反向代理正常工作，可能需要在A主機的<code>/etc/ssh/sshd_config</code>中啓用<code>GatewayPorts</code>選項：</p>
+<p>假设本地机器为C，云主机为A，我们希望将A主机的端口<code>P_A</code>映射到本地机器C的SSH端口（22），可以使用以下命令：</p>
+<div class="sourceCode" id="cb12"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb12-1"><a aria-hidden="true" href="#cb12-1" tabindex="-1"></a><span class="fu">ssh</span> <span class="at">-R</span> <span class="op">&lt;</span>P_A<span class="op">&gt;</span>:localhost:22 <span class="op">&lt;</span>用户名<span class="op">&gt;</span>@<span class="va">$A</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
+<p>执行后，任何连接到A主机<code>P_A</code>端口的请求都会被转发到本地机器C的22端口。这样，即使C机器在防火墙或NAT之后，我们也可以通过云主机A来访问C机器的SSH服务。</p>
+<p>为了确保反向代理正常工作，可能需要在A主机的<code>/etc/ssh/sshd_config</code>中启用<code>GatewayPorts</code>选项：</p>
 <div class="sourceCode" id="cb13"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb13-1"><a aria-hidden="true" href="#cb13-1" tabindex="-1"></a><span class="ex">GatewayPorts</span> yes</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>然後重啟SSH服務：</p>
+<p>然后重启SSH服务：</p>
 <div class="sourceCode" id="cb14"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb14-1"><a aria-hidden="true" href="#cb14-1" tabindex="-1"></a><span class="fu">sudo</span> systemctl restart sshd</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </section>
 </section>
 <section class="level2" id="在windows的powershell中配置端口映射">
 <h2 class="anchored" data-anchor-id="在windows的powershell中配置端口映射">在Windows的Powershell中配置端口映射</h2>
-<p>Windows系統帶有netsh命令，可以幫助你配置端口映射規則，使用方法如下。</p>
-<p>首先你需要以管理員身份打開Powershell，然後才能執行各命令。</p>
-<p>查看所有端口映射規則：</p>
+<p>Windows系统带有netsh命令，可以帮助你配置端口映射规则，使用方法如下。</p>
+<p>首先你需要以管理员身份打开Powershell，然后才能执行各命令。</p>
+<p>查看所有端口映射规则：</p>
 <div class="sourceCode" id="cb15"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb15-1"><a aria-hidden="true" href="#cb15-1" tabindex="-1"></a>netsh interface portproxy show all</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>添加端口映射規則，（以8888端口為例）：</p>
+<p>添加端口映射规则，（以8888端口为例）：</p>
 <div class="sourceCode" id="cb16"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb16-1"><a aria-hidden="true" href="#cb16-1" tabindex="-1"></a>netsh interface portproxy add v4tov4 listenaddress<span class="op">=</span><span class="dv">0.0</span><span class="op">.</span><span class="dv">0.0</span> listenport<span class="op">=</span><span class="dv">8888</span> connectaddress<span class="op">=</span>localhost connectport<span class="op">=</span><span class="dv">8888</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>刪除轉發規則：</p>
+<p>删除转发规则：</p>
 <div class="sourceCode" id="cb17"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb17-1"><a aria-hidden="true" href="#cb17-1" tabindex="-1"></a>netsh interface portproxy delete v4tov4 listenaddress<span class="op">=</span><span class="dv">0.0</span><span class="op">.</span><span class="dv">0.0</span> listenport<span class="op">=</span><span class="dv">8888</span></span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </section>
 <section class="level2" id="注意事項">
-<h2 class="anchored" data-anchor-id="注意事項">注意事項</h2>
-<p>本文的背景是將自己台式機上的一些網絡服務暴露到公網。這其實還蠻危險的，需要注意：</p>
+<h2 class="anchored" data-anchor-id="注意事項">注意事项</h2>
+<p>本文的背景是将自己台式机上的一些网络服务暴露到公网。这其实还蛮危险的，需要注意：</p>
 <ol type="1">
-<li>可以盡量改用比較複雜的密碼</li>
-<li>不使用默認的端口號，例如不把SSH服務開放在22端口，而是隨機選擇一個端口</li>
-<li>能不開放的服務盡量不開放，而只在要使用的時候，臨時搭一個端口映射。例如可以臨時用ssh命令搭一個端口映射，用完就關閉</li>
-<li>使用SSH反向代理將本地服務暴露到公網存在安全風險。建議僅在必要時臨時使用，並配合防火牆規則、密鑰認證等安全措施。使用完畢後應及時關閉連接</li>
+<li>可以尽量改用比较复杂的密码</li>
+<li>不使用默认的端口号，例如不把SSH服务开放在22端口，而是随机选择一个端口</li>
+<li>能不开放的服务尽量不开放，而只在要使用的时候，临时搭一个端口映射。例如可以临时用ssh命令搭一个端口映射，用完就关闭</li>
+<li>使用SSH反向代理将本地服务暴露到公网存在安全风险。建议仅在必要时临时使用，并配合防火墙规则、密钥认证等安全措施。使用完毕后应及时关闭连接</li>
 </ol>
 </section>
 </main>
@@ -777,27 +787,27 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 工具">[ 工具 ]</a></span>
                 <span class="post_date">2024-12-01</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#端口映射, </a></span>
+                            <span><a href="/">#端口映射, </a></span>
                         
-                            <span><a href="./">#SSH, </a></span>
+                            <span><a href="/">#SSH, </a></span>
                         
-                            <span><a href="./">#iptables, </a></span>
+                            <span><a href="/">#iptables, </a></span>
                         
-                            <span><a href="./">#netsh, </a></span>
+                            <span><a href="/">#netsh, </a></span>
                         
-                            <span><a href="./">#Linux, </a></span>
+                            <span><a href="/">#Linux, </a></span>
                         
-                            <span><a href="./">#Windows, </a></span>
+                            <span><a href="/">#Windows, </a></span>
                         
-                            <span><a href="./">#反向代理, </a></span>
+                            <span><a href="/">#反向代理, </a></span>
                         
                     
                 </div>
@@ -806,30 +816,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././port_mapping_20241201.html&text=記錄一些端口映射的配置命令：iptables、ssh和netsh&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/port_mapping_20241201.html&text=记录一些端口映射的配置命令：iptables、ssh和netsh&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././port_mapping_20241201.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/port_mapping_20241201.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././port_mapping_20241201.html&t=記錄一些端口映射的配置命令：iptables、ssh和netsh"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/port_mapping_20241201.html&t=记录一些端口映射的配置命令：iptables、ssh和netsh"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././port_mapping_20241201.html&title=記錄一些端口映射的配置命令：iptables、ssh和netsh"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/port_mapping_20241201.html&title=记录一些端口映射的配置命令：iptables、ssh和netsh"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=記錄一些端口映射的配置命令：iptables、ssh和netsh&amp;body=Viens découvrir un article à propos de [記錄一些端口映射的配置命令：iptables、ssh和netsh] sur le site de 執迷. ././port_mapping_20241201.html"
+                            href="mailto:?subject=记录一些端口映射的配置命令：iptables、ssh和netsh&amp;body=Viens découvrir un article à propos de [记录一些端口映射的配置命令：iptables、ssh和netsh] sur le site de 執迷. /port_mapping_20241201.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -876,7 +886,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./port_mapping_20241201_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/port_mapping_20241201.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/beam_search_20240902.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/beam_search_20240902.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/beam_search_20240902.html">
+        
         <!-- Site Meta Data -->
-        <title>生成式模型的Beam Search採樣原理</title>
+        <title>生成式模型的Beam Search采样原理</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././beam_search_20240902.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 生成式模型的Beam Search採樣原理">
+    <meta name="twitter:url" content="/beam_search_20240902.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 生成式模型的Beam Search采样原理">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 生成式模型的Beam Search採樣原理"/>
+    <meta property="og:title" content="執迷的博客 ~ 生成式模型的Beam Search采样原理"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././beam_search_20240902.html" rel="bookmark"
-                                                  title="Permalink to 生成式模型的Beam Search採樣原理">生成式模型的Beam Search採樣原理</a></h2>
+            <h2 class="post_title post_detail"><a href="/beam_search_20240902.html" rel="bookmark"
+                                                  title="Permalink to 生成式模型的Beam Search采样原理">生成式模型的Beam Search采样原理</a></h2>
             
     
             <p>
@@ -230,21 +240,21 @@
 <nav class="toc-active" id="TOC" role="doc-toc">
 <h2 id="toc-title">Table of contents</h2>
 <ul>
-<li><a class="nav-link active" data-scroll-target="#beam-search代碼實現" href="#beam-search代碼實現" id="toc-beam-search代碼實現"><span class="header-section-number">1</span> Beam Search代碼實現</a></li>
-<li><a class="nav-link" data-scroll-target="#top-k算法優化" href="#top-k算法優化" id="toc-top-k算法優化"><span class="header-section-number">2</span> Top K算法優化</a></li>
-<li><a class="nav-link" data-scroll-target="#數值精度優化" href="#數值精度優化" id="toc-數值精度優化"><span class="header-section-number">3</span> 數值精度優化</a></li>
-<li><a class="nav-link" data-scroll-target="#長度歸一化" href="#長度歸一化" id="toc-長度歸一化"><span class="header-section-number">4</span> 長度歸一化</a></li>
-<li><a class="nav-link" data-scroll-target="#推薦閱讀" href="#推薦閱讀" id="toc-推薦閱讀"><span class="header-section-number">5</span> 推薦閱讀</a></li>
+<li><a class="nav-link active" data-scroll-target="#beam-search代碼實現" href="#beam-search代碼實現" id="toc-beam-search代碼實現"><span class="header-section-number">1</span> Beam Search代码实现</a></li>
+<li><a class="nav-link" data-scroll-target="#top-k算法優化" href="#top-k算法優化" id="toc-top-k算法優化"><span class="header-section-number">2</span> Top K算法优化</a></li>
+<li><a class="nav-link" data-scroll-target="#數值精度優化" href="#數值精度優化" id="toc-數值精度優化"><span class="header-section-number">3</span> 数值精度优化</a></li>
+<li><a class="nav-link" data-scroll-target="#長度歸一化" href="#長度歸一化" id="toc-長度歸一化"><span class="header-section-number">4</span> 长度归一化</a></li>
+<li><a class="nav-link" data-scroll-target="#推薦閱讀" href="#推薦閱讀" id="toc-推薦閱讀"><span class="header-section-number">5</span> 推荐阅读</a></li>
 </ul>
 </nav>
 </div>
 <main class="content" id="quarto-document-content">
 
-<p>生成式語言模型常見的採樣方式有貪心采樣、top k採樣、top p採樣和beam search采樣。 top k采樣和top p采樣都是對候選token作“截斷”，僅考慮概率最大的若干個token的方法。top k只從概率最高的k個候選token中進行隨機選擇。top p同樣優先考慮高概率的token，直到候選token的概率纍積達到p。貪心采樣可以視爲top k和top p的特例，即總是只考慮概率最高的那個token。</p>
-<p>無論是貪心、top k還是top p，它們都只探索了一條生成序列，容易落入局部最優。<strong>Beam Search的特點</strong>是通過在搜索過程中同時考慮概率最高的若干條可能序列，這樣就擴大了搜索範圍。</p>
-<p>以我個人的實際項目經驗來看，只要用上beam search，一般模型的評測得分都能小漲幾個點。在一些對輸出字符串有限制的任務中，我們還可以在beam search內引入約束，限制模型的生成。Beam search是一個基礎、方便、能夠即插即用的改善生成質量的生成策略。這篇文章就來簡單記錄下beam search的原理。</p>
-<p>假設下面的<code>model</code>存儲了每個token被生成的概率，我們討論如何基於這個模型實現beam search采樣。</p>
-<p>顯示初始化代碼</p>
+<p>生成式语言模型常见的采样方式有贪心采样、top k采样、top p采样和beam search采样。 top k采样和top p采样都是对候选token作“截断”，仅考虑概率最大的若干个token的方法。top k只从概率最高的k个候选token中进行随机选择。top p同样优先考虑高概率的token，直到候选token的概率累积达到p。贪心采样可以视为top k和top p的特例，即总是只考虑概率最高的那个token。</p>
+<p>无论是贪心、top k还是top p，它们都只探索了一条生成序列，容易落入局部最优。<strong>Beam Search的特点</strong>是通过在搜索过程中同时考虑概率最高的若干条可能序列，这样就扩大了搜索范围。</p>
+<p>以我个人的实际项目经验来看，只要用上beam search，一般模型的评测得分都能小涨几个点。在一些对输出字符串有限制的任务中，我们还可以在beam search内引入约束，限制模型的生成。Beam search是一个基础、方便、能够即插即用的改善生成质量的生成策略。这篇文章就来简单记录下beam search的原理。</p>
+<p>假设下面的<code>model</code>存储了每个token被生成的概率，我们讨论如何基于这个模型实现beam search采样。</p>
+<p>显示初始化代码</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="im">import</span> math </span>
 <span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np </span>
 <span id="cb1-3"><a aria-hidden="true" href="#cb1-3" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -259,11 +269,11 @@
 <span id="cb2-2"><a aria-hidden="true" href="#cb2-2" tabindex="-1"></a>    <span class="st">'a'</span>: <span class="fl">0.7</span>, </span>
 <span id="cb2-3"><a aria-hidden="true" href="#cb2-3" tabindex="-1"></a>    <span class="st">'&lt;eos&gt;'</span>: <span class="fl">0.3</span>, </span>
 <span id="cb2-4"><a aria-hidden="true" href="#cb2-4" tabindex="-1"></a>}</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>這是一個簡化了的語言模型——在實際應用中，語言模型的概率分佈會隨上下文變化，但這裡我們假設token產生的概率是與歷史token無關的。</p>
-<p>Beam search的要點是，在每次生成下一個token時列舉出所有可能，然後只保留使整體序列概率最大的那n個。</p>
-<p>為了理解beam search，我們先手推一遍基於<code>model</code>模型的beam search生成過程，然後再編寫程序與手推的結果進行比對。</p>
-<p>beam search的兩個基本參數是<code>beam_width</code>和<code>tokens_to_gen</code>. <code>beam_width</code>表示在生成時要考慮多少個候選序列，而tokens_to_gen表示要生成多少個字符。</p>
-<p>假設<code>beam_width = 2</code>，我們在空字符串的基礎上生成3個token。手推生成beam search的生成過程，我們會得到這樣的一個生成樹：</p>
+<p>这是一个简化了的语言模型——在实际应用中，语言模型的概率分布会随上下文变化，但这里我们假设token产生的概率是与历史token无关的。</p>
+<p>Beam search的要点是，在每次生成下一个token时列举出所有可能，然后只保留使整体序列概率最大的那n个。</p>
+<p>为了理解beam search，我们先手推一遍基于<code>model</code>模型的beam search生成过程，然后再编写程序与手推的结果进行比对。</p>
+<p>beam search的两个基本参数是<code>beam_width</code>和<code>tokens_to_gen</code>. <code>beam_width</code>表示在生成时要考虑多少个候选序列，而tokens_to_gen表示要生成多少个字符。</p>
+<p>假设<code>beam_width = 2</code>，我们在空字符串的基础上生成3个token。手推生成beam search的生成过程，我们会得到这样的一个生成树：</p>
 <div>
 <pre class="mermaid"><code>flowchart LR
     subgraph "第0步" 
@@ -286,11 +296,11 @@
 <div class="mermaidTooltip" id="mermaid-tooltip-1">
 </div>
 </div>
-<p>上圖以樹的形式展示了beam search的生成過程。每個節點都以“字符串，概率”的形式表示了當前生成的文本和對應的概率。每一步概率最大的兩個節點會被選中，在下一步生成後續token。在計算過程中需要注意，一旦<code>&lt;eos&gt;</code>token被生成，那麼它不會再產生後續token，其概率也不會再被改變。每生成一個token，當前生成結果的概率便等於上一個token序列的概率乘以生成token的概率。</p>
-<p>在樹狀圖的最後一層，我們可以看到算法的最終生成結果。取出概率最大的兩個生成結果，分別得到<code>aaa</code>和<code>&lt;eos&gt;</code>. 下面就讓我們編寫對應的beam search程序，並對照檢查結果是否正確。</p>
+<p>上图以树的形式展示了beam search的生成过程。每个节点都以“字符串，概率”的形式表示了当前生成的文本和对应的概率。每一步概率最大的两个节点会被选中，在下一步生成后续token。在计算过程中需要注意，一旦<code>&lt;eos&gt;</code>token被生成，那么它不会再产生后续token，其概率也不会再被改变。每生成一个token，当前生成结果的概率便等于上一个token序列的概率乘以生成token的概率。</p>
+<p>在树状图的最后一层，我们可以看到算法的最终生成结果。取出概率最大的两个生成结果，分别得到<code>aaa</code>和<code>&lt;eos&gt;</code>. 下面就让我们编写对应的beam search程序，并对照检查结果是否正确。</p>
 <section class="level2" data-number="1" id="beam-search代碼實現">
-<h2 class="anchored" data-anchor-id="beam-search代碼實現" data-number="1"><span class="header-section-number">1</span> Beam Search代碼實現</h2>
-<p>我們先構造一個<code>BeamSearchCandidate</code>類用於表示beam search的生成結果。這個類儲存了當前生成的token和對應的概率。</p>
+<h2 class="anchored" data-anchor-id="beam-search代碼實現" data-number="1"><span class="header-section-number">1</span> Beam Search代码实现</h2>
+<p>我们先构造一个<code>BeamSearchCandidate</code>类用于表示beam search的生成结果。这个类储存了当前生成的token和对应的概率。</p>
 <div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a aria-hidden="true" href="#cb4-1" tabindex="-1"></a><span class="at">@functools.total_ordering</span></span>
 <span id="cb4-2"><a aria-hidden="true" href="#cb4-2" tabindex="-1"></a><span class="at">@dataclass</span> </span>
 <span id="cb4-3"><a aria-hidden="true" href="#cb4-3" tabindex="-1"></a><span class="kw">class</span> BeamSearchCandidate:</span>
@@ -302,10 +312,10 @@
 <span id="cb4-9"><a aria-hidden="true" href="#cb4-9" tabindex="-1"></a></span>
 <span id="cb4-10"><a aria-hidden="true" href="#cb4-10" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__ge__</span>(<span class="va">self</span>, other: <span class="st">'BeamSearchCandidate'</span>):</span>
 <span id="cb4-11"><a aria-hidden="true" href="#cb4-11" tabindex="-1"></a>        <span class="cf">return</span> <span class="va">self</span>.logprob <span class="op">&gt;</span> other.logprob</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>實踐中，我們經常存儲概率的對數，即代碼中的<code>logprob</code>，這樣能將概率的相乘轉化為對數概率的相加，減少計算代價，改善數值穩定性問題。</p>
-<p>在理解算法運行過程的基礎上，程序的實現並不困難。同樣，以<code>model</code>這個簡單模型為例，beam search算法實現如下：</p>
+<p>实践中，我们经常存储概率的对数，即代码中的<code>logprob</code>，这样能将概率的相乘转化为对数概率的相加，减少计算代价，改善数值稳定性问题。</p>
+<p>在理解算法运行过程的基础上，程序的实现并不困难。同样，以<code>model</code>这个简单模型为例，beam search算法实现如下：</p>
 <div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a aria-hidden="true" href="#cb5-1" tabindex="-1"></a><span class="kw">def</span> simple_top_k(arr, k):</span>
-<span id="cb5-2"><a aria-hidden="true" href="#cb5-2" tabindex="-1"></a>    <span class="co">'''一種簡單的top k算法。'''</span></span>
+<span id="cb5-2"><a aria-hidden="true" href="#cb5-2" tabindex="-1"></a>    <span class="co">'''一种简单的top k算法。'''</span></span>
 <span id="cb5-3"><a aria-hidden="true" href="#cb5-3" tabindex="-1"></a>    arr.sort()</span>
 <span id="cb5-4"><a aria-hidden="true" href="#cb5-4" tabindex="-1"></a>    <span class="cf">return</span> arr[<span class="op">-</span>k:]</span>
 <span id="cb5-5"><a aria-hidden="true" href="#cb5-5" tabindex="-1"></a></span>
@@ -316,7 +326,7 @@
 <span id="cb5-10"><a aria-hidden="true" href="#cb5-10" tabindex="-1"></a>    input_sequence:<span class="bu">str</span>,</span>
 <span id="cb5-11"><a aria-hidden="true" href="#cb5-11" tabindex="-1"></a>    beam_width:<span class="bu">int</span>,</span>
 <span id="cb5-12"><a aria-hidden="true" href="#cb5-12" tabindex="-1"></a>    tokens_to_gen:<span class="bu">int</span>,</span>
-<span id="cb5-13"><a aria-hidden="true" href="#cb5-13" tabindex="-1"></a>    top_k<span class="op">=</span>simple_top_k, <span class="co"># ←後續我們會討論top k算法的優化</span></span>
+<span id="cb5-13"><a aria-hidden="true" href="#cb5-13" tabindex="-1"></a>    top_k<span class="op">=</span>simple_top_k, <span class="co"># ←后续我们会讨论top k算法的优化</span></span>
 <span id="cb5-14"><a aria-hidden="true" href="#cb5-14" tabindex="-1"></a>) <span class="op">-&gt;</span> List[BeamSearchCandidate]:</span>
 <span id="cb5-15"><a aria-hidden="true" href="#cb5-15" tabindex="-1"></a>    candidates <span class="op">=</span> [BeamSearchCandidate([input_sequence], <span class="fl">0.</span>)]</span>
 <span id="cb5-16"><a aria-hidden="true" href="#cb5-16" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> tqdm.tqdm(<span class="bu">range</span>(tokens_to_gen)):</span>
@@ -328,54 +338,54 @@
 <span id="cb5-22"><a aria-hidden="true" href="#cb5-22" tabindex="-1"></a>                <span class="cf">for</span> c, lp <span class="kw">in</span> <span class="bu">zip</span>(model.tokens, model.logprob(cdd.tokens)):</span>
 <span id="cb5-23"><a aria-hidden="true" href="#cb5-23" tabindex="-1"></a>                    next_candidates.append(</span>
 <span id="cb5-24"><a aria-hidden="true" href="#cb5-24" tabindex="-1"></a>                        BeamSearchCandidate(</span>
-<span id="cb5-25"><a aria-hidden="true" href="#cb5-25" tabindex="-1"></a>                            cdd.tokens <span class="op">+</span> [c],  <span class="co"># 計算每個候選語句的概率</span></span>
+<span id="cb5-25"><a aria-hidden="true" href="#cb5-25" tabindex="-1"></a>                            cdd.tokens <span class="op">+</span> [c],  <span class="co"># 计算每个候选语句的概率</span></span>
 <span id="cb5-26"><a aria-hidden="true" href="#cb5-26" tabindex="-1"></a>                            cdd.logprob <span class="op">+</span> lp</span>
 <span id="cb5-27"><a aria-hidden="true" href="#cb5-27" tabindex="-1"></a>                        )</span>
 <span id="cb5-28"><a aria-hidden="true" href="#cb5-28" tabindex="-1"></a>                    )</span>
-<span id="cb5-29"><a aria-hidden="true" href="#cb5-29" tabindex="-1"></a>        <span class="co"># 每一步都只保留概率最高的那些候選語句</span></span>
+<span id="cb5-29"><a aria-hidden="true" href="#cb5-29" tabindex="-1"></a>        <span class="co"># 每一步都只保留概率最高的那些候选语句</span></span>
 <span id="cb5-30"><a aria-hidden="true" href="#cb5-30" tabindex="-1"></a>        candidates <span class="op">=</span> top_k(next_candidates, k<span class="op">=</span>beam_width)</span>
 <span id="cb5-31"><a aria-hidden="true" href="#cb5-31" tabindex="-1"></a>    <span class="cf">return</span> candidates</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>從beam search的運算結果可以看到，其生成結果與我們手動計算的一致。</p>
+<p>从beam search的运算结果可以看到，其生成结果与我们手动计算的一致。</p>
 <div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a aria-hidden="true" href="#cb6-1" tabindex="-1"></a>ret <span class="op">=</span> beam_search(model, <span class="st">''</span>, beam_width<span class="op">=</span><span class="dv">2</span>, tokens_to_gen<span class="op">=</span><span class="dv">3</span>)</span>
 <span id="cb6-2"><a aria-hidden="true" href="#cb6-2" tabindex="-1"></a><span class="bu">print</span>(ret)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <pre><code>100%|██████████| 3/3 [00:00&lt;00:00, 2092.62it/s]
 
 [&lt;eos&gt;:0.30, aaa:0.34]</code></pre>
-<p>接下來本文記錄筆者實踐中遇到的一些問題和解決思路。</p>
+<p>接下来本文记录笔者实践中遇到的一些问题和解决思路。</p>
 </section>
 <section class="level2" data-number="2" id="top-k算法優化">
-<h2 class="anchored" data-anchor-id="top-k算法優化" data-number="2"><span class="header-section-number">2</span> Top K算法優化</h2>
-<p>Beam search算法中，選擇概率最大的若干個候選token序列是一個比較耗時的操作。以上<code>beam search</code>函數使用了排序算法來找到前<span class="math inline">\(k\)</span>個概率最大的候選文本，這一操作的時間複雜度為<span class="math inline">\(O(n\log n)\)</span>，<span class="math inline">\(n\)</span>為總的候選token數量。因為大模型的詞表比較大，所以改進beam search所用的top k算法能帶來不少加速。</p>
-<p>第一個思路是對選擇排序進行改造。在排序的過程中，使其在完成k個數字的排序時停止。這樣就獲得了一種簡單的top k選擇算法，此類方法的時間複雜度是<span class="math inline">\(O(nk)\)</span>，<span class="math inline">\(k\)</span>為<code>beam width</code>。</p>
-<p>另一種思路是基於優先隊列（堆）實現top k算法。我們可以維護一個大小為<span class="math inline">\(k\)</span>的堆，在遍歷過所有<span class="math inline">\(n\)</span>個候選token後，堆中留下的便是概率最大的<span class="math inline">\(k\)</span>個預測序列。維護堆的複雜度為<span class="math inline">\(O(\log k)\)</span>，共維護<span class="math inline">\(n\)</span>次，因此總的時間複雜度為<span class="math inline">\(O(n\log k)\)</span>.</p>
-<p>最後，一種非常高效的，但知道的人比較少的top k算法是快速選擇算法（quick select），其時間複雜度為<span class="math inline">\(O(n)\)</span>. 顯然這是top k算法所能達到的最優時間複雜度——因為不管哪種算法也要把原始輸入序列逐個過一遍。<br/>
-與前面幾種top k算法相比，<strong>快速選擇算法的缺點在於其無法保證返回的k個結果的有序性</strong>。即quick select方法以犧牲結果的有序性為代價改進了其時間複雜度。</p>
+<h2 class="anchored" data-anchor-id="top-k算法優化" data-number="2"><span class="header-section-number">2</span> Top K算法优化</h2>
+<p>Beam search算法中，选择概率最大的若干个候选token序列是一个比较耗时的操作。以上<code>beam search</code>函数使用了排序算法来找到前<span class="math inline">\(k\)</span>个概率最大的候选文本，这一操作的时间复杂度为<span class="math inline">\(O(n\log n)\)</span>，<span class="math inline">\(n\)</span>为总的候选token数量。因为大模型的词表比较大，所以改进beam search所用的top k算法能带来不少加速。</p>
+<p>第一个思路是对选择排序进行改造。在排序的过程中，使其在完成k个数字的排序时停止。这样就获得了一种简单的top k选择算法，此类方法的时间复杂度是<span class="math inline">\(O(nk)\)</span>，<span class="math inline">\(k\)</span>为<code>beam width</code>。</p>
+<p>另一种思路是基于优先队列（堆）实现top k算法。我们可以维护一个大小为<span class="math inline">\(k\)</span>的堆，在遍历过所有<span class="math inline">\(n\)</span>个候选token后，堆中留下的便是概率最大的<span class="math inline">\(k\)</span>个预测序列。维护堆的复杂度为<span class="math inline">\(O(\log k)\)</span>，共维护<span class="math inline">\(n\)</span>次，因此总的时间复杂度为<span class="math inline">\(O(n\log k)\)</span>.</p>
+<p>最后，一种非常高效的，但知道的人比较少的top k算法是快速选择算法（quick select），其时间复杂度为<span class="math inline">\(O(n)\)</span>. 显然这是top k算法所能达到的最优时间复杂度——因为不管哪种算法也要把原始输入序列逐个过一遍。<br/>
+与前面几种top k算法相比，<strong>快速选择算法的缺点在于其无法保证返回的k个结果的有序性</strong>。即quick select方法以牺牲结果的有序性为代价改进了其时间复杂度。</p>
 </section>
 <section class="level2" data-number="3" id="數值精度優化">
-<h2 class="anchored" data-anchor-id="數值精度優化" data-number="3"><span class="header-section-number">3</span> 數值精度優化</h2>
+<h2 class="anchored" data-anchor-id="數值精度優化" data-number="3"><span class="header-section-number">3</span> 数值精度优化</h2>
 <ol type="1">
-<li>大模型的詞表一般很大，這就導致所有token的生成概率可能會整體偏低；</li>
-<li>模型內部實現上並不是直接返回<span class="math inline">\([0, 1)\)</span>之間的概率數值，而是返回範圍在<span class="math inline">\((-\infty, \infty)\)</span>內的logits；</li>
-<li>為了加速推理和訓練，人們經常使用<code>float16</code>等低精度浮點型。</li>
+<li>大模型的词表一般很大，这就导致所有token的生成概率可能会整体偏低；</li>
+<li>模型内部实现上并不是直接返回<span class="math inline">\([0, 1)\)</span>之间的概率数值，而是返回范围在<span class="math inline">\((-\infty, \infty)\)</span>内的logits；</li>
+<li>为了加速推理和训练，人们经常使用<code>float16</code>等低精度浮点型。</li>
 </ol>
-<p>以上因素的共同作用下，beam search很容易遇到數值溢出的問題。在實踐中，可以利用將logits同時加上或者減去任意數，不影響概率大小的特性來調控logits數值的範圍，盡量避免溢出。這一原理我在之前的<a href="./softmax20240109_zh-cn.html">《Softmax原理》</a>一文中也有講解。</p>
+<p>以上因素的共同作用下，beam search很容易遇到数值溢出的问题。在实践中，可以利用将logits同时加上或者减去任意数，不影响概率大小的特性来调控logits数值的范围，尽量避免溢出。这一原理我在之前的<a href="/softmax20240109.html">《Softmax原理》</a>一文中也有讲解。</p>
 </section>
 <section class="level2" data-number="4" id="長度歸一化">
-<h2 class="anchored" data-anchor-id="長度歸一化" data-number="4"><span class="header-section-number">4</span> 長度歸一化</h2>
-<p>模型有時候可能會傾向於產生較長或較短的文本，這時候對概率作長度歸一化是一種可以考慮的手段。</p>
-<p>在未引入長度歸一化時，beam search選取候選token的條件為</p>
+<h2 class="anchored" data-anchor-id="長度歸一化" data-number="4"><span class="header-section-number">4</span> 长度归一化</h2>
+<p>模型有时候可能会倾向于产生较长或较短的文本，这时候对概率作长度归一化是一种可以考虑的手段。</p>
+<p>在未引入长度归一化时，beam search选取候选token的条件为</p>
 <p><span class="math display">\[
 \arg\max \sum_{t=1}^{T_y}\log P(y_t|X, y_1, y_2, \dots, y_{t-1}),
 \]</span></p>
-<p>其中<span class="math inline">\(T_y\)</span>為序列長度。</p>
-<p>在引入長度歸一化後，條件變為：</p>
+<p>其中<span class="math inline">\(T_y\)</span>为序列长度。</p>
+<p>在引入长度归一化后，条件变为：</p>
 <p><span class="math display">\[
 \arg\max \frac{1}{T_y^\alpha}  \sum_{t=1}^{T_y}\log P(y_t|X, y_1, y_2, \dots, y_{t-1}).
 \]</span></p>
-<p>新的條件引入了一個額外的參數<span class="math inline">\(\alpha\in[0, 1]\)</span>。當<span class="math inline">\(\alpha\)</span>為0時，beam search的行為相當於不作任何歸一化；<span class="math inline">\(\alpha=1\)</span>則對應著“標準的”歸一化操作。如果想要取得一個折中的效果，可以設<span class="math inline">\(\alpha\)</span>為<span class="math inline">\((0, 1)\)</span>內的一個數字。</p>
+<p>新的条件引入了一个额外的参数<span class="math inline">\(\alpha\in[0, 1]\)</span>。当<span class="math inline">\(\alpha\)</span>为0时，beam search的行为相当于不作任何归一化；<span class="math inline">\(\alpha=1\)</span>则对应著“标准的”归一化操作。如果想要取得一个折中的效果，可以设<span class="math inline">\(\alpha\)</span>为<span class="math inline">\((0, 1)\)</span>内的一个数字。</p>
 </section>
 <section class="level2" data-number="5" id="推薦閱讀">
-<h2 class="anchored" data-anchor-id="推薦閱讀" data-number="5"><span class="header-section-number">5</span> 推薦閱讀</h2>
+<h2 class="anchored" data-anchor-id="推薦閱讀" data-number="5"><span class="header-section-number">5</span> 推荐阅读</h2>
 <ul>
 <li><a href="https://www.cnblogs.com/dangui/p/14691132.html">Beam Search 及5种优化方法</a></li>
 </ul>
@@ -807,21 +817,21 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 自然語言處理">[ 自然語言處理 ]</a></span>
                 <span class="post_date">2024-09-02</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#LLM, </a></span>
+                            <span><a href="/">#LLM, </a></span>
                         
-                            <span><a href="./">#大模型, </a></span>
+                            <span><a href="/">#大模型, </a></span>
                         
-                            <span><a href="./">#Beam Search, </a></span>
+                            <span><a href="/">#Beam Search, </a></span>
                         
-                            <span><a href="./">#生成式模型, </a></span>
+                            <span><a href="/">#生成式模型, </a></span>
                         
                     
                 </div>
@@ -830,30 +840,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././beam_search_20240902.html&text=生成式模型的Beam Search採樣原理&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/beam_search_20240902.html&text=生成式模型的Beam Search采样原理&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././beam_search_20240902.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/beam_search_20240902.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././beam_search_20240902.html&t=生成式模型的Beam Search採樣原理"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/beam_search_20240902.html&t=生成式模型的Beam Search采样原理"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././beam_search_20240902.html&title=生成式模型的Beam Search採樣原理"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/beam_search_20240902.html&title=生成式模型的Beam Search采样原理"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=生成式模型的Beam Search採樣原理&amp;body=Viens découvrir un article à propos de [生成式模型的Beam Search採樣原理] sur le site de 執迷. ././beam_search_20240902.html"
+                            href="mailto:?subject=生成式模型的Beam Search采样原理&amp;body=Viens découvrir un article à propos de [生成式模型的Beam Search采样原理] sur le site de 執迷. /beam_search_20240902.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -900,7 +910,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./beam_search_20240902_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/beam_search_20240902.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

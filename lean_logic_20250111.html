@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/lean_logic_20250111.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/lean_logic_20250111.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/lean_logic_20250111.html">
+        
         <!-- Site Meta Data -->
-        <title>Lean语言数学之旅——命題邏輯</title>
+        <title>Lean语言数学之旅——命题逻辑</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././lean_logic_20250111.html">
-    <meta name="twitter:title" content="執迷的博客 ~ Lean语言数学之旅——命題邏輯">
+    <meta name="twitter:url" content="/lean_logic_20250111.html">
+    <meta name="twitter:title" content="執迷的博客 ~ Lean语言数学之旅——命题逻辑">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ Lean语言数学之旅——命題邏輯"/>
+    <meta property="og:title" content="執迷的博客 ~ Lean语言数学之旅——命题逻辑"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././lean_logic_20250111.html" rel="bookmark"
-                                                  title="Permalink to Lean语言数学之旅——命題邏輯">Lean语言数学之旅——命題邏輯</a></h2>
+            <h2 class="post_title post_detail"><a href="/lean_logic_20250111.html" rel="bookmark"
+                                                  title="Permalink to Lean语言数学之旅——命题逻辑">Lean语言数学之旅——命题逻辑</a></h2>
             
     
             <p>
@@ -230,26 +240,26 @@
 <nav class="toc-active" id="TOC" role="doc-toc">
 <h2 id="toc-title">目录</h2>
 <ul>
-<li><a class="nav-link active" data-scroll-target="#命題邏輯" href="#命題邏輯" id="toc-命題邏輯"><span class="header-section-number">1</span> 命題邏輯</a></li>
-<li><a class="nav-link" data-scroll-target="#命題的證明" href="#命題的證明" id="toc-命題的證明"><span class="header-section-number">2</span> 命題的證明</a>
+<li><a class="nav-link active" data-scroll-target="#命題邏輯" href="#命題邏輯" id="toc-命題邏輯"><span class="header-section-number">1</span> 命题逻辑</a></li>
+<li><a class="nav-link" data-scroll-target="#命題的證明" href="#命題的證明" id="toc-命題的證明"><span class="header-section-number">2</span> 命题的证明</a>
 <ul class="collapse">
 <li><a class="nav-link" data-scroll-target="#公理" href="#公理" id="toc-公理"><span class="header-section-number">2.1</span> 公理</a></li>
-<li><a class="nav-link" data-scroll-target="#類型即命題" href="#類型即命題" id="toc-類型即命題"><span class="header-section-number">2.2</span> 類型即命題</a></li>
-<li><a class="nav-link" data-scroll-target="#編寫證明" href="#編寫證明" id="toc-編寫證明"><span class="header-section-number">2.3</span> 編寫證明</a>
+<li><a class="nav-link" data-scroll-target="#類型即命題" href="#類型即命題" id="toc-類型即命題"><span class="header-section-number">2.2</span> 类型即命题</a></li>
+<li><a class="nav-link" data-scroll-target="#編寫證明" href="#編寫證明" id="toc-編寫證明"><span class="header-section-number">2.3</span> 编写证明</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#與運算" href="#與運算" id="toc-與運算"><span class="header-section-number">2.3.1</span> 與運算</a></li>
-<li><a class="nav-link" data-scroll-target="#或運算" href="#或運算" id="toc-或運算"><span class="header-section-number">2.3.2</span> 或運算</a></li>
-<li><a class="nav-link" data-scroll-target="#非運算" href="#非運算" id="toc-非運算"><span class="header-section-number">2.3.3</span> 非運算</a></li>
-<li><a class="nav-link" data-scroll-target="#等價關係" href="#等價關係" id="toc-等價關係"><span class="header-section-number">2.3.4</span> 等價關係</a></li>
+<li><a class="nav-link" data-scroll-target="#與運算" href="#與運算" id="toc-與運算"><span class="header-section-number">2.3.1</span> 与运算</a></li>
+<li><a class="nav-link" data-scroll-target="#或運算" href="#或運算" id="toc-或運算"><span class="header-section-number">2.3.2</span> 或运算</a></li>
+<li><a class="nav-link" data-scroll-target="#非運算" href="#非運算" id="toc-非運算"><span class="header-section-number">2.3.3</span> 非运算</a></li>
+<li><a class="nav-link" data-scroll-target="#等價關係" href="#等價關係" id="toc-等價關係"><span class="header-section-number">2.3.4</span> 等价关系</a></li>
 </ul></li>
 <li><a class="nav-link" data-scroll-target="#一些有用的工具" href="#一些有用的工具" id="toc-一些有用的工具"><span class="header-section-number">2.4</span> 一些有用的工具</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#show關鍵詞" href="#show關鍵詞" id="toc-show關鍵詞"><span class="header-section-number">2.4.1</span> <code>show</code>關鍵詞</a></li>
-<li><a class="nav-link" data-scroll-target="#let關鍵詞" href="#let關鍵詞" id="toc-let關鍵詞"><span class="header-section-number">2.4.2</span> <code>let</code>關鍵詞</a></li>
-<li><a class="nav-link" data-scroll-target="#have關鍵詞" href="#have關鍵詞" id="toc-have關鍵詞"><span class="header-section-number">2.4.3</span> <code>have</code>關鍵詞</a></li>
+<li><a class="nav-link" data-scroll-target="#show關鍵詞" href="#show關鍵詞" id="toc-show關鍵詞"><span class="header-section-number">2.4.1</span> <code>show</code>关键词</a></li>
+<li><a class="nav-link" data-scroll-target="#let關鍵詞" href="#let關鍵詞" id="toc-let關鍵詞"><span class="header-section-number">2.4.2</span> <code>let</code>关键词</a></li>
+<li><a class="nav-link" data-scroll-target="#have關鍵詞" href="#have關鍵詞" id="toc-have關鍵詞"><span class="header-section-number">2.4.3</span> <code>have</code>关键词</a></li>
 </ul></li>
-<li><a class="nav-link" data-scroll-target="#練習一" href="#練習一" id="toc-練習一"><span class="header-section-number">2.5</span> 練習一</a></li>
-<li><a class="nav-link" data-scroll-target="#練習二-經典邏輯" href="#練習二-經典邏輯" id="toc-練習二-經典邏輯"><span class="header-section-number">2.6</span> 練習二-經典邏輯</a></li>
+<li><a class="nav-link" data-scroll-target="#練習一" href="#練習一" id="toc-練習一"><span class="header-section-number">2.5</span> 练习一</a></li>
+<li><a class="nav-link" data-scroll-target="#練習二-經典邏輯" href="#練習二-經典邏輯" id="toc-練習二-經典邏輯"><span class="header-section-number">2.6</span> 练习二-经典逻辑</a></li>
 </ul></li>
 </ul>
 </nav>
@@ -260,41 +270,41 @@
 
 <div class="hidden">
 </div>
-<p>上一章介紹了Lean的一些基本概念和環境配置。本章開始，我們將介紹如何證明一個定理。讓我們先從基礎的命題邏輯開始。</p>
-<p>命題邏輯涉及命題與命題之間的關係，有時又被稱為零階邏輯。</p>
-<p>命題指的是一個可以判斷真假的陳述句，根據其真假命題可以分為真命題或假命題。例如</p>
+<p>上一章介绍了Lean的一些基本概念和环境配置。本章开始，我们将介绍如何证明一个定理。让我们先从基础的命题逻辑开始。</p>
+<p>命题逻辑涉及命题与命题之间的关系，有时又被称为零阶逻辑。</p>
+<p>命题指的是一个可以判断真假的陈述句，根据其真假命题可以分为真命题或假命题。例如</p>
 <ul>
-<li>√2是無理數</li>
-<li>有無窮多個自然數</li>
-<li>矩陣乘法沒有交換律</li>
-<li>2012年，世界末日到來</li>
+<li>√2是无理数</li>
+<li>有无穷多个自然数</li>
+<li>矩阵乘法没有交换律</li>
+<li>2012年，世界末日到来</li>
 </ul>
-<p>以上各種陳述句或真或假，都屬於命題。</p>
+<p>以上各种陈述句或真或假，都属于命题。</p>
 <pre class="lean"><code>section
   variable (p q r : Prop)</code></pre>
-<p>在Lean中，命題的類型為<code>Prop</code>。上面的代碼聲明了三個參數，分別是命題p、q和r。</p>
-<p>定義在命題上的基本運算包括與運算、或運算、非運算等。在Lean中，<code>And</code>運算即命題的與運算：</p>
-<pre class="lean"><code>  #check And     -- 與運算
-  -- 輸出為：And (a b : Prop) : Prop
-  #check And p q -- 表示p和q都是真命題
-  #check p ∧ q   -- And p q 的另一種寫法</code></pre>
-<p>上面的代碼中演示了“與”的運算，其中<code>#check</code>用於輸出算式的類型。與運算可以使用<code>And</code>或<code>∧</code>符號構造，符號<code>∧</code>可以在編輯器中用<code>\and</code>打出。</p>
-<p>類似的，下面是或運算、非運算等運算的用法。</p>
-<pre class="lean"><code>  #check Or     -- 或運算
-  -- 輸出為：Or (a b : Prop) : Prop
-  #check Or p q -- 表示p或q其中之一是真命題
-  #check p ∨ q  -- Or p q 的另一種寫法
-  -- ∨ 可以在編輯器中用\or打出
+<p>在Lean中，命题的类型为<code>Prop</code>。上面的代码声明了三个参数，分别是命题p、q和r。</p>
+<p>定义在命题上的基本运算包括与运算、或运算、非运算等。在Lean中，<code>And</code>运算即命题的与运算：</p>
+<pre class="lean"><code>  #check And     -- 与运算
+  -- 输出为：And (a b : Prop) : Prop
+  #check And p q -- 表示p和q都是真命题
+  #check p ∧ q   -- And p q 的另一种写法</code></pre>
+<p>上面的代码中演示了“与”的运算，其中<code>#check</code>用于输出算式的类型。与运算可以使用<code>And</code>或<code>∧</code>符号构造，符号<code>∧</code>可以在编辑器中用<code>\and</code>打出。</p>
+<p>类似的，下面是或运算、非运算等运算的用法。</p>
+<pre class="lean"><code>  #check Or     -- 或运算
+  -- 输出为：Or (a b : Prop) : Prop
+  #check Or p q -- 表示p或q其中之一是真命题
+  #check p ∨ q  -- Or p q 的另一种写法
+  -- ∨ 可以在编辑器中用\or打出
 
   #check Not    -- 非
-  #check Not p  -- 表示p是假命題
-  #check ¬p     -- Not p 的另一種寫法
-  -- ¬ 可以在編輯器中用\not打出
+  #check Not p  -- 表示p是假命题
+  #check ¬p     -- Not p 的另一种写法
+  -- ¬ 可以在编辑器中用\not打出
 
-  #check p → q  -- 蘊含關係，表示如果p為真，那麼q也為真
-  -- → 可以在編輯器中用\to或者\r打出
-  #check p ↔ q  -- 表示p成立當且僅當q成立
-  -- ↔ 可以在編輯器中用\lr打出
+  #check p → q  -- 蕴含关系，表示如果p为真，那么q也为真
+  -- → 可以在编辑器中用\to或者\r打出
+  #check p ↔ q  -- 表示p成立当且仅当q成立
+  -- ↔ 可以在编辑器中用\lr打出
 
 end</code></pre>
 </section>
@@ -302,63 +312,63 @@ end</code></pre>
 
 <section class="level2" data-number="2.1" id="公理">
 <h2 class="anchored" data-anchor-id="公理" data-number="2.1"><span class="header-section-number">2.1</span> 公理</h2>
-<p>公理是不言自明的真命題，是不需要證明的。</p>
-<p>下面的例子中，我在<code>crazy_axioms</code>命名空間下聲明了一個公理：</p>
+<p>公理是不言自明的真命题，是不需要证明的。</p>
+<p>下面的例子中，我在<code>crazy_axioms</code>命名空间下声明了一个公理：</p>
 <pre class="lean"><code>namespace crazy_axioms
-  -- 聲明了一個命題p
+  -- 声明了一个命题p
   variable (p : Prop)
-  -- 聲明了一個公理em
-  -- 該公理的含義是：對於任意的命題p，p要麼為真，要麼為假。
+  -- 声明了一个公理em
+  -- 该公理的含义是：对于任意的命题p，p要么为真，要么为假。
   -- 它被叫做排中律（Law Of Excluded Middle）
   axiom em : p ∨ ¬p
 end crazy_axioms
 
 #check crazy_axioms.em
--- 類型為：em (p : Prop) : p ∨ ¬p</code></pre>
-<p>公理em的類型是<code>p ∨ ¬p</code>，表示對於任意的命題p，p要麼為真，要麼為假。</p>
-<p>我不提供em的證明，因為它是公理。你可以拒絕一個公理或者接受一個公理，可以討論一個公理的引入是否合理。但只要我們引入了它，就默認它是真的。</p>
-<p>我將其放在crazy_axioms命名空間下。如果不想使用這個公理，你需要避免在代碼中使用crazy_axioms這個命名空間。</p>
+-- 类型为：em (p : Prop) : p ∨ ¬p</code></pre>
+<p>公理em的类型是<code>p ∨ ¬p</code>，表示对于任意的命题p，p要么为真，要么为假。</p>
+<p>我不提供em的证明，因为它是公理。你可以拒绝一个公理或者接受一个公理，可以讨论一个公理的引入是否合理。但只要我们引入了它，就默认它是真的。</p>
+<p>我将其放在crazy_axioms命名空间下。如果不想使用这个公理，你需要避免在代码中使用crazy_axioms这个命名空间。</p>
 </section>
 <section class="level2" data-number="2.2" id="類型即命題">
-<h2 class="anchored" data-anchor-id="類型即命題" data-number="2.2"><span class="header-section-number">2.2</span> 類型即命題</h2>
-<p>接下來說明如何在Lean中證明一個命題為真。</p>
-<p>在Lean中，命題也是一種類型。<strong>對於任意命題，如果你能構造類型為該命題的實例，就相當於證明這個命題為真。</strong></p>
-<p>下面將展示一些具體的例子。我們要證明：</p>
+<h2 class="anchored" data-anchor-id="類型即命題" data-number="2.2"><span class="header-section-number">2.2</span> 类型即命题</h2>
+<p>接下来说明如何在Lean中证明一个命题为真。</p>
+<p>在Lean中，命题也是一种类型。<strong>对于任意命题，如果你能构造类型为该命题的实例，就相当于证明这个命题为真。</strong></p>
+<p>下面将展示一些具体的例子。我们要证明：</p>
 <pre class="lean"><code>section
   variable (p : Prop)
   example : ¬p ∨ ¬¬p := sorry
 end</code></pre>
-<p>在Lean中，作為練習，我們經常會證明一些不重要的定理，我們懶得給它們取名字，這時我們使用<code>example</code>.</p>
-<p>我們暫時沒有給出<code>¬p ∨ ¬¬p</code>的證明，因此我們將證明設為<code>sorry</code>，表示我們暫時給不了證明，但是請Lean不要報錯。</p>
-<p>上面的寫法也等價於：</p>
+<p>在Lean中，作为练习，我们经常会证明一些不重要的定理，我们懒得给它们取名字，这时我们使用<code>example</code>.</p>
+<p>我们暂时没有给出<code>¬p ∨ ¬¬p</code>的证明，因此我们将证明设为<code>sorry</code>，表示我们暂时给不了证明，但是请Lean不要报错。</p>
+<p>上面的写法也等价于：</p>
 <pre class="lean"><code>example (p : Prop) : ¬p ∨ ¬¬p := sorry</code></pre>
-<p>即可以將變量p的聲明與定理合併在一行。</p>
-<p>加下來我們給出如何證明。<code>p</code>是一個命題，因此<code>p</code>的否定<code>¬p</code>也是一個命題。假如我們將其應用於em公理，將會得到什麼呢？</p>
+<p>即可以将变量p的声明与定理合并在一行。</p>
+<p>加下来我们给出如何证明。<code>p</code>是一个命题，因此<code>p</code>的否定<code>¬p</code>也是一个命题。假如我们将其应用于em公理，将会得到什么呢？</p>
 <pre class="lean"><code>section
   variable (p : Prop)
   #check crazy_axioms.em ¬p -- crazy_axioms.em ¬p : ¬p ∨ ¬¬p
 end</code></pre>
-<p>我們得到了一個類型為<code>¬p ∨ ¬¬p</code>的實例。因此，它可以作為<code>¬p ∨ ¬¬p</code>的證明。</p>
+<p>我们得到了一个类型为<code>¬p ∨ ¬¬p</code>的实例。因此，它可以作为<code>¬p ∨ ¬¬p</code>的证明。</p>
 <pre class="lean"><code>example {p : Prop} : ¬p ∨ ¬¬p := crazy_axioms.em ¬p</code></pre>
-<p>在Lean中，我們使用<code>theorem</code>來定義定理。<code>theorem</code>就是有名字的<code>example</code>。</p>
+<p>在Lean中，我们使用<code>theorem</code>来定义定理。<code>theorem</code>就是有名字的<code>example</code>。</p>
 <pre class="lean"><code>theorem np_or_nnp {p : Prop} : ¬p ∨ ¬¬p := crazy_axioms.em ¬p
-#check np_or_nnp -- 類型為 ¬p ∨ ¬¬p</code></pre>
-<p>我們將得到的新命題命名為np_or_nnp，這實際上是一個返回類型為<code>¬p ∨ ¬¬p</code>的函數，我們用<code>crazy_axioms.em ¬p</code>作為它的返回值。</p>
-<p>綜上所述，我們這麼理解Lean中的證明過程： 一條定理實際上是一個函數。這個函數的輸入是定理使用的變量或者前提，輸出類型是定理所對應的命題，我們需要構造一個滿足類型要求的返回值作為其證明。</p>
-<p>類型的證明也並不總是需要引用公理或先前的命題。下面是一個例子。</p>
+#check np_or_nnp -- 类型为 ¬p ∨ ¬¬p</code></pre>
+<p>我们将得到的新命题命名为np_or_nnp，这实际上是一个返回类型为<code>¬p ∨ ¬¬p</code>的函数，我们用<code>crazy_axioms.em ¬p</code>作为它的返回值。</p>
+<p>综上所述，我们这么理解Lean中的证明过程： 一条定理实际上是一个函数。这个函数的输入是定理使用的变量或者前提，输出类型是定理所对应的命题，我们需要构造一个满足类型要求的返回值作为其证明。</p>
+<p>类型的证明也并不总是需要引用公理或先前的命题。下面是一个例子。</p>
 <pre class="lean"><code>example {p q: Prop} : p → q → p := fun hp : p =&gt; fun hq : q =&gt; hp</code></pre>
-<p>在這個例子中，我們需要構造一個類型為<code>p → q → p</code>的值。</p>
-<p>注意Lean中，<code>→</code>符號是右結合的，所以<code>p → q → p</code>表示的是<code>p → (q → p)</code>. 函數<code>fun hp : p =&gt; fun hq : q =&gt; hp</code>的類型恰為<code>p → q → p</code>，這就完成了證明。</p>
-<p>注意如果函數的輸入類型為<code>a</code>，輸出類型為<code>b</code>，那麼函數的類型為<code>a → b</code>，恰好對應著“<code>a</code>蘊含<code>b</code>”這一命題。</p>
-<p>接下來，讓我們正式著手證明一些命題。</p>
+<p>在这个例子中，我们需要构造一个类型为<code>p → q → p</code>的值。</p>
+<p>注意Lean中，<code>→</code>符号是右结合的，所以<code>p → q → p</code>表示的是<code>p → (q → p)</code>. 函数<code>fun hp : p =&gt; fun hq : q =&gt; hp</code>的类型恰为<code>p → q → p</code>，这就完成了证明。</p>
+<p>注意如果函数的输入类型为<code>a</code>，输出类型为<code>b</code>，那么函数的类型为<code>a → b</code>，恰好对应著“<code>a</code>蕴含<code>b</code>”这一命题。</p>
+<p>接下来，让我们正式著手证明一些命题。</p>
 </section>
 <section class="level2" data-number="2.3" id="編寫證明">
-<h2 class="anchored" data-anchor-id="編寫證明" data-number="2.3"><span class="header-section-number">2.3</span> 編寫證明</h2>
+<h2 class="anchored" data-anchor-id="編寫證明" data-number="2.3"><span class="header-section-number">2.3</span> 编写证明</h2>
 <section class="level3" data-number="2.3.1" id="與運算">
-<h3 class="anchored" data-anchor-id="與運算" data-number="2.3.1"><span class="header-section-number">2.3.1</span> 與運算</h3>
-<p><code>p ∧ q</code>表示命題p和命題q同時成立，其定義為：</p>
+<h3 class="anchored" data-anchor-id="與運算" data-number="2.3.1"><span class="header-section-number">2.3.1</span> 与运算</h3>
+<p><code>p ∧ q</code>表示命题p和命题q同时成立，其定义为：</p>
 <pre class="lean"><code>#print And
--- 輸出：
+-- 输出：
 -- structure And (a b : Prop) : Prop
 -- number of parameters: 2
 -- fields:
@@ -366,116 +376,116 @@ end</code></pre>
 --   And.right : b
 -- constructor:
 --   And.intro {a b : Prop} (left : a) (right : b) : a ∧ b</code></pre>
-<p>可見<code>And</code>是一個結構體，包含<code>left</code>和<code>right</code>兩個字段，並且有一個構造函數<code>And.intro</code>.</p>
+<p>可见<code>And</code>是一个结构体，包含<code>left</code>和<code>right</code>两个字段，并且有一个构造函数<code>And.intro</code>.</p>
 <p><code>And.left</code>的用法如下：</p>
 <div class="theorem example" id="exm-and-left">
 <p><span class="theorem-title"><strong>Example 1</strong></span> <span class="theorem-title"><strong>例 1</strong></span> <strong>And.left</strong></p>
 <pre class="lean"><code>example {p q : Prop} : p ∧ q → p := fun h : p ∧ q =&gt; h.left</code></pre>
-<p>這個例子中，<code>h</code>的類型為<code>And p q</code>，因此<code>h.left</code>的類型為<code>p</code>.</p>
-<p>上面的證明也可以寫成：</p>
+<p>这个例子中，<code>h</code>的类型为<code>And p q</code>，因此<code>h.left</code>的类型为<code>p</code>.</p>
+<p>上面的证明也可以写成：</p>
 <pre class="lean"><code>example {p q : Prop} : p ∧ q → p := fun h : p ∧ q =&gt; And.left h</code></pre>
 </div>
-<p>接下來，請仿照<code>And.left</code>的用法，使用<code>And.right</code>完成練習。</p>
+<p>接下来，请仿照<code>And.left</code>的用法，使用<code>And.right</code>完成练习。</p>
 <div class="theorem exercise" id="exr-and-right">
 <p><span class="theorem-title"><strong>Exercise 1</strong></span> <span class="theorem-title"><strong>习题 1</strong></span>  </p>
-<p>證明<code>p ∧ q → q</code></p>
-<p>參考答案</p>
+<p>证明<code>p ∧ q → q</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : p ∧ q → q := fun h =&gt; h.right</code></pre>
 </div>
 <div class="theorem example" id="exm-and-intro">
 <p><span class="theorem-title"><strong>Example 2</strong></span> <span class="theorem-title"><strong>例 2</strong></span> <strong>And.intro</strong></p>
-<p><code>And.intro</code>是<code>And</code>的構造函數，其用法如下：</p>
+<p><code>And.intro</code>是<code>And</code>的构造函数，其用法如下：</p>
 <pre class="lean"><code>example  {p q : Prop} : p → q → p ∧ q :=
   fun hp : p =&gt;
     fun hq : q =&gt;
       And.intro hp hq</code></pre>
 </div>
-<p>該例子表明給定條件<code>p</code>和<code>q</code>成立，就有<code>p ∧ q</code>成立。</p>
+<p>该例子表明给定条件<code>p</code>和<code>q</code>成立，就有<code>p ∧ q</code>成立。</p>
 <div class="theorem exercise" id="exr-and-intro">
-<p><span class="theorem-title"><strong>Exercise 2</strong></span> <span class="theorem-title"><strong>习题 2</strong></span> <strong>And的交換律</strong></p>
-<p>證明：<code>p ∧ q → q ∧ p</code></p>
-<p>參考答案</p>
+<p><span class="theorem-title"><strong>Exercise 2</strong></span> <span class="theorem-title"><strong>习题 2</strong></span> <strong>And的交换律</strong></p>
+<p>证明：<code>p ∧ q → q ∧ p</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example  {p q : Prop} : p ∧ q → q ∧ p :=
   fun h : p ∧ q =&gt;
     And.intro h.right h.left</code></pre>
 </div>
 <div class="theorem exercise" id="exr-and-idempotent">
-<p><span class="theorem-title"><strong>Exercise 3</strong></span> <span class="theorem-title"><strong>习题 3</strong></span> <strong>And的冪等律</strong></p>
-<p>證明：<code>p ∧ p → p</code></p>
-<p>參考答案</p>
+<p><span class="theorem-title"><strong>Exercise 3</strong></span> <span class="theorem-title"><strong>习题 3</strong></span> <strong>And的幂等律</strong></p>
+<p>证明：<code>p ∧ p → p</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example  {p : Prop} : p ∧ p → p :=
   fun h : p ∧ p =&gt;
     h.left</code></pre>
 </div>
 </section>
 <section class="level3" data-number="2.3.2" id="或運算">
-<h3 class="anchored" data-anchor-id="或運算" data-number="2.3.2"><span class="header-section-number">2.3.2</span> 或運算</h3>
-<p><code>p ∨ q</code>表示命題p或命題q其中之一成立，或運算的定義為：</p>
+<h3 class="anchored" data-anchor-id="或運算" data-number="2.3.2"><span class="header-section-number">2.3.2</span> 或运算</h3>
+<p><code>p ∨ q</code>表示命题p或命题q其中之一成立，或运算的定义为：</p>
 <pre class="lean"><code>#print Or
 -- inductive Or : Prop → Prop → Prop
 -- number of parameters: 2
 -- constructors:
 -- Or.inl : ∀ {a b : Prop}, a → a ∨ b
 -- Or.inr : ∀ {a b : Prop}, b → a ∨ b</code></pre>
-<p>可以看到<code>Or</code>有兩種構造函數，<code>inl</code>和<code>inr</code>。以<code>inl</code>為例，其含義為：若命題<code>a</code>成立，則命題<code>a ∨ b</code>成立。同理可知<code>inr</code>的用法。</p>
+<p>可以看到<code>Or</code>有两种构造函数，<code>inl</code>和<code>inr</code>。以<code>inl</code>为例，其含义为：若命题<code>a</code>成立，则命题<code>a ∨ b</code>成立。同理可知<code>inr</code>的用法。</p>
 <div class="theorem example" id="exm-or-inl">
 <p><span class="theorem-title"><strong>Example 3</strong></span> <span class="theorem-title"><strong>例 3</strong></span> <strong>Or.inl</strong></p>
 <pre class="lean"><code>example {p q : Prop} : p → p ∨ q :=
   fun hp : p =&gt; Or.inl hp</code></pre>
 </div>
-<p>仿照這些例子，你可以完成下面的這些練習。</p>
+<p>仿照这些例子，你可以完成下面的这些练习。</p>
 <div class="theorem exercise" id="exr-or-inr">
 <p><span class="theorem-title"><strong>Exercise 4</strong></span> <span class="theorem-title"><strong>习题 4</strong></span>  </p>
-<p>證明：<code>q → p ∨ q</code></p>
-<p>參考答案</p>
+<p>证明：<code>q → p ∨ q</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : q → p ∨ q :=
   fun hq : q =&gt; Or.inr hq</code></pre>
 </div>
-<p><code>p ∨ q</code>表明<code>p</code>和<code>q</code>中至少有一個為真，因此在證明過程中我們常常需要分情況討論。對應的定理在Lean中為<code>Or.elim</code>. <code>Or.elim</code>的定義為：</p>
+<p><code>p ∨ q</code>表明<code>p</code>和<code>q</code>中至少有一个为真，因此在证明过程中我们常常需要分情况讨论。对应的定理在Lean中为<code>Or.elim</code>. <code>Or.elim</code>的定义为：</p>
 <pre class="lean"><code>#check Or.elim
 -- Or.elim {a b c : Prop} (h : a ∨ b) (left : a → c) (right : b → c) : c</code></pre>
-<p>即已知<code>a</code>和<code>b</code>中至少有一個為真，且分兩種情況討論都能推出<code>c</code>為真，那麼<code>c</code>是真命題。</p>
-<p><code>Or.elim</code>的用法舉例如下：</p>
+<p>即已知<code>a</code>和<code>b</code>中至少有一个为真，且分两种情况讨论都能推出<code>c</code>为真，那么<code>c</code>是真命题。</p>
+<p><code>Or.elim</code>的用法举例如下：</p>
 <div class="theorem exercise" id="exr-or-comm">
 <p><span class="theorem-title"><strong>Exercise 5</strong></span> <span class="theorem-title"><strong>习题 5</strong></span>  </p>
-<p><strong>或運算的交換律：</strong>證明: <code>p ∨ q → q ∨ p</code></p>
-<p>參考答案</p>
+<p><strong>或运算的交换律：</strong>证明: <code>p ∨ q → q ∨ p</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : p ∨ q → q ∨ p :=
   fun hpq : p ∨ q =&gt;
     Or.elim hpq
-      ( -- 假如p為真
+      ( -- 假如p为真
         fun hp : p =&gt;
           Or.inr hp
       )
-      ( -- 假如q為真
+      ( -- 假如q为真
         fun hq : q =&gt;
           Or.inl hq
       )</code></pre>
 </div>
 </section>
 <section class="level3" data-number="2.3.3" id="非運算">
-<h3 class="anchored" data-anchor-id="非運算" data-number="2.3.3"><span class="header-section-number">2.3.3</span> 非運算</h3>
-<p>Lean定義了兩個特殊的命題，<code>True</code>和<code>False</code>. 它們分別代表真命題和假命題。</p>
+<h3 class="anchored" data-anchor-id="非運算" data-number="2.3.3"><span class="header-section-number">2.3.3</span> 非运算</h3>
+<p>Lean定义了两个特殊的命题，<code>True</code>和<code>False</code>. 它们分别代表真命题和假命题。</p>
 <pre class="lean"><code>#check True  -- Prop
 #check False -- Prop</code></pre>
-<p>在Lean中，非運算的定義比較特別——它被定義為一個函數：</p>
+<p>在Lean中，非运算的定义比较特别——它被定义为一个函数：</p>
 <pre class="lean"><code>#print Not
 -- def Not : Prop → Prop :=
 -- fun a =&gt; a → False</code></pre>
-<p>由Not的定義可見，非運算被定義為一個返回False命題的函數。即，如果<code>Not p</code>（或<code>¬p</code>）為真，那麼我們以<code>p</code>為前提應該能得到一個假命題。</p>
+<p>由Not的定义可见，非运算被定义为一个返回False命题的函数。即，如果<code>Not p</code>（或<code>¬p</code>）为真，那么我们以<code>p</code>为前提应该能得到一个假命题。</p>
 <pre class="lean"><code>example {p q : Prop} : ¬p → ¬(p ∧ q) :=
-  -- 當前目標為證明 ¬p → ¬(p ∧ q)
+  -- 当前目标为证明 ¬p → ¬(p ∧ q)
   fun hnp : ¬p =&gt;
-    -- 此時目標為證明¬(p ∧ q)，等同於(p ∧ q) → False
+    -- 此时目标为证明¬(p ∧ q)，等同于(p ∧ q) → False
     fun hpq : p ∧ q =&gt;
-      -- 目標為`False`
+      -- 目标为`False`
       hnp hpq.left
-      -- 👆hnp輸入為`p`類型時，能返回False。我們利用這一點完成證明</code></pre>
-<p>注意在這個例子中，<code>hnp</code>被當做一個函數使用，用於返回<code>False</code>類型。</p>
+      -- 👆hnp输入为`p`类型时，能返回False。我们利用这一点完成证明</code></pre>
+<p>注意在这个例子中，<code>hnp</code>被当做一个函数使用，用于返回<code>False</code>类型。</p>
 </section>
 <section class="level3" data-number="2.3.4" id="等價關係">
-<h3 class="anchored" data-anchor-id="等價關係" data-number="2.3.4"><span class="header-section-number">2.3.4</span> 等價關係</h3>
-<p>當<code>p ↔︎ q</code>是，我們說<code>p</code>與<code>q</code>等價，或者<code>p</code>成立當且僅當<code>q</code>成立。等價關係被定義為：</p>
+<h3 class="anchored" data-anchor-id="等價關係" data-number="2.3.4"><span class="header-section-number">2.3.4</span> 等价关系</h3>
+<p>当<code>p ↔︎ q</code>是，我们说<code>p</code>与<code>q</code>等价，或者<code>p</code>成立当且仅当<code>q</code>成立。等价关系被定义为：</p>
 <pre class="lean"><code>#print Iff
 -- structure Iff (a b : Prop) : Prop
 -- number of parameters: 2
@@ -484,8 +494,8 @@ end</code></pre>
 --   Iff.mpr : b → a
 -- constructor:
 --   Iff.intro {a b : Prop} (mp : a → b) (mpr : b → a) : a ↔ b</code></pre>
-<p>可以看到<code>Iff</code>是一個結構體，包含<code>mp</code>和<code>mpr</code>兩個字段，並且有一個構造函數<code>Iff.intro</code>.</p>
-<p><code>Iff.mp (p ↔︎ q)</code>，也可以寫成<code>(p ↔︎ q).mp</code>，表示有<code>p → q</code>成立，即<code>p</code>為真時，<code>q</code>為真。反之<code>Iff.mpr (p ↔︎ q)</code>的箭頭方向相反，表示<code>q → p</code>成立。</p>
+<p>可以看到<code>Iff</code>是一个结构体，包含<code>mp</code>和<code>mpr</code>两个字段，并且有一个构造函数<code>Iff.intro</code>.</p>
+<p><code>Iff.mp (p ↔︎ q)</code>，也可以写成<code>(p ↔︎ q).mp</code>，表示有<code>p → q</code>成立，即<code>p</code>为真时，<code>q</code>为真。反之<code>Iff.mpr (p ↔︎ q)</code>的箭头方向相反，表示<code>q → p</code>成立。</p>
 <p><code>Iff.intro</code>的用法如下：</p>
 <pre class="lean"><code>example {p q : Prop} : (p → q) → (q → p) → (p ↔ q) :=
   fun hpq : (p → q) =&gt;
@@ -496,33 +506,33 @@ end</code></pre>
 <section class="level2" data-number="2.4" id="一些有用的工具">
 <h2 class="anchored" data-anchor-id="一些有用的工具" data-number="2.4"><span class="header-section-number">2.4</span> 一些有用的工具</h2>
 <section class="level3" data-number="2.4.1" id="show關鍵詞">
-<h3 class="anchored" data-anchor-id="show關鍵詞" data-number="2.4.1"><span class="header-section-number">2.4.1</span> <code>show</code>關鍵詞</h3>
-<p>在Lean中，我們可以使用<code>show</code>關鍵詞來指定我們要證明的類型。例如，</p>
+<h3 class="anchored" data-anchor-id="show關鍵詞" data-number="2.4.1"><span class="header-section-number">2.4.1</span> <code>show</code>关键词</h3>
+<p>在Lean中，我们可以使用<code>show</code>关键词来指定我们要证明的类型。例如，</p>
 <pre class="lean"><code>example {p q : Prop} : ¬p → ¬(p ∧ q) :=
   fun hnp : ¬p =&gt;
     show p ∧ q → False from
     fun hpq : p ∧ q =&gt;
       show False from hnp hpq.left</code></pre>
-<p><code>show</code>的用處是增加我們代碼的可讀性。將當前證明目標顯式展現出來。</p>
+<p><code>show</code>的用处是增加我们代码的可读性。将当前证明目标显式展现出来。</p>
 </section>
 <section class="level3" data-number="2.4.2" id="let關鍵詞">
-<h3 class="anchored" data-anchor-id="let關鍵詞" data-number="2.4.2"><span class="header-section-number">2.4.2</span> <code>let</code>關鍵詞</h3>
-<p><code>let</code>關鍵詞用於局部變量的聲明。例如，</p>
+<h3 class="anchored" data-anchor-id="let關鍵詞" data-number="2.4.2"><span class="header-section-number">2.4.2</span> <code>let</code>关键词</h3>
+<p><code>let</code>关键词用于局部变量的声明。例如，</p>
 <pre class="lean"><code>example {p q : Prop} (h : p ∧ q) : q ∧ p :=
   let hp : p := h.left
   let hq : q := h.right
   show q ∧ p from And.intro hq hp</code></pre>
-<p>在這個函數中，我們定義了<code>hp</code>和<code>hq</code>這兩個局部變量。</p>
+<p>在这个函数中，我们定义了<code>hp</code>和<code>hq</code>这两个局部变量。</p>
 </section>
 <section class="level3" data-number="2.4.3" id="have關鍵詞">
-<h3 class="anchored" data-anchor-id="have關鍵詞" data-number="2.4.3"><span class="header-section-number">2.4.3</span> <code>have</code>關鍵詞</h3>
-<p>在Lean中，我們可以使用<code>have</code>關鍵詞聲明和完成一些中間步驟的證明。例如，</p>
+<h3 class="anchored" data-anchor-id="have關鍵詞" data-number="2.4.3"><span class="header-section-number">2.4.3</span> <code>have</code>关键词</h3>
+<p>在Lean中，我们可以使用<code>have</code>关键词声明和完成一些中间步骤的证明。例如，</p>
 <pre class="lean"><code>example {p q : Prop} (h : p ∧ q) : q ∧ p :=
   have hp : p := h.left
   have hq : q := h.right
   show q ∧ p from And.intro hq hp</code></pre>
-<p>在這個例子中，<code>hp</code>和<code>hq</code>是完成最終證明所需的中間步驟。</p>
-<p>實際上<code>have</code>關鍵詞是一種語法糖。<code>have h : p := s; t</code>等價於<code>(fun (h : p) =&gt; t) s</code>. 因此，上面的代碼等價於：</p>
+<p>在这个例子中，<code>hp</code>和<code>hq</code>是完成最终证明所需的中间步骤。</p>
+<p>实际上<code>have</code>关键词是一种语法糖。<code>have h : p := s; t</code>等价于<code>(fun (h : p) =&gt; t) s</code>. 因此，上面的代码等价于：</p>
 <pre class="lean"><code>example {p q : Prop} (h : p ∧ q) : q ∧ p :=
     (fun (hp : p) =&gt;
       (
@@ -544,7 +554,7 @@ end</code></pre>
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>請注意聲明中間步驟的<code>have</code>和聲明局部變量的<code>let</code>之間的差異，思考它們有什麼區別。</p>
+<p>请注意声明中间步骤的<code>have</code>和声明局部变量的<code>let</code>之间的差异，思考它们有什么区别。</p>
 </div>
 </div>
 </div>
@@ -552,13 +562,13 @@ end</code></pre>
 </section>
 </section>
 <section class="level2" data-number="2.5" id="練習一">
-<h2 class="anchored" data-anchor-id="練習一" data-number="2.5"><span class="header-section-number">2.5</span> 練習一</h2>
-<p>在證明下列命題時，請不要使用排中律，即（p ∨ ¬p）。</p>
-<p>儘管在經典邏輯中，我們認為一個命題要麼為真要麼為假（排中律）；但也有一些人並不認可排中律，認為也應允許非真非假的命題存在。實際上，不依賴排中律我們也能完成許多定理的證明，包括下面這些定理。</p>
+<h2 class="anchored" data-anchor-id="練習一" data-number="2.5"><span class="header-section-number">2.5</span> 练习一</h2>
+<p>在证明下列命题时，请不要使用排中律，即（p ∨ ¬p）。</p>
+<p>尽管在经典逻辑中，我们认为一个命题要么为真要么为假（排中律）；但也有一些人并不认可排中律，认为也应允许非真非假的命题存在。实际上，不依赖排中律我们也能完成许多定理的证明，包括下面这些定理。</p>
 <div class="theorem exercise" id="exr-and-or-commu">
 <p><span class="theorem-title"><strong>Exercise 6</strong></span> <span class="theorem-title"><strong>习题 6</strong></span>  </p>
-<p><strong>∧和∨的交換律：</strong> 證明<code>p ∧ q ↔︎ q ∧ p</code>和 證明<code>p ∨ q ↔︎ q ∨ p</code></p>
-<p>參考答案</p>
+<p><strong>∧和∨的交换律：</strong> 证明<code>p ∧ q ↔︎ q ∧ p</code>和 证明<code>p ∨ q ↔︎ q ∨ p</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : p ∧ q ↔ q ∧ p :=
   Iff.intro
     (
@@ -591,8 +601,8 @@ example {p q : Prop} : p ∨ q ↔ q ∨ p :=
 </div>
 <div class="theorem exercise" id="exr-and-or-associativity">
 <p><span class="theorem-title"><strong>Exercise 7</strong></span> <span class="theorem-title"><strong>习题 7</strong></span>  </p>
-<p><strong>∧和∨的結合律：</strong> 證明：<code>example : (p ∧ q) ∧ r ↔︎ p ∧ (q ∧ r)</code>和 <code>example : (p ∨ q) ∨ r ↔︎ p ∨ (q ∨ r)</code></p>
-<p>參考答案</p>
+<p><strong>∧和∨的结合律：</strong> 证明：<code>example : (p ∧ q) ∧ r ↔︎ p ∧ (q ∧ r)</code>和 <code>example : (p ∨ q) ∨ r ↔︎ p ∨ (q ∨ r)</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q r : Prop} : (p ∧ q) ∧ r ↔ p ∧ (q ∧ r) :=
   Iff.intro
     (
@@ -638,8 +648,8 @@ example {p q r: Prop} : (p ∨ q) ∨ r ↔ p ∨ (q ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-and-or-distributivity">
 <p><span class="theorem-title"><strong>Exercise 8</strong></span> <span class="theorem-title"><strong>习题 8</strong></span>  </p>
-<p><strong>∧和∨的分配律：</strong>證明<code>p ∧ (q ∨ r) ↔︎ (p ∧ q) ∨ (p ∧ r)</code> 和<code>p ∨ (q ∧ r) ↔︎ (p ∨ q) ∧ (p ∨ r)</code></p>
-<p>參考答案</p>
+<p><strong>∧和∨的分配律：</strong>证明<code>p ∧ (q ∨ r) ↔︎ (p ∧ q) ∨ (p ∧ r)</code> 和<code>p ∨ (q ∧ r) ↔︎ (p ∨ q) ∧ (p ∨ r)</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q r: Prop} : p ∧ (q ∨ r) ↔ (p ∧ q) ∨ (p ∧ r) :=
   Iff.intro
     (
@@ -692,8 +702,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
     )</code></pre>
 </div>
 <div class="theorem exercise" id="exr-property-1">
-<p><span class="theorem-title"><strong>Exercise 9</strong></span> <span class="theorem-title"><strong>习题 9</strong></span> 證明：<code>(p → (q → r)) ↔︎ (p ∧ q → r)</code></p>
-<p>參考答案</p>
+<p><span class="theorem-title"><strong>Exercise 9</strong></span> <span class="theorem-title"><strong>习题 9</strong></span> 证明：<code>(p → (q → r)) ↔︎ (p ∧ q → r)</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q r : Prop} : (p → (q → r)) ↔ (p ∧ q → r) :=
   Iff.intro
     (
@@ -713,8 +723,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-property-2">
 <p><span class="theorem-title"><strong>Exercise 10</strong></span> <span class="theorem-title"><strong>习题 10</strong></span>  </p>
-<p>證明：<code>((p ∨ q) → r) ↔︎ (p → r) ∧ (q → r)</code></p>
-<p>參考答案</p>
+<p>证明：<code>((p ∨ q) → r) ↔︎ (p → r) ∧ (q → r)</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q r : Prop} : ((p ∨ q) → r) ↔ (p → r) ∧ (q → r) :=
   Iff.intro
     (
@@ -735,8 +745,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-property-3">
 <p><span class="theorem-title"><strong>Exercise 11</strong></span> <span class="theorem-title"><strong>习题 11</strong></span>  </p>
-<p>證明：<code>¬(p ∨ q) ↔︎ ¬p ∧ ¬q</code></p>
-<p>參考答案</p>
+<p>证明：<code>¬(p ∨ q) ↔︎ ¬p ∧ ¬q</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : ¬(p ∨ q) ↔ ¬p ∧ ¬q :=
   Iff.intro
     (
@@ -758,8 +768,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-property-4">
 <p><span class="theorem-title"><strong>Exercise 12</strong></span> <span class="theorem-title"><strong>习题 12</strong></span>  </p>
-<p>證明：<code>¬p ∨ ¬q → ¬(p ∧ q)</code></p>
-<p>參考答案</p>
+<p>证明：<code>¬p ∨ ¬q → ¬(p ∧ q)</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : ¬p ∨ ¬q → ¬(p ∧ q) :=
   fun hnpnq : ¬p ∨ ¬q =&gt;
     Or.elim hnpnq
@@ -768,8 +778,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-property-5">
 <p><span class="theorem-title"><strong>Exercise 13</strong></span> <span class="theorem-title"><strong>习题 13</strong></span>  </p>
-<p>證明：<code>¬(p ∧ ¬p)</code></p>
-<p>參考答案</p>
+<p>证明：<code>¬(p ∧ ¬p)</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p : Prop} : ¬(p ∧ ¬p) :=
   fun hpnp : p ∧ ¬p =&gt;
     have hp : p := hpnp.left
@@ -778,8 +788,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-property-6">
 <p><span class="theorem-title"><strong>Exercise 14</strong></span> <span class="theorem-title"><strong>习题 14</strong></span>  </p>
-<p>證明：<code>p ∧ ¬q → ¬(p → q)</code></p>
-<p>參考答案</p>
+<p>证明：<code>p ∧ ¬q → ¬(p → q)</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : p ∧ ¬q → ¬(p → q) :=
   fun hpnq : p ∧ ¬q =&gt;
     have hp : p := hpnq.left
@@ -790,8 +800,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-property-7">
 <p><span class="theorem-title"><strong>Exercise 15</strong></span> <span class="theorem-title"><strong>习题 15</strong></span>  </p>
-<p>證明：<code>¬p → (p → q)</code></p>
-<p>參考答案</p>
+<p>证明：<code>¬p → (p → q)</code></p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : ¬p → (p → q) :=
   fun hnp : ¬p =&gt;
     fun hp : p =&gt;
@@ -799,8 +809,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-property-8">
 <p><span class="theorem-title"><strong>Exercise 16</strong></span> <span class="theorem-title"><strong>习题 16</strong></span>  </p>
-<p>證明：(¬p ∨ q) → (p → q)</p>
-<p>參考答案</p>
+<p>证明：(¬p ∨ q) → (p → q)</p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : (¬p ∨ q) → (p → q) :=
   fun hnpq : ¬p ∨ q =&gt;
     fun hp : p =&gt;
@@ -811,7 +821,7 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 <div class="theorem exercise" id="exr-property-9">
 <p><span class="theorem-title"><strong>Exercise 17</strong></span> <span class="theorem-title"><strong>习题 17</strong></span>  </p>
 <p><strong>同一律</strong></p>
-<p>參考答案</p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p : Prop} : p ∨ False ↔ p :=
   Iff.intro
     (
@@ -824,8 +834,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-property-10">
 <p><span class="theorem-title"><strong>Exercise 18</strong></span> <span class="theorem-title"><strong>习题 18</strong></span>  </p>
-<p><strong>零律</strong> 證明：p ∧ False ↔︎ False</p>
-<p>參考答案</p>
+<p><strong>零律</strong> 证明：p ∧ False ↔︎ False</p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p : Prop} : p ∧ False ↔ False :=
   Iff.intro
     (
@@ -838,8 +848,8 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 <div class="theorem exercise" id="exr-property-11">
 <p><span class="theorem-title"><strong>Exercise 19</strong></span> <span class="theorem-title"><strong>习题 19</strong></span>  </p>
-<p><strong>假言易位</strong> 證明：(p → q) → (¬q → ¬p)</p>
-<p>參考答案</p>
+<p><strong>假言易位</strong> 证明：(p → q) → (¬q → ¬p)</p>
+<p>参考答案</p>
 <pre class="lean"><code>example {p q : Prop} : (p → q) → (¬q → ¬p) :=
   fun (hpq : p → q) (hnq : ¬q) =&gt;
     fun hp : p =&gt;
@@ -847,21 +857,21 @@ example {p q r : Prop} : p ∨ (q ∧ r) ↔ (p ∨ q) ∧ (p ∨ r) :=
 </div>
 </section>
 <section class="level2" data-number="2.6" id="練習二-經典邏輯">
-<h2 class="anchored" data-anchor-id="練習二-經典邏輯" data-number="2.6"><span class="header-section-number">2.6</span> 練習二-經典邏輯</h2>
-<p>下面的練習中，你可以使用排中律。</p>
-<p>Lean中，排中律位於<code>Classical</code>命名空間下。</p>
+<h2 class="anchored" data-anchor-id="練習二-經典邏輯" data-number="2.6"><span class="header-section-number">2.6</span> 练习二-经典逻辑</h2>
+<p>下面的练习中，你可以使用排中律。</p>
+<p>Lean中，排中律位于<code>Classical</code>命名空间下。</p>
 <pre class="lean"><code>#check Classical.em</code></pre>
-<p>我們可以臨時地使用Classical命名空間，而不幹擾其它代碼。方法為<code>open Classical in ...</code>，例如</p>
+<p>我们可以临时地使用Classical命名空间，而不干扰其它代码。方法为<code>open Classical in ...</code>，例如</p>
 <pre class="lean"><code>open Classical in
 example {p : Prop} : p ∨ ¬p := em p</code></pre>
-<p>允許使用排中律，使得你可以分正反兩種情形分析問題。這對應<code>Classical</code>命名空間下的<code>byCases</code>定理：</p>
+<p>允许使用排中律，使得你可以分正反两种情形分析问题。这对应<code>Classical</code>命名空间下的<code>byCases</code>定理：</p>
 <pre class="lean"><code>#check Classical.byCases
 -- Classical.byCases {p q : Prop} (hpq : p → q) (hnpq : ¬p → q) : q</code></pre>
-<p>即如果分正反兩種情況討論，都有結論成立，說明結論成立。</p>
+<p>即如果分正反两种情况讨论，都有结论成立，说明结论成立。</p>
 <div class="theorem exercise" id="exr-property-12">
 <p><span class="theorem-title"><strong>Exercise 20</strong></span> <span class="theorem-title"><strong>习题 20</strong></span>  </p>
-<p>證明：(p → q ∨ r) → ((p → q) ∨ (p → r))</p>
-<p>參考答案</p>
+<p>证明：(p → q ∨ r) → ((p → q) ∨ (p → r))</p>
+<p>参考答案</p>
 <pre class="lean"><code>open Classical in
 example {p q r : Prop} : (p → q ∨ r) → ((p → q) ∨ (p → r)) :=
   fun pqr : p → q ∨ r =&gt;
@@ -886,8 +896,8 @@ example {p q r : Prop} : (p → q ∨ r) → ((p → q) ∨ (p → r)) :=
 </div>
 <div class="theorem exercise" id="exr-property-13">
 <p><span class="theorem-title"><strong>Exercise 21</strong></span> <span class="theorem-title"><strong>习题 21</strong></span>  </p>
-<p>證明：¬(p ∧ q) → ¬p ∨ ¬q</p>
-<p>參考答案</p>
+<p>证明：¬(p ∧ q) → ¬p ∨ ¬q</p>
+<p>参考答案</p>
 <pre class="lean"><code>open Classical in
 example {p q : Prop} : ¬(p ∧ q) → ¬p ∨ ¬q :=
   fun hnpq : ¬(p ∧ q) =&gt;
@@ -906,8 +916,8 @@ example {p q : Prop} : ¬(p ∧ q) → ¬p ∨ ¬q :=
 </div>
 <div class="theorem exercise" id="exr-property-14">
 <p><span class="theorem-title"><strong>Exercise 22</strong></span> <span class="theorem-title"><strong>习题 22</strong></span>  </p>
-<p>證明：(p → q) → (¬p ∨ q)</p>
-<p>參考答案</p>
+<p>证明：(p → q) → (¬p ∨ q)</p>
+<p>参考答案</p>
 <pre class="lean"><code>open Classical in
 example {p q : Prop} : (p → q) → (¬p ∨ q) :=
   fun hpq : (p → q) =&gt;
@@ -923,8 +933,8 @@ example {p q : Prop} : (p → q) → (¬p ∨ q) :=
 </div>
 <div class="theorem exercise" id="exr-property-15">
 <p><span class="theorem-title"><strong>Exercise 23</strong></span> <span class="theorem-title"><strong>习题 23</strong></span>  </p>
-<p>證明：(¬q → ¬p) → (p → q)</p>
-<p>參考答案</p>
+<p>证明：(¬q → ¬p) → (p → q)</p>
+<p>参考答案</p>
 <pre class="lean"><code>open Classical in
 example {p q : Prop} : (¬q → ¬p) → (p → q) :=
   fun hnqnp : ¬q → ¬p =&gt;
@@ -939,8 +949,8 @@ example {p q : Prop} : (¬q → ¬p) → (p → q) :=
 </div>
 <div class="theorem example" id="exm-property-17">
 <p><span class="theorem-title"><strong>Example 4</strong></span> <span class="theorem-title"><strong>例 4</strong></span>  </p>
-<p>證明：(((p → q) → p) → p)</p>
-<p>參考答案</p>
+<p>证明：(((p → q) → p) → p)</p>
+<p>参考答案</p>
 <pre class="lean"><code>open Classical in
 example {p q : Prop} : (((p → q) → p) → p) :=
   fun hpqp : (p → q) → p =&gt;
@@ -953,11 +963,11 @@ example {p q : Prop} : (((p → q) → p) → p) :=
           False.elim (hnp hp)
       )</code></pre>
 </div>
-<p>也許現在告訴你有點太遲，但其實本章的所有例子和例題都可以由<code>tauto</code>策略實現一句話完成自動證明。如下所示，</p>
+<p>也许现在告诉你有点太迟，但其实本章的所有例子和例题都可以由<code>tauto</code>策略实现一句话完成自动证明。如下所示，</p>
 <pre class="lean"><code>-- example {p q r: Prop} : (p → (q → r)) ↔ (p ∧ q → r) := by tauto
 -- 注意：使用tauto需要import Mathlib.Tactic.Tauto</code></pre>
-<p><code>tauto</code>策略可以證明各種各樣的命題邏輯。我們將會在後續的文章中看到更多的證明策略，以及如何使用它們來證明更加複雜的命題。</p>
-<p>至此，本章介紹了Lean中命題邏輯的基礎知識，希望你已經理解在Lean中如何引用定理，顯式地構造一個命題的證明，或者使用<code>tauto</code>策略自動完成命題邏輯的證明。</p>
+<p><code>tauto</code>策略可以证明各种各样的命题逻辑。我们将会在后续的文章中看到更多的证明策略，以及如何使用它们来证明更加复杂的命题。</p>
+<p>至此，本章介绍了Lean中命题逻辑的基础知识，希望你已经理解在Lean中如何引用定理，显式地构造一个命题的证明，或者使用<code>tauto</code>策略自动完成命题逻辑的证明。</p>
 </section>
 </section>
 </main>
@@ -1387,21 +1397,21 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to Lean 4">[ Lean 4 ]</a></span>
                 <span class="post_date">2025-01-12</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#Lean, </a></span>
+                            <span><a href="/">#Lean, </a></span>
                         
-                            <span><a href="./">#自動證明器, </a></span>
+                            <span><a href="/">#自動證明器, </a></span>
                         
-                            <span><a href="./">#數學, </a></span>
+                            <span><a href="/">#數學, </a></span>
                         
-                            <span><a href="./">#命題邏輯, </a></span>
+                            <span><a href="/">#命題邏輯, </a></span>
                         
                     
                 </div>
@@ -1410,30 +1420,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././lean_logic_20250111.html&text=Lean语言数学之旅——命題邏輯&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/lean_logic_20250111.html&text=Lean语言数学之旅——命题逻辑&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././lean_logic_20250111.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/lean_logic_20250111.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././lean_logic_20250111.html&t=Lean语言数学之旅——命題邏輯"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/lean_logic_20250111.html&t=Lean语言数学之旅——命题逻辑"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././lean_logic_20250111.html&title=Lean语言数学之旅——命題邏輯"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/lean_logic_20250111.html&title=Lean语言数学之旅——命题逻辑"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=Lean语言数学之旅——命題邏輯&amp;body=Viens découvrir un article à propos de [Lean语言数学之旅——命題邏輯] sur le site de 執迷. ././lean_logic_20250111.html"
+                            href="mailto:?subject=Lean语言数学之旅——命题逻辑&amp;body=Viens découvrir un article à propos de [Lean语言数学之旅——命题逻辑] sur le site de 執迷. /lean_logic_20250111.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -1480,7 +1490,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./lean_logic_20250111_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/lean_logic_20250111.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

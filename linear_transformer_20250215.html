@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/linear_transformer_20250215.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/linear_transformer_20250215.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/linear_transformer_20250215.html">
+        
         <!-- Site Meta Data -->
-        <title>【論文精讀】Linear Transformer</title>
+        <title>【论文精读】Linear Transformer</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././linear_transformer_20250215.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 【論文精讀】Linear Transformer">
+    <meta name="twitter:url" content="/linear_transformer_20250215.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 【论文精读】Linear Transformer">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 【論文精讀】Linear Transformer"/>
+    <meta property="og:title" content="執迷的博客 ~ 【论文精读】Linear Transformer"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././linear_transformer_20250215.html" rel="bookmark"
-                                                  title="Permalink to 【論文精讀】Linear Transformer">【論文精讀】Linear Transformer</a></h2>
+            <h2 class="post_title post_detail"><a href="/linear_transformer_20250215.html" rel="bookmark"
+                                                  title="Permalink to 【论文精读】Linear Transformer">【论文精读】Linear Transformer</a></h2>
             
     
             <p>
@@ -230,25 +240,25 @@
 
 <section class="level2" id="前言">
 <h2 class="anchored" data-anchor-id="前言">前言</h2>
-<p>Transformer 模型相較於傳統的 RNN 模型更適合并行訓練，因此得以在 NLP 領域得到廣汎應用。但是它也存在一些問題：</p>
+<p>Transformer 模型相较于传统的 RNN 模型更适合并行训练，因此得以在 NLP 领域得到广泛应用。但是它也存在一些问题：</p>
 <ol type="1">
-<li><strong>時間複雜度和空間複雜度</strong>：<span class="math inline">\(O(n^2)\)</span> 空間和時間複雜度是導致 Transformer 模型消耗顯存和算力的痛點。</li>
-<li><strong>缺少對上下文的壓縮</strong>：有一個觀點是”壓縮即智能”。但是我們在 Transformer 上沒有看到任何”記憶壓縮”的影子。它只是將所有 token 的特徵排列在那裏，可供後續隨時取用。有沒有一種辦法，能夠實現上下文的壓縮，用有限的空間管理我們感興趣的知識呢？</li>
+<li><strong>时间复杂度和空间复杂度</strong>：<span class="math inline">\(O(n^2)\)</span> 空间和时间复杂度是导致 Transformer 模型消耗显存和算力的痛点。</li>
+<li><strong>缺少对上下文的压缩</strong>：有一个观点是”压缩即智能”。但是我们在 Transformer 上没有看到任何”记忆压缩”的影子。它只是将所有 token 的特征排列在那里，可供后续随时取用。有没有一种办法，能够实现上下文的压缩，用有限的空间管理我们感兴趣的知识呢？</li>
 </ol>
-<p>出於對以上問題的興趣，我著手調研（或者也可以説是考古吧😀）和實驗一些綫性 Transformer 的工作。</p>
-<p>本文是我閱讀 <em>Transformers are RNNs</em> <span class="citation" data-cites="transformers_are_rnns"><a href="#ref-transformers_are_rnns" role="doc-biblioref">[1]</a></span> 這篇文章的筆記。這篇文章有一些有意思的貢獻：</p>
+<p>出于对以上问题的兴趣，我著手调研（或者也可以说是考古吧😀）和实验一些线性 Transformer 的工作。</p>
+<p>本文是我阅读 <em>Transformers are RNNs</em> <span class="citation" data-cites="transformers_are_rnns"><a href="#ref-transformers_are_rnns" role="doc-biblioref">[1]</a></span> 这篇文章的笔记。这篇文章有一些有意思的贡献：</p>
 <ol type="1">
-<li>從 softmax attention 這個特例推廣到一般的衡量 query 和 key 相似度的方法；</li>
-<li>提出線性 Transformer，它既能像傳統 Transformer 一樣並行訓練，也能像 RNN 模型那樣，在推理階段維持常數的空間複雜度和時間複雜度。</li>
+<li>从 softmax attention 这个特例推广到一般的衡量 query 和 key 相似度的方法；</li>
+<li>提出线性 Transformer，它既能像传统 Transformer 一样并行训练，也能像 RNN 模型那样，在推理阶段维持常数的空间复杂度和时间复杂度。</li>
 </ol>
 </section>
 <section class="level2" id="transformer-的結構">
-<h2 class="anchored" data-anchor-id="transformer-的結構">Transformer 的結構</h2>
-<p>Transformer 模型 <span class="math inline">\(T\)</span> 可以看做是一個類型為 <span class="math inline">\(\mathbb R^{N\times F}\to \mathbb R^{N\times F}\)</span> 的函數，這裡 <span class="math inline">\(N\)</span> 是序列長度，<span class="math inline">\(F\)</span> 是特徵向量的維度。</p>
-<p>一個 Transformer 有 <span class="math inline">\(L\)</span> 層，記第 <span class="math inline">\(l\)</span> 層為 <span class="math inline">\(T_l\)</span>，其結構為</p>
+<h2 class="anchored" data-anchor-id="transformer-的結構">Transformer 的结构</h2>
+<p>Transformer 模型 <span class="math inline">\(T\)</span> 可以看做是一个类型为 <span class="math inline">\(\mathbb R^{N\times F}\to \mathbb R^{N\times F}\)</span> 的函数，这里 <span class="math inline">\(N\)</span> 是序列长度，<span class="math inline">\(F\)</span> 是特征向量的维度。</p>
+<p>一个 Transformer 有 <span class="math inline">\(L\)</span> 层，记第 <span class="math inline">\(l\)</span> 层为 <span class="math inline">\(T_l\)</span>，其结构为</p>
 <p><span class="math display">\[ T_l(x) = f_l(A_l(x) + x), \]</span></p>
-<p>其中 <span class="math inline">\(A_l\)</span> 是 Attention 模塊，<span class="math inline">\(f_l\)</span> 是 Feed-forward 模塊。</p>
-<p>在 Attention 模塊 <span class="math inline">\(A_l\)</span> 中，<span class="math inline">\(x\)</span> 先經過線性轉換 <span class="math inline">\(\mathbf W_Q\in \mathbb R^{F\times D},\mathbf W_K\in \mathbb R^{F\times D},\mathbf W_V\in \mathbb R^{F\times M}\)</span>，得到 <span class="math inline">\(\mathbf Q, \mathbf K, \mathbf V\)</span>（即 query、key 和 value 向量）：</p>
+<p>其中 <span class="math inline">\(A_l\)</span> 是 Attention 模块，<span class="math inline">\(f_l\)</span> 是 Feed-forward 模块。</p>
+<p>在 Attention 模块 <span class="math inline">\(A_l\)</span> 中，<span class="math inline">\(x\)</span> 先经过线性转换 <span class="math inline">\(\mathbf W_Q\in \mathbb R^{F\times D},\mathbf W_K\in \mathbb R^{F\times D},\mathbf W_V\in \mathbb R^{F\times M}\)</span>，得到 <span class="math inline">\(\mathbf Q, \mathbf K, \mathbf V\)</span>（即 query、key 和 value 向量）：</p>
 <p><span class="math display">\[
 \begin{aligned}
 \mathbf Q &amp;= \mathbf x\mathbf W_Q,\\
@@ -256,59 +266,59 @@
 \mathbf V &amp;= \mathbf x\mathbf W_V.
 \end{aligned}
 \]</span></p>
-<p>接著，Attention 模塊的輸出為</p>
+<p>接著，Attention 模块的输出为</p>
 <p><span id="eq-attention"><span class="math display">\[ \mathbf A_l(x) = \mathbf V' = \text{softmax}\left(\frac{\mathbf Q\mathbf K^T}{\sqrt{D}}\right)V.  \tag{1}\]</span></span></p>
-<p>可以看到 <span class="math inline">\(V'\)</span> 實際上是 <span class="math inline">\(V\)</span> 的加權和，其中每個位置特徵的權重由 <span class="math inline">\(Q\)</span> 和 <span class="math inline">\(K\)</span> 計算得到。</p>
-<p><a class="quarto-xref" href="#eq-attention">Equation 1</a> 使用 softmax 函數計算權重，這實際是下面的這個函數的一個特例：</p>
+<p>可以看到 <span class="math inline">\(V'\)</span> 实际上是 <span class="math inline">\(V\)</span> 的加权和，其中每个位置特征的权重由 <span class="math inline">\(Q\)</span> 和 <span class="math inline">\(K\)</span> 计算得到。</p>
+<p><a class="quarto-xref" href="#eq-attention">Equation 1</a> 使用 softmax 函数计算权重，这实际是下面的这个函数的一个特例：</p>
 <p><span id="eq-generalized-attention"><span class="math display">\[ \mathbf V'_i = \frac{\sum_{j=1}^N \text{sim}(\mathbf Q_i, \mathbf K_j)V_j}{\sum_{j=1}^N \text{sim}(\mathbf Q_i, \mathbf K_j)}.  \tag{2}\]</span></span></p>
-<p>softmax 函數等同於將上式中的 <span class="math inline">\(\text{sim}\)</span> 函數定義為 <span class="math inline">\(\exp(\frac{\mathbf Q_i^T\mathbf K_j}{\sqrt D})\)</span>。</p>
+<p>softmax 函数等同于将上式中的 <span class="math inline">\(\text{sim}\)</span> 函数定义为 <span class="math inline">\(\exp(\frac{\mathbf Q_i^T\mathbf K_j}{\sqrt D})\)</span>。</p>
 </section>
 <section class="level2" id="線性注意力">
-<h2 class="anchored" data-anchor-id="線性注意力">線性注意力</h2>
-<p>假設對於某 <span class="math inline">\(\text{sim}\)</span> 函數，存在 <span class="math inline">\(\phi\)</span> 函數，使得</p>
+<h2 class="anchored" data-anchor-id="線性注意力">线性注意力</h2>
+<p>假设对于某 <span class="math inline">\(\text{sim}\)</span> 函数，存在 <span class="math inline">\(\phi\)</span> 函数，使得</p>
 <p><span class="math display">\[ \text{sim}(\mathbf Q_i, \mathbf K_j) = \phi(\mathbf Q_i)^T \phi(\mathbf K_j) \]</span></p>
-<p>這樣我們就將 Attention 模塊線性化了。利用矩陣乘法的結合律，上式可以改寫為：</p>
+<p>这样我们就将 Attention 模块线性化了。利用矩阵乘法的结合律，上式可以改写为：</p>
 <p><span id="eq-linear-attention"><span class="math display">\[ \mathbf V'_i = \frac{
     \phi(\mathbf Q_i)^T \sum_{j=1}^N \phi(\mathbf K_j) \mathbf V_j^T
 }{
     \phi(\mathbf Q_i)^T \sum_{j=1}^N \phi(\mathbf K_j)
 }  \tag{3}\]</span></span></p>
-<p>由於 query 和 key 兩兩之間都需要計算相似度，softmax-attention <span class="citation" data-cites="vaswani_attention_2017"><a href="#ref-vaswani_attention_2017" role="doc-biblioref">[2]</a></span> 的時間複雜度是 <span class="math inline">\(O(N^2)\)</span>；其空間複雜度同理也是 <span class="math inline">\(O(N^2)\)</span>，因為需要存儲注意力矩陣用於後續的反向傳播。而線性注意力的時間複雜度是 <span class="math inline">\(O(N)\)</span>，空間複雜度也是 <span class="math inline">\(O(N)\)</span>。由 <a class="quarto-xref" href="#eq-linear-attention">Equation 3</a> 可見，<span class="math inline">\(\sum_{j=1}^N \phi(\mathbf K_j) \mathbf V_j^T\)</span> 和 <span class="math inline">\(\sum_{j=1}^N \phi(\mathbf K_j)\)</span> 均可以在計算時可以被緩存和複用。</p>
-<p>為了使 <span class="math inline">\(\text{sim}(\cdot)\)</span> 是非負的，文章取 <span class="math inline">\(\phi(x)\)</span> 為</p>
+<p>由于 query 和 key 两两之间都需要计算相似度，softmax-attention <span class="citation" data-cites="vaswani_attention_2017"><a href="#ref-vaswani_attention_2017" role="doc-biblioref">[2]</a></span> 的时间复杂度是 <span class="math inline">\(O(N^2)\)</span>；其空间复杂度同理也是 <span class="math inline">\(O(N^2)\)</span>，因为需要存储注意力矩阵用于后续的反向传播。而线性注意力的时间复杂度是 <span class="math inline">\(O(N)\)</span>，空间复杂度也是 <span class="math inline">\(O(N)\)</span>。由 <a class="quarto-xref" href="#eq-linear-attention">Equation 3</a> 可见，<span class="math inline">\(\sum_{j=1}^N \phi(\mathbf K_j) \mathbf V_j^T\)</span> 和 <span class="math inline">\(\sum_{j=1}^N \phi(\mathbf K_j)\)</span> 均可以在计算时可以被缓存和复用。</p>
+<p>为了使 <span class="math inline">\(\text{sim}(\cdot)\)</span> 是非负的，文章取 <span class="math inline">\(\phi(x)\)</span> 为</p>
 <p><span class="math display">\[ \phi(x) = \text{elu}(x) + 1 \]</span></p>
 </section>
 <section class="level2" id="因果掩膜">
 <h2 class="anchored" data-anchor-id="因果掩膜">因果掩膜</h2>
-<p>在訓練自回歸模型時，每個位置的 token 都不能受到未來 token 的影響。位置 <span class="math inline">\(i\)</span> 上的 token 受到位置 <span class="math inline">\(j\)</span> 上的 token 的影響，當且僅當 <span class="math inline">\(j\leq i\)</span>。這應用於線性 Transformer，需要將 <a class="quarto-xref" href="#eq-generalized-attention">Equation 2</a> 改為</p>
+<p>在训练自回归模型时，每个位置的 token 都不能受到未来 token 的影响。位置 <span class="math inline">\(i\)</span> 上的 token 受到位置 <span class="math inline">\(j\)</span> 上的 token 的影响，当且仅当 <span class="math inline">\(j\leq i\)</span>。这应用于线性 Transformer，需要将 <a class="quarto-xref" href="#eq-generalized-attention">Equation 2</a> 改为</p>
 <p><span id="eq-generalized-attention-with-causal-mask"><span class="math display">\[ \mathbf V'_i=\frac{\sum_{j=1}^i \text{sim}(\mathbf Q_i, \mathbf K_j)\mathbf V_j}{\sum_{j=1}^i \text{sim}(\mathbf Q_i,\mathbf K_j)}.  \tag{4}\]</span></span></p>
-<p>類似前面的推理，上式可改寫為</p>
+<p>类似前面的推理，上式可改写为</p>
 <p><span id="eq-linear-attention-with-causal-mask"><span class="math display">\[ \mathbf V'_i = \frac{
     \phi(\mathbf Q_i)^T \sum_{j=1}^i \phi(\mathbf K_j) \mathbf V_j^T
 }{
     \phi(\mathbf Q_i)^T \sum_{j=1}^i \phi(\mathbf K_j)
 },  \tag{5}\]</span></span></p>
-<p>引入變量 <span class="math inline">\(S_i\)</span> 和 <span class="math inline">\(Z_i\)</span> 如下：</p>
+<p>引入变量 <span class="math inline">\(S_i\)</span> 和 <span class="math inline">\(Z_i\)</span> 如下：</p>
 <p><span class="math display">\[
 \begin{aligned}
 \mathbf S_i &amp;= \sum_{j=1}^i \phi(\mathbf K_j) \mathbf V_j^T,\\
 \mathbf Z_i &amp;= \sum_{j=1}^i \phi(\mathbf K_j).
 \end{aligned}
 \]</span></p>
-<p><a class="quarto-xref" href="#eq-linear-attention-with-causal-mask">Equation 5</a> 可以改寫為</p>
+<p><a class="quarto-xref" href="#eq-linear-attention-with-causal-mask">Equation 5</a> 可以改写为</p>
 <p><span id="eq-linear-attention-with-memory"><span class="math display">\[ \mathbf V'_i = \frac{
     \phi(\mathbf Q_i)^T \mathbf S_i
 }{
     \phi(\mathbf Q_i)^T \mathbf Z_i
 }.  \tag{6}\]</span></span></p>
-<p>注意 <span class="math inline">\(\mathbf S_i, \mathbf Z_i\)</span> 可以由 <span class="math inline">\(\mathbf S_{i-1}, \mathbf Z_{i-1}\)</span> 計算得到，時間複雜度為常數。</p>
+<p>注意 <span class="math inline">\(\mathbf S_i, \mathbf Z_i\)</span> 可以由 <span class="math inline">\(\mathbf S_{i-1}, \mathbf Z_{i-1}\)</span> 计算得到，时间复杂度为常数。</p>
 </section>
 <section class="level2" id="梯度計算">
-<h2 class="anchored" data-anchor-id="梯度計算">梯度計算</h2>
-<p>如果根據 <a class="quarto-xref" href="#eq-linear-attention-with-memory">Equation 6</a> 實現簡單的深度學習模型，那麼為了梯度計算，我們需要緩存所有的 <span class="math inline">\(S_i, Z_i\)</span>，這將帶來很大的空間複雜度。文章提出將對 <a class="quarto-xref" href="#eq-linear-attention-with-causal-mask">Equation 5</a> 分子的求導實現為一種基於累加和（cumulative sum）的方法，實現前向傳播和反向傳播時的線性時間複雜度和常數空間複雜度。</p>
-<p><strong>為了簡便，本節的推導假設 <span class="math inline">\(\mathbf Q, \mathbf K\)</span> 中已經包含了 <span class="math inline">\(\phi\)</span> 函數。</strong></p>
-<p>假設 <span class="math inline">\(\overline{\mathbf V}_i\)</span> 是 <a class="quarto-xref" href="#eq-linear-attention-with-causal-mask">Equation 5</a> 的分子，即</p>
+<h2 class="anchored" data-anchor-id="梯度計算">梯度计算</h2>
+<p>如果根据 <a class="quarto-xref" href="#eq-linear-attention-with-memory">Equation 6</a> 实现简单的深度学习模型，那么为了梯度计算，我们需要缓存所有的 <span class="math inline">\(S_i, Z_i\)</span>，这将带来很大的空间复杂度。文章提出将对 <a class="quarto-xref" href="#eq-linear-attention-with-causal-mask">Equation 5</a> 分子的求导实现为一种基于累加和（cumulative sum）的方法，实现前向传播和反向传播时的线性时间复杂度和常数空间复杂度。</p>
+<p><strong>为了简便，本节的推导假设 <span class="math inline">\(\mathbf Q, \mathbf K\)</span> 中已经包含了 <span class="math inline">\(\phi\)</span> 函数。</strong></p>
+<p>假设 <span class="math inline">\(\overline{\mathbf V}_i\)</span> 是 <a class="quarto-xref" href="#eq-linear-attention-with-causal-mask">Equation 5</a> 的分子，即</p>
 <p><span id="eq-linear-attention-numerator"><span class="math display">\[ \overline{\mathbf V}_i = \mathbf Q_i^T \sum_{j=1}^i \mathbf K_j \mathbf V_j^T.  \tag{7}\]</span></span></p>
-<p>設 <span class="math inline">\(L\)</span> 為損失，已知 <span class="math inline">\(\overline{\mathbf V}_i\)</span> 和 <span class="math inline">\(L\)</span>，則 <span class="math inline">\(L\)</span> 對 <span class="math inline">\(\mathbf Q, \mathbf K, \mathbf V\)</span> 的梯度分別為</p>
+<p>设 <span class="math inline">\(L\)</span> 为损失，已知 <span class="math inline">\(\overline{\mathbf V}_i\)</span> 和 <span class="math inline">\(L\)</span>，则 <span class="math inline">\(L\)</span> 对 <span class="math inline">\(\mathbf Q, \mathbf K, \mathbf V\)</span> 的梯度分别为</p>
 <p><span id="eq-grad-Q"><span class="math display">\[ \nabla_{\mathbf Q_i}L = (\nabla_{\overline{\mathbf V}_i} L)(\sum_{j=1}^i \mathbf K_j \mathbf V_j^T)^T,  \tag{8}\]</span></span></p>
 <p><span id="eq-grad-K"><span class="math display">\[ \nabla_{\mathbf K_i}L = \left(\sum_{j=i}^N\mathbf Q_j (\nabla_{\overline{\mathbf V}_j}L)^T\right)\mathbf V_i,  \tag{9}\]</span></span></p>
 <p><span id="eq-grad-V"><span class="math display">\[ \nabla_{\mathbf V_i}L = \left(\sum_{j=i}^N \mathbf Q_j (\nabla_{\overline{V}_j}L)^T\right)^T \mathbf K_i,  \tag{10}\]</span></span></p>
@@ -319,20 +329,20 @@
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-注記
+注记
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>文章只考慮了分子的梯度計算。分母、整個分式的梯度計算交給 <code>torch</code> 自動處理。</p>
+<p>文章只考虑了分子的梯度计算。分母、整个分式的梯度计算交给 <code>torch</code> 自动处理。</p>
 </div>
 </div>
-<p>以下是詳細推導：</p>
-<p>首先我們考慮矩陣中每個元素的計算，將 <a class="quarto-xref" href="#eq-linear-attention-numerator">Equation 7</a> 中的矩陣、向量記號去除，得到</p>
+<p>以下是详细推导：</p>
+<p>首先我们考虑矩阵中每个元素的计算，将 <a class="quarto-xref" href="#eq-linear-attention-numerator">Equation 7</a> 中的矩阵、向量记号去除，得到</p>
 <p><span class="math display">\[ \overline{V}_{ie} = \sum_{d=1}^D Q_{id} \sum_{j=1}^i K_{jd} V_{je} = \sum_{d=1}^D \sum_{j=1}^i Q_{id} K_{jd} V_{je}. \]</span></p>
-<p>於是對於任意的 <span class="math inline">\(Q_{lt}\)</span>，我們可以推導出梯度為</p>
+<p>于是对于任意的 <span class="math inline">\(Q_{lt}\)</span>，我们可以推导出梯度为</p>
 <p><span id="eq-grad-q"><span class="math display">\[ \frac{\partial L}{\partial Q_{lt}} = \sum_{e=1}^M \frac{\partial L}{\partial \overline{V}_{le}}\frac{\partial \overline{V}_{le}}{\partial Q_{lt}} = \sum_{e=1}^M\frac{\partial L}{\partial \overline{V}_{le}}(\sum_{j=1}^l K_{jt} V_{je}).  \tag{11}\]</span></span></p>
-<p>將其整理成矩陣形式，得到 <a class="quarto-xref" href="#eq-grad-Q">Equation 8</a>。</p>
-<p>在 <a class="quarto-xref" href="#eq-grad-q">Equation 11</a> 中，我們利用了 <span class="math inline">\(\overline{\mathbf V}_l\)</span> 只受 <span class="math inline">\(l\)</span> 位置的 query（即 <span class="math inline">\(\mathbf Q_l\)</span>）影響的性質。query 只影響當下，而每個 key 和 value 都會對未來的計算產生影響。對於 key，其梯度的計算方式為：</p>
+<p>将其整理成矩阵形式，得到 <a class="quarto-xref" href="#eq-grad-Q">Equation 8</a>。</p>
+<p>在 <a class="quarto-xref" href="#eq-grad-q">Equation 11</a> 中，我们利用了 <span class="math inline">\(\overline{\mathbf V}_l\)</span> 只受 <span class="math inline">\(l\)</span> 位置的 query（即 <span class="math inline">\(\mathbf Q_l\)</span>）影响的性质。query 只影响当下，而每个 key 和 value 都会对未来的计算产生影响。对于 key，其梯度的计算方式为：</p>
 <p><span class="math display">\[
 \begin{aligned}
 \frac{\partial L}{\partial K_{lt}} &amp;= \sum_{e=1}^M\sum_{i=l}^N \frac{\partial L}{\partial \overline{V}_{ie}} \frac{\partial \overline{V}_{ie}}{\partial K_{lt}} \\
@@ -340,8 +350,8 @@
 &amp;= \sum_{e=1}^M\sum_{i=l}^N \frac{\partial L}{\partial \overline{V}_{ie}} Q_{it} V_{le}
 \end{aligned}
 \]</span></p>
-<p>將其整理為矩陣形式，得到 <a class="quarto-xref" href="#eq-grad-K">Equation 9</a>。</p>
-<p>類似的，對於 value，其梯度的計算方式為：</p>
+<p>将其整理为矩阵形式，得到 <a class="quarto-xref" href="#eq-grad-K">Equation 9</a>。</p>
+<p>类似的，对于 value，其梯度的计算方式为：</p>
 <p><span class="math display">\[
 \begin{aligned}
 \frac{\partial L}{\partial V_{lt}} &amp;= \sum_{e=1}^M \sum_{i=l}^N \frac{\partial L}{\partial \overline{V}_{ie}} \frac{\overline{V}_{ie}}{\partial V_{lt}} \\
@@ -349,26 +359,26 @@
 &amp;= \sum_{i=l}^N \frac{\partial L}{\partial \overline{V}_{it}} \sum_{d=1}^D Q_{id}K_{ld}
 \end{aligned}
 \]</span></p>
-<p>將其整理為矩陣形式，得到 <a class="quarto-xref" href="#eq-grad-V">Equation 10</a>。</p>
+<p>将其整理为矩阵形式，得到 <a class="quarto-xref" href="#eq-grad-V">Equation 10</a>。</p>
 </section>
 <section class="level2" id="訓練和推理">
-<h2 class="anchored" data-anchor-id="訓練和推理">訓練和推理</h2>
-<p>訓練時，完整的訓練序列是已知的，這允許 Transformer 模型實現並行的訓練；而受限於計算方式，傳統的 RNN 模型一般難並行訓練。Transformer 模型的每一步推理的時間複雜度是不同的，隨著上下文長度的增加而增加；而 RNN 模型的時間複雜度是固定的。</p>
-<p>文章提出的線性 Transformer 結合了兩者的優點。</p>
+<h2 class="anchored" data-anchor-id="訓練和推理">训练和推理</h2>
+<p>训练时，完整的训练序列是已知的，这允许 Transformer 模型实现并行的训练；而受限于计算方式，传统的 RNN 模型一般难并行训练。Transformer 模型的每一步推理的时间复杂度是不同的，随著上下文长度的增加而增加；而 RNN 模型的时间复杂度是固定的。</p>
+<p>文章提出的线性 Transformer 结合了两者的优点。</p>
 </section>
 <section class="level2" id="transformer-模型是-rnn-模型的特例">
 <h2 class="anchored" data-anchor-id="transformer-模型是-rnn-模型的特例">Transformer 模型是 RNN 模型的特例</h2>
-<p>從本文的討論，我們可以明顯的看出，帶因果掩膜的 Transformer 模型可以視作是 RNN 模型的特例，即 Transformer 模型可以看做是一個能維護一個內部狀態（<span class="math inline">\(\mathbf S_i\)</span> 和 <span class="math inline">\(\mathbf Z_i\)</span>），在每次獲得新輸入時更新內部狀態的模型。</p>
+<p>从本文的讨论，我们可以明显的看出，带因果掩膜的 Transformer 模型可以视作是 RNN 模型的特例，即 Transformer 模型可以看做是一个能维护一个内部状态（<span class="math inline">\(\mathbf S_i\)</span> 和 <span class="math inline">\(\mathbf Z_i\)</span>），在每次获得新输入时更新内部状态的模型。</p>
 </section>
 <section class="level2" id="推薦閲讀">
-<h2 class="anchored" data-anchor-id="推薦閲讀">推薦閲讀</h2>
+<h2 class="anchored" data-anchor-id="推薦閲讀">推荐阅读</h2>
 <ul>
-<li><a href="https://www.spaces.ac.cn/archives/7546">《線性Attention的探索：Attention必須有個Softmax嗎？》</a>。蘇劍林的文章，非常好的總結分享了各種各樣的綫性 Attention，甚至提出了自己的新設計。</li>
+<li><a href="https://www.spaces.ac.cn/archives/7546">《线性Attention的探索：Attention必须有个Softmax吗？》</a>。苏剑林的文章，非常好的总结分享了各种各样的线性 Attention，甚至提出了自己的新设计。</li>
 </ul>
 </section>
 <section class="level2 unnumbered" id="參考文獻">
 </section>
-<div class="default" id="quarto-appendix"><section class="quarto-appendix-contents" id="quarto-bibliography" role="doc-bibliography"><h2 class="anchored quarto-appendix-heading">參考文獻</h2><div class="references csl-bib-body" data-entry-spacing="0" id="refs" role="list">
+<div class="default" id="quarto-appendix"><section class="quarto-appendix-contents" id="quarto-bibliography" role="doc-bibliography"><h2 class="anchored quarto-appendix-heading">参考文献</h2><div class="references csl-bib-body" data-entry-spacing="0" id="refs" role="list">
 <div class="csl-entry" id="ref-transformers_are_rnns" role="listitem">
 <div class="csl-left-margin">[1] </div><div class="csl-right-inline">A. Katharopoulos, A. Vyas, N. Pappas, and F. Fleuret, <span>“Transformers are <span>RNNs</span>: Fast autoregressive transformers with linear attention,”</span> in <em>Proceedings of the 37th international conference on machine learning</em>, 2020. Available: <a href="https://arxiv.org/abs/2006.16236">https://arxiv.org/abs/2006.16236</a></div>
 </div>
@@ -802,23 +812,23 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 算法">[ 算法 ]</a></span>
                 <span class="post_date">2025-02-15</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#Transformer, </a></span>
+                            <span><a href="/">#Transformer, </a></span>
                         
-                            <span><a href="./">#Linear Transformer, </a></span>
+                            <span><a href="/">#Linear Transformer, </a></span>
                         
-                            <span><a href="./">#線性注意力, </a></span>
+                            <span><a href="/">#線性注意力, </a></span>
                         
-                            <span><a href="./">#RNN, </a></span>
+                            <span><a href="/">#RNN, </a></span>
                         
-                            <span><a href="./">#深度學習, </a></span>
+                            <span><a href="/">#深度學習, </a></span>
                         
                     
                 </div>
@@ -827,30 +837,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././linear_transformer_20250215.html&text=【論文精讀】Linear Transformer&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/linear_transformer_20250215.html&text=【论文精读】Linear Transformer&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././linear_transformer_20250215.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/linear_transformer_20250215.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././linear_transformer_20250215.html&t=【論文精讀】Linear Transformer"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/linear_transformer_20250215.html&t=【论文精读】Linear Transformer"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././linear_transformer_20250215.html&title=【論文精讀】Linear Transformer"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/linear_transformer_20250215.html&title=【论文精读】Linear Transformer"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=【論文精讀】Linear Transformer&amp;body=Viens découvrir un article à propos de [【論文精讀】Linear Transformer] sur le site de 執迷. ././linear_transformer_20250215.html"
+                            href="mailto:?subject=【论文精读】Linear Transformer&amp;body=Viens découvrir un article à propos de [【论文精读】Linear Transformer] sur le site de 執迷. /linear_transformer_20250215.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -897,7 +907,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./linear_transformer_20250215_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/linear_transformer_20250215.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

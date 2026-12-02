@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/gradient_descent_20240629.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/gradient_descent_20240629.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/gradient_descent_20240629.html">
+        
         <!-- Site Meta Data -->
-        <title>用numpy實現神經網絡梯度下降</title>
+        <title>用numpy实现神经网络梯度下降</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././gradient_descent_20240629.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 用numpy實現神經網絡梯度下降">
+    <meta name="twitter:url" content="/gradient_descent_20240629.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 用numpy实现神经网络梯度下降">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 用numpy實現神經網絡梯度下降"/>
+    <meta property="og:title" content="執迷的博客 ~ 用numpy实现神经网络梯度下降"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././gradient_descent_20240629.html" rel="bookmark"
-                                                  title="Permalink to 用numpy實現神經網絡梯度下降">用numpy實現神經網絡梯度下降</a></h2>
+            <h2 class="post_title post_detail"><a href="/gradient_descent_20240629.html" rel="bookmark"
+                                                  title="Permalink to 用numpy实现神经网络梯度下降">用numpy实现神经网络梯度下降</a></h2>
             
     
             <p>
@@ -230,45 +240,45 @@
 <nav class="toc-active" id="TOC" role="doc-toc">
 <h2 id="toc-title">Table of contents</h2>
 <ul>
-<li><a class="nav-link active" data-scroll-target="#多層感知機的前向計算" href="#多層感知機的前向計算" id="toc-多層感知機的前向計算"><span class="header-section-number">1</span> 多層感知機的前向計算</a>
+<li><a class="nav-link active" data-scroll-target="#多層感知機的前向計算" href="#多層感知機的前向計算" id="toc-多層感知機的前向計算"><span class="header-section-number">1</span> 多层感知机的前向计算</a>
 <ul class="collapse">
 <li><a class="nav-link" data-scroll-target="#建立模型" href="#建立模型" id="toc-建立模型"><span class="header-section-number">1.1</span> 建立模型</a></li>
 </ul></li>
-<li><a class="nav-link" data-scroll-target="#多層感知機的反向傳播" href="#多層感知機的反向傳播" id="toc-多層感知機的反向傳播"><span class="header-section-number">2</span> 多層感知機的反向傳播</a>
+<li><a class="nav-link" data-scroll-target="#多層感知機的反向傳播" href="#多層感知機的反向傳播" id="toc-多層感知機的反向傳播"><span class="header-section-number">2</span> 多层感知机的反向传播</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#mae函數的梯度" href="#mae函數的梯度" id="toc-mae函數的梯度"><span class="header-section-number">2.1</span> MAE函數的梯度</a></li>
-<li><a class="nav-link" data-scroll-target="#relu函數的梯度" href="#relu函數的梯度" id="toc-relu函數的梯度"><span class="header-section-number">2.2</span> ReLU函數的梯度</a></li>
-<li><a class="nav-link" data-scroll-target="#綫性層的梯度" href="#綫性層的梯度" id="toc-綫性層的梯度"><span class="header-section-number">2.3</span> 綫性層的梯度</a></li>
-<li><a class="nav-link" data-scroll-target="#反向傳播代碼" href="#反向傳播代碼" id="toc-反向傳播代碼"><span class="header-section-number">2.4</span> 反向傳播代碼</a></li>
+<li><a class="nav-link" data-scroll-target="#mae函數的梯度" href="#mae函數的梯度" id="toc-mae函數的梯度"><span class="header-section-number">2.1</span> MAE函数的梯度</a></li>
+<li><a class="nav-link" data-scroll-target="#relu函數的梯度" href="#relu函數的梯度" id="toc-relu函數的梯度"><span class="header-section-number">2.2</span> ReLU函数的梯度</a></li>
+<li><a class="nav-link" data-scroll-target="#綫性層的梯度" href="#綫性層的梯度" id="toc-綫性層的梯度"><span class="header-section-number">2.3</span> 线性层的梯度</a></li>
+<li><a class="nav-link" data-scroll-target="#反向傳播代碼" href="#反向傳播代碼" id="toc-反向傳播代碼"><span class="header-section-number">2.4</span> 反向传播代码</a></li>
 <li><a class="nav-link" data-scroll-target="#梯度检查" href="#梯度检查" id="toc-梯度检查"><span class="header-section-number">2.5</span> 梯度检查</a></li>
 </ul></li>
 <li><a class="nav-link" data-scroll-target="#训练" href="#训练" id="toc-训练"><span class="header-section-number">3</span> 训练</a></li>
 <li><a class="nav-link" data-scroll-target="#附录" href="#附录" id="toc-附录"><span class="header-section-number">4</span> 附录</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#sigmoid的梯度推導" href="#sigmoid的梯度推導" id="toc-sigmoid的梯度推導"><span class="header-section-number">4.1</span> Sigmoid的梯度推導</a></li>
-<li><a class="nav-link" data-scroll-target="#二值交叉熵函數的梯度推導" href="#二值交叉熵函數的梯度推導" id="toc-二值交叉熵函數的梯度推導"><span class="header-section-number">4.2</span> 二值交叉熵函數的梯度推導</a></li>
+<li><a class="nav-link" data-scroll-target="#sigmoid的梯度推導" href="#sigmoid的梯度推導" id="toc-sigmoid的梯度推導"><span class="header-section-number">4.1</span> Sigmoid的梯度推导</a></li>
+<li><a class="nav-link" data-scroll-target="#二值交叉熵函數的梯度推導" href="#二值交叉熵函數的梯度推導" id="toc-二值交叉熵函數的梯度推導"><span class="header-section-number">4.2</span> 二值交叉熵函数的梯度推导</a></li>
 </ul></li>
-<li><a class="nav-link" data-scroll-target="#參考材料" href="#參考材料" id="toc-參考材料"><span class="header-section-number">5</span> 參考材料</a></li>
+<li><a class="nav-link" data-scroll-target="#參考材料" href="#參考材料" id="toc-參考材料"><span class="header-section-number">5</span> 参考材料</a></li>
 </ul>
 </nav>
 </div>
 <main class="content" id="quarto-document-content">
 
-<p>之前有一段時間，我需要復習梯度下降和反向傳播來應付面試。 雖然梯度下降和反向傳播都屬於基礎，但要想順暢地在有限時間内把它寫出來，還是挺不容易，必須要提前準備才行。本文記錄了筆者的復習成果。</p>
-<p>在編寫代碼的過程中，尤其要注意數組尺寸的正確性。计算和编写代码的过程中，犯錯常有的。最好能通過梯度檢查來校驗梯度計算的正確性，這樣我們才有信心根據計算得到的梯度進行梯度下降。</p>
-<p>本文代碼以示範為目的，並不適用於工程實踐，因此文中的程序不會追求擴展性、運行效率等，而是盡量簡潔明瞭。</p>
-<p>本文嘗試通過numpy庫實現梯度下降，不依賴任何深度學習工具。我們先<code>import numpy</code>.</p>
+<p>之前有一段时间，我需要复习梯度下降和反向传播来应付面试。 虽然梯度下降和反向传播都属于基础，但要想顺畅地在有限时间内把它写出来，还是挺不容易，必须要提前准备才行。本文记录了笔者的复习成果。</p>
+<p>在编写代码的过程中，尤其要注意数组尺寸的正确性。计算和编写代码的过程中，犯错常有的。最好能通过梯度检查来校验梯度计算的正确性，这样我们才有信心根据计算得到的梯度进行梯度下降。</p>
+<p>本文代码以示范为目的，并不适用于工程实践，因此文中的程序不会追求扩展性、运行效率等，而是尽量简洁明了。</p>
+<p>本文尝试通过numpy库实现梯度下降，不依赖任何深度学习工具。我们先<code>import numpy</code>.</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np </span>
 <span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a>np.random.seed(<span class="dv">0</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <section class="level2" data-number="1" id="多層感知機的前向計算">
-<h2 class="anchored" data-anchor-id="多層感知機的前向計算" data-number="1"><span class="header-section-number">1</span> 多層感知機的前向計算</h2>
-<p>本節將實現一個多層感知機，用它來回歸sin函數。</p>
-<p>為簡便起見，這個多層感知機只使用relu激活函數。</p>
+<h2 class="anchored" data-anchor-id="多層感知機的前向計算" data-number="1"><span class="header-section-number">1</span> 多层感知机的前向计算</h2>
+<p>本节将实现一个多层感知机，用它来回归sin函数。</p>
+<p>为简便起见，这个多层感知机只使用relu激活函数。</p>
 <section class="level3" data-number="1.1" id="建立模型">
 <h3 class="anchored" data-anchor-id="建立模型" data-number="1.1"><span class="header-section-number">1.1</span> 建立模型</h3>
 <div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a aria-hidden="true" href="#cb2-1" tabindex="-1"></a><span class="kw">def</span> relu(x):</span>
 <span id="cb2-2"><a aria-hidden="true" href="#cb2-2" tabindex="-1"></a>    <span class="cf">return</span> np.clip(x, <span class="dv">0</span>, <span class="va">None</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>以下代碼定義了MLPRegression類的初始化函數。我們通過硬編碼的方式將這個多層感知機設置為3層，并規定每層的輸入輸出維度。</p>
+<p>以下代码定义了MLPRegression类的初始化函数。我们通过硬编码的方式将这个多层感知机设置为3层，并规定每层的输入输出维度。</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-hidden="true" href="#cb3-1" tabindex="-1"></a><span class="kw">class</span> MLPRegression:</span>
 <span id="cb3-2"><a aria-hidden="true" href="#cb3-2" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(</span>
 <span id="cb3-3"><a aria-hidden="true" href="#cb3-3" tabindex="-1"></a>        <span class="va">self</span>,</span>
@@ -281,8 +291,8 @@
 <span id="cb3-10"><a aria-hidden="true" href="#cb3-10" tabindex="-1"></a></span>
 <span id="cb3-11"><a aria-hidden="true" href="#cb3-11" tabindex="-1"></a>        <span class="va">self</span>.w3 <span class="op">=</span> np.random.randn(<span class="dv">32</span>, <span class="dv">1</span>)</span>
 <span id="cb3-12"><a aria-hidden="true" href="#cb3-12" tabindex="-1"></a>        <span class="va">self</span>.b3 <span class="op">=</span> np.random.randn(<span class="dv">1</span>, <span class="dv">1</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>在前向傳播階段，這個多層感知機在每一層綫性層后應用了一個relu激活函數。最後一層是例外的，沒有任何激活函數，這樣就不會限制模型擬合函數的值域。</p>
-<p>與一般的torch代碼不同，我們在forward過程中需要手動保存cache變量，記錄模型的中間執行結果。在反向傳播過程中，我們需要使用它們來計算梯度。</p>
+<p>在前向传播阶段，这个多层感知机在每一层线性层后应用了一个relu激活函数。最后一层是例外的，没有任何激活函数，这样就不会限制模型拟合函数的值域。</p>
+<p>与一般的torch代码不同，我们在forward过程中需要手动保存cache变量，记录模型的中间执行结果。在反向传播过程中，我们需要使用它们来计算梯度。</p>
 <div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a aria-hidden="true" href="#cb4-1" tabindex="-1"></a><span class="kw">def</span> mlp_regression_forward(<span class="va">self</span>, x, y<span class="op">=</span><span class="va">None</span>): </span>
 <span id="cb4-2"><a aria-hidden="true" href="#cb4-2" tabindex="-1"></a>    d_in, bs <span class="op">=</span> x.shape </span>
 <span id="cb4-3"><a aria-hidden="true" href="#cb4-3" tabindex="-1"></a>    h1 <span class="op">=</span> <span class="va">self</span>.w1.transpose() <span class="op">@</span> x <span class="op">+</span> <span class="va">self</span>.b1   <span class="co"># d_1, bs</span></span>
@@ -311,7 +321,7 @@
 <span id="cb4-26"><a aria-hidden="true" href="#cb4-26" tabindex="-1"></a>    <span class="cf">return</span> h3, loss, cache </span>
 <span id="cb4-27"><a aria-hidden="true" href="#cb4-27" tabindex="-1"></a></span>
 <span id="cb4-28"><a aria-hidden="true" href="#cb4-28" tabindex="-1"></a>MLPRegression.forward <span class="op">=</span> mlp_regression_forward</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>接下來我們試運行一下forward函數。函數返回pred，loss，cache三個變量，分別對應模型的預測值，損失以及用於計算梯度的中間變量。</p>
+<p>接下来我们试运行一下forward函数。函数返回pred，loss，cache三个变量，分别对应模型的预测值，损失以及用于计算梯度的中间变量。</p>
 <div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a aria-hidden="true" href="#cb5-1" tabindex="-1"></a>r <span class="op">=</span> MLPRegression()</span>
 <span id="cb5-2"><a aria-hidden="true" href="#cb5-2" tabindex="-1"></a>pred, loss, cache <span class="op">=</span> r.forward(np.random.random((<span class="dv">1</span>, <span class="dv">2</span>)))</span>
 <span id="cb5-3"><a aria-hidden="true" href="#cb5-3" tabindex="-1"></a><span class="cf">for</span> k, v <span class="kw">in</span> cache.items():</span>
@@ -326,15 +336,15 @@ y None</code></pre>
 </section>
 </section>
 <section class="level2" data-number="2" id="多層感知機的反向傳播">
-<h2 class="anchored" data-anchor-id="多層感知機的反向傳播" data-number="2"><span class="header-section-number">2</span> 多層感知機的反向傳播</h2>
-<p>反向傳播代碼是本文的重點。在編寫反向傳播代碼之前，我們先復習幾個重要函數的梯度計算。</p>
+<h2 class="anchored" data-anchor-id="多層感知機的反向傳播" data-number="2"><span class="header-section-number">2</span> 多层感知机的反向传播</h2>
+<p>反向传播代码是本文的重点。在编写反向传播代码之前，我们先复习几个重要函数的梯度计算。</p>
 <section class="level3" data-number="2.1" id="mae函數的梯度">
-<h3 class="anchored" data-anchor-id="mae函數的梯度" data-number="2.1"><span class="header-section-number">2.1</span> MAE函數的梯度</h3>
-<p>代碼中，我們使用的損失函數為MAE，即</p>
+<h3 class="anchored" data-anchor-id="mae函數的梯度" data-number="2.1"><span class="header-section-number">2.1</span> MAE函数的梯度</h3>
+<p>代码中，我们使用的损失函数为MAE，即</p>
 <p><span class="math display">\[
 l=\frac{1}{m} \sum_i^m |\hat y - y|
 \]</span></p>
-<p>易知其導數為</p>
+<p>易知其导数为</p>
 <p><span class="math display">\[
 \frac{\mathrm d l}{\mathrm d \hat y} =
 \left\{
@@ -344,15 +354,15 @@ l=\frac{1}{m} \sum_i^m |\hat y - y|
     \end{aligned}
 \right.
 \]</span></p>
-<p>姑且不考慮0點処該函數沒有導數的問題。</p>
+<p>姑且不考虑0点処该函数没有导数的问题。</p>
 </section>
 <section class="level3" data-number="2.2" id="relu函數的梯度">
-<h3 class="anchored" data-anchor-id="relu函數的梯度" data-number="2.2"><span class="header-section-number">2.2</span> ReLU函數的梯度</h3>
-<p>ReLU函數的公式為：</p>
+<h3 class="anchored" data-anchor-id="relu函數的梯度" data-number="2.2"><span class="header-section-number">2.2</span> ReLU函数的梯度</h3>
+<p>ReLU函数的公式为：</p>
 <p><span class="math display">\[
 a=\text{ReLU}(h)=\max(0, h)
 \]</span></p>
-<p>易得其導數（同樣不考慮<span class="math inline">\(h=0\)</span> 時沒有導數的問題）為 <span class="math display">\[
+<p>易得其导数（同样不考虑<span class="math inline">\(h=0\)</span> 时没有导数的问题）为 <span class="math display">\[
 \frac{\mathrm d a}{\mathrm dh} =
 \left\{
 \begin{aligned}
@@ -363,12 +373,12 @@ a=\text{ReLU}(h)=\max(0, h)
 \]</span></p>
 </section>
 <section class="level3" data-number="2.3" id="綫性層的梯度">
-<h3 class="anchored" data-anchor-id="綫性層的梯度" data-number="2.3"><span class="header-section-number">2.3</span> 綫性層的梯度</h3>
-<p>設MLP的一層綫性變換為</p>
+<h3 class="anchored" data-anchor-id="綫性層的梯度" data-number="2.3"><span class="header-section-number">2.3</span> 线性层的梯度</h3>
+<p>设MLP的一层线性变换为</p>
 <p><span class="math display">\[
 \vec y=\mathbf W^T \vec x + \vec b,
 \]</span></p>
-<p>其中<span class="math inline">\(\vec b\in \mathbb R^{d_\text{out}}, \vec x\in \mathbb R^{d_\text{in}, 1}\)</span> , 應用鏈式法則，可以求得以下梯度：</p>
+<p>其中<span class="math inline">\(\vec b\in \mathbb R^{d_\text{out}}, \vec x\in \mathbb R^{d_\text{in}, 1}\)</span> , 应用链式法则，可以求得以下梯度：</p>
 <p><span class="math display">\[
 \begin{aligned}
 \frac{\partial l}{\partial \mathbf W} &amp;= \vec x \left(\frac{\partial l}{\partial \vec y}\right)^T\\
@@ -376,11 +386,11 @@ a=\text{ReLU}(h)=\max(0, h)
 \frac{\partial l}{\partial \vec x} &amp;= \mathbf W \left(\frac{\partial l}{\partial \vec y}\right) \\
 \end{aligned},
 \]</span></p>
-<p>其中<span class="math inline">\(l\)</span>為模型的損失。</p>
+<p>其中<span class="math inline">\(l\)</span>为模型的损失。</p>
 </section>
 <section class="level3" data-number="2.4" id="反向傳播代碼">
-<h3 class="anchored" data-anchor-id="反向傳播代碼" data-number="2.4"><span class="header-section-number">2.4</span> 反向傳播代碼</h3>
-<p>根據以上推導，可以寫出如下的反向傳播代碼。該函數返回一個<code>dict</code>用於存儲各個變量的梯度。</p>
+<h3 class="anchored" data-anchor-id="反向傳播代碼" data-number="2.4"><span class="header-section-number">2.4</span> 反向传播代码</h3>
+<p>根据以上推导，可以写出如下的反向传播代码。该函数返回一个<code>dict</code>用于存储各个变量的梯度。</p>
 <div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a aria-hidden="true" href="#cb7-1" tabindex="-1"></a><span class="kw">def</span> mlp_regression_backward(<span class="va">self</span>, cache):</span>
 <span id="cb7-2"><a aria-hidden="true" href="#cb7-2" tabindex="-1"></a>    y <span class="op">=</span> cache[<span class="st">'y'</span>]</span>
 <span id="cb7-3"><a aria-hidden="true" href="#cb7-3" tabindex="-1"></a>    _, bs <span class="op">=</span> y.shape</span>
@@ -435,11 +445,11 @@ db1 (16, 1)</code></pre>
 </section>
 <section class="level3" data-number="2.5" id="梯度检查">
 <h3 class="anchored" data-anchor-id="梯度检查" data-number="2.5"><span class="header-section-number">2.5</span> 梯度检查</h3>
-<p>一次性正確寫完梯度反傳并不容易。梯度檢查是校驗梯度計算正確性的重要方法。 根據梯度的定義，設損失函數為<span class="math inline">\(J\)</span> ，那麽梯度可以用如下方法估計：</p>
+<p>一次性正确写完梯度反传并不容易。梯度检查是校验梯度计算正确性的重要方法。 根据梯度的定义，设损失函数为<span class="math inline">\(J\)</span> ，那么梯度可以用如下方法估计：</p>
 <p><span class="math display">\[
 \frac{\partial J(x;\vec \theta)}{\partial \theta_i} \approx \frac{J(x;[\theta_1, \theta_2, \cdots, \theta_i + \epsilon, \cdots, \theta_n]) - J(x;[\theta_1, \theta_2, \cdots, \theta_i - \epsilon, \cdots, \theta_n] )}{2\epsilon}
 \]</span></p>
-<p>下面提供的<code>parameters_to_vector</code>，<code>restore_parameters_from_vector</code>函數實現了將模型參數轉化爲向量和從向量恢復模型參數的功能。<code>grads_to_vector</code>和<code>vector_to_grads</code>也起類似作用。基於此我們可以實現梯度檢查。</p>
+<p>下面提供的<code>parameters_to_vector</code>，<code>restore_parameters_from_vector</code>函数实现了将模型参数转化为向量和从向量恢复模型参数的功能。<code>grads_to_vector</code>和<code>vector_to_grads</code>也起类似作用。基于此我们可以实现梯度检查。</p>
 <div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a aria-hidden="true" href="#cb9-1" tabindex="-1"></a><span class="kw">def</span> parameters_to_vector(<span class="va">self</span>):</span>
 <span id="cb9-2"><a aria-hidden="true" href="#cb9-2" tabindex="-1"></a>    ret <span class="op">=</span> [<span class="va">self</span>.w1, <span class="va">self</span>.b1, <span class="va">self</span>.w2, <span class="va">self</span>.b2, <span class="va">self</span>.w3, <span class="va">self</span>.b3]</span>
 <span id="cb9-3"><a aria-hidden="true" href="#cb9-3" tabindex="-1"></a>    ret <span class="op">=</span> [it.reshape((<span class="op">-</span><span class="dv">1</span>,)) <span class="cf">for</span> it <span class="kw">in</span> ret]</span>
@@ -508,12 +518,12 @@ db1 (16, 1)</code></pre>
 <span id="cb9-66"><a aria-hidden="true" href="#cb9-66" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Diff:'</span>, difference)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <pre><code>(609,)
 Diff: 3.414629690112747e-11</code></pre>
-<p>由代碼輸出可見，文章給出的梯度計算方法與梯度估算法的結果相差無幾，這證明了本文推導的正確性。</p>
+<p>由代码输出可见，文章给出的梯度计算方法与梯度估算法的结果相差无几，这证明了本文推导的正确性。</p>
 </section>
 </section>
 <section class="level2" data-number="3" id="训练">
 <h2 class="anchored" data-anchor-id="训练" data-number="3"><span class="header-section-number">3</span> 训练</h2>
-<p>以下程序以最基礎的SGD方法訓練了給出的模型，並打印損失函數。</p>
+<p>以下程序以最基础的SGD方法训练了给出的模型，并打印损失函数。</p>
 <div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a aria-hidden="true" href="#cb11-1" tabindex="-1"></a><span class="im">import</span> tqdm.notebook <span class="im">as</span> tqdm</span>
 <span id="cb11-2"><a aria-hidden="true" href="#cb11-2" tabindex="-1"></a></span>
 <span id="cb11-3"><a aria-hidden="true" href="#cb11-3" tabindex="-1"></a>learning_rate <span class="op">=</span> <span class="fl">1e-3</span></span>
@@ -542,9 +552,9 @@ Diff: 3.414629690112747e-11</code></pre>
 <span id="cb12-2"><a aria-hidden="true" href="#cb12-2" tabindex="-1"></a></span>
 <span id="cb12-3"><a aria-hidden="true" href="#cb12-3" tabindex="-1"></a>loss_records <span class="op">=</span> np.array(loss_records)</span>
 <span id="cb12-4"><a aria-hidden="true" href="#cb12-4" tabindex="-1"></a>plt.plot(loss_records[:, <span class="dv">0</span>], loss_records[:, <span class="dv">1</span>])</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p><img class="img-fluid" src="gradient_descent_20240629/figure-html/cell-10-output-1.png"/></p>
-<p>訓練完成後，模型的推理效果如圖所示。由圖可見，模型成功擬合了 函數。</p>
-<p>這裏模型的擬合效果并不完美。畢竟這只是一個三層的小型MLP，它還是有很大改進空間的。</p>
+<p><img class="img-fluid" src="/assets/gradient_descent_20240629/figure-html/cell-10-output-1.png"/></p>
+<p>训练完成后，模型的推理效果如图所示。由图可见，模型成功拟合了 函数。</p>
+<p>这里模型的拟合效果并不完美。毕竟这只是一个三层的小型MLP，它还是有很大改进空间的。</p>
 <div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a aria-hidden="true" href="#cb13-1" tabindex="-1"></a>x <span class="op">=</span> np.linspace(<span class="op">-</span><span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">1000</span>)[<span class="va">None</span>, :]</span>
 <span id="cb13-2"><a aria-hidden="true" href="#cb13-2" tabindex="-1"></a>y, _, _ <span class="op">=</span> r.forward(x)</span>
 <span id="cb13-3"><a aria-hidden="true" href="#cb13-3" tabindex="-1"></a>plt.figure()</span>
@@ -557,14 +567,14 @@ Diff: 3.414629690112747e-11</code></pre>
 <span id="cb13-10"><a aria-hidden="true" href="#cb13-10" tabindex="-1"></a>    <span class="st">'pred'</span></span>
 <span id="cb13-11"><a aria-hidden="true" href="#cb13-11" tabindex="-1"></a>])</span>
 <span id="cb13-12"><a aria-hidden="true" href="#cb13-12" tabindex="-1"></a>plt.show()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p><img class="img-fluid" src="gradient_descent_20240629/figure-html/cell-11-output-1.png"/></p>
+<p><img class="img-fluid" src="/assets/gradient_descent_20240629/figure-html/cell-11-output-1.png"/></p>
 </section>
 <section class="level2" data-number="4" id="附录">
 <h2 class="anchored" data-anchor-id="附录" data-number="4"><span class="header-section-number">4</span> 附录</h2>
-<p>附錄提供了正文未使用到的一些常用函數的梯度推導。這些推導對實現分類器會有幫助，但本文就不給出詳細實現了。</p>
+<p>附录提供了正文未使用到的一些常用函数的梯度推导。这些推导对实现分类器会有帮助，但本文就不给出详细实现了。</p>
 <section class="level3" data-number="4.1" id="sigmoid的梯度推導">
-<h3 class="anchored" data-anchor-id="sigmoid的梯度推導" data-number="4.1"><span class="header-section-number">4.1</span> Sigmoid的梯度推導</h3>
-<p>設<span class="math inline">\(\sigma(x)=\frac{1}{1+e^{-x}}\)</span>是sigmoid函數。那麼<span class="math inline">\(\sigma(x)\)</span> 的導數爲 <span class="math display">\[
+<h3 class="anchored" data-anchor-id="sigmoid的梯度推導" data-number="4.1"><span class="header-section-number">4.1</span> Sigmoid的梯度推导</h3>
+<p>设<span class="math inline">\(\sigma(x)=\frac{1}{1+e^{-x}}\)</span>是sigmoid函数。那么<span class="math inline">\(\sigma(x)\)</span> 的导数为 <span class="math display">\[
 \begin{aligned}
 \sigma'(x) &amp;= \frac{e^{-x}}{(1 + e^{-x})^2} \\
 &amp;= \frac{1}{1 + e^{-x}} \frac{e^{-x}}{1+e^{-x}} \\
@@ -573,8 +583,8 @@ Diff: 3.414629690112747e-11</code></pre>
 \]</span></p>
 </section>
 <section class="level3" data-number="4.2" id="二值交叉熵函數的梯度推導">
-<h3 class="anchored" data-anchor-id="二值交叉熵函數的梯度推導" data-number="4.2"><span class="header-section-number">4.2</span> 二值交叉熵函數的梯度推導</h3>
-<p>假設模型的最後一層激活函數為sigmoid函數，即<span class="math inline">\(\vec a = \sigma(\vec h)\)</span>. 損失函數為：</p>
+<h3 class="anchored" data-anchor-id="二值交叉熵函數的梯度推導" data-number="4.2"><span class="header-section-number">4.2</span> 二值交叉熵函数的梯度推导</h3>
+<p>假设模型的最后一层激活函数为sigmoid函数，即<span class="math inline">\(\vec a = \sigma(\vec h)\)</span>. 损失函数为：</p>
 <p><span class="math display">\[
 J(\vec a)=-\frac{1}{m}
 \sum_i^m \left(
@@ -582,7 +592,7 @@ y_i \log (a_i)
 + (1-y_i)\log(1 - a_i)
 \right)
 \]</span></p>
-<p>於是</p>
+<p>于是</p>
 <p><span class="math display">\[
 \frac{\partial J}{\partial a_i} = -\frac{1}{m}
 \left(
@@ -606,11 +616,11 @@ y_i \frac{1}{a_i}
 <p><span class="math display">\[
 \therefore \frac{\partial J}{\partial \vec h} = \frac{1}{m}(\mathbf A - \mathbf Y)
 \]</span></p>
-<p>假设<span class="math inline">\(\mathbf A\)</span> 是由特征<span class="math inline">\(\vec x\)</span>经过一层线性层，再經過softmax激活函数得来的，即</p>
+<p>假设<span class="math inline">\(\mathbf A\)</span> 是由特征<span class="math inline">\(\vec x\)</span>经过一层线性层，再经过softmax激活函数得来的，即</p>
 <p><span class="math display">\[
 \mathbf A=\sigma(\vec h) = \sigma( \vec w^T\mathbf X+ \vec b),
 \]</span></p>
-<p>那麽 <span class="math display">\[
+<p>那么 <span class="math display">\[
 \begin{aligned}
 \therefore \frac{\partial J}{\partial \vec w} &amp;= \frac{1}{m}\mathbf X(\mathbf A- \mathbf Y)^T \\
 \frac{\partial J}{\partial \vec b} &amp;= \frac{1}{m}(\mathbf A - \mathbf Y)
@@ -619,9 +629,9 @@ y_i \frac{1}{a_i}
 </section>
 </section>
 <section class="level2" data-number="5" id="參考材料">
-<h2 class="anchored" data-anchor-id="參考材料" data-number="5"><span class="header-section-number">5</span> 參考材料</h2>
+<h2 class="anchored" data-anchor-id="參考材料" data-number="5"><span class="header-section-number">5</span> 参考材料</h2>
 <ul>
-<li><a href="https://www.coursera.org/specializations/deep-learning">吳恩達的深度學習課程</a></li>
+<li><a href="https://www.coursera.org/specializations/deep-learning">吴恩达的深度学习课程</a></li>
 </ul>
 </section>
 </main>
@@ -1051,21 +1061,21 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 深度學習">[ 深度學習 ]</a></span>
                 <span class="post_date">2024-06-29</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#深度學習, </a></span>
+                            <span><a href="/">#深度學習, </a></span>
                         
-                            <span><a href="./">#多層感知機, </a></span>
+                            <span><a href="/">#多層感知機, </a></span>
                         
-                            <span><a href="./">#梯度反向傳播, </a></span>
+                            <span><a href="/">#梯度反向傳播, </a></span>
                         
-                            <span><a href="./">#梯度下降, </a></span>
+                            <span><a href="/">#梯度下降, </a></span>
                         
                     
                 </div>
@@ -1074,30 +1084,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././gradient_descent_20240629.html&text=用numpy實現神經網絡梯度下降&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/gradient_descent_20240629.html&text=用numpy实现神经网络梯度下降&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././gradient_descent_20240629.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/gradient_descent_20240629.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././gradient_descent_20240629.html&t=用numpy實現神經網絡梯度下降"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/gradient_descent_20240629.html&t=用numpy实现神经网络梯度下降"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././gradient_descent_20240629.html&title=用numpy實現神經網絡梯度下降"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/gradient_descent_20240629.html&title=用numpy实现神经网络梯度下降"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=用numpy實現神經網絡梯度下降&amp;body=Viens découvrir un article à propos de [用numpy實現神經網絡梯度下降] sur le site de 執迷. ././gradient_descent_20240629.html"
+                            href="mailto:?subject=用numpy实现神经网络梯度下降&amp;body=Viens découvrir un article à propos de [用numpy实现神经网络梯度下降] sur le site de 執迷. /gradient_descent_20240629.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -1144,7 +1154,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./gradient_descent_20240629_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/gradient_descent_20240629.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

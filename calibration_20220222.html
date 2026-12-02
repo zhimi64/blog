@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/calibration_20220222.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/calibration_20220222.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/calibration_20220222.html">
+        
         <!-- Site Meta Data -->
-        <title>相機模型和相機標定</title>
+        <title>相机模型和相机标定</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././calibration_20220222.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 相機模型和相機標定">
+    <meta name="twitter:url" content="/calibration_20220222.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 相机模型和相机标定">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 相機模型和相機標定"/>
+    <meta property="og:title" content="執迷的博客 ~ 相机模型和相机标定"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././calibration_20220222.html" rel="bookmark"
-                                                  title="Permalink to 相機模型和相機標定">相機模型和相機標定</a></h2>
+            <h2 class="post_title post_detail"><a href="/calibration_20220222.html" rel="bookmark"
+                                                  title="Permalink to 相机模型和相机标定">相机模型和相机标定</a></h2>
             
     
             <p>
@@ -230,25 +240,25 @@
 <nav class="toc-active" id="TOC" role="doc-toc">
 <h2 id="toc-title">目录</h2>
 <ul>
-<li><a class="nav-link active" data-scroll-target="#什麼是相機標定" href="#什麼是相機標定" id="toc-什麼是相機標定"><span class="header-section-number">1</span> 什麼是相機標定</a></li>
-<li><a class="nav-link" data-scroll-target="#相機坐標系和世界坐標系" href="#相機坐標系和世界坐標系" id="toc-相機坐標系和世界坐標系"><span class="header-section-number">2</span> 相機坐標系和世界坐標系</a></li>
-<li><a class="nav-link" data-scroll-target="#針孔相機模型" href="#針孔相機模型" id="toc-針孔相機模型"><span class="header-section-number">3</span> 針孔相機模型</a>
+<li><a class="nav-link active" data-scroll-target="#什麼是相機標定" href="#什麼是相機標定" id="toc-什麼是相機標定"><span class="header-section-number">1</span> 什么是相机标定</a></li>
+<li><a class="nav-link" data-scroll-target="#相機坐標系和世界坐標系" href="#相機坐標系和世界坐標系" id="toc-相機坐標系和世界坐標系"><span class="header-section-number">2</span> 相机坐标系和世界坐标系</a></li>
+<li><a class="nav-link" data-scroll-target="#針孔相機模型" href="#針孔相機模型" id="toc-針孔相機模型"><span class="header-section-number">3</span> 针孔相机模型</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#透視投影" href="#透視投影" id="toc-透視投影"><span class="header-section-number">3.1</span> 透視投影</a></li>
-<li><a class="nav-link" data-scroll-target="#鏡頭畸變" href="#鏡頭畸變" id="toc-鏡頭畸變"><span class="header-section-number">3.2</span> 鏡頭畸變</a></li>
+<li><a class="nav-link" data-scroll-target="#透視投影" href="#透視投影" id="toc-透視投影"><span class="header-section-number">3.1</span> 透视投影</a></li>
+<li><a class="nav-link" data-scroll-target="#鏡頭畸變" href="#鏡頭畸變" id="toc-鏡頭畸變"><span class="header-section-number">3.2</span> 镜头畸变</a></li>
 </ul></li>
-<li><a class="nav-link" data-scroll-target="#標定" href="#標定" id="toc-標定"><span class="header-section-number">4</span> 標定</a>
+<li><a class="nav-link" data-scroll-target="#標定" href="#標定" id="toc-標定"><span class="header-section-number">4</span> 标定</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#標定工具" href="#標定工具" id="toc-標定工具"><span class="header-section-number">4.1</span> 標定工具</a></li>
-<li><a class="nav-link" data-scroll-target="#標定流程" href="#標定流程" id="toc-標定流程"><span class="header-section-number">4.2</span> 標定流程</a></li>
-<li><a class="nav-link" data-scroll-target="#內外參的閉式解" href="#內外參的閉式解" id="toc-內外參的閉式解"><span class="header-section-number">4.3</span> 內外參的閉式解</a></li>
-<li><a class="nav-link" data-scroll-target="#求相機的畸變係數" href="#求相機的畸變係數" id="toc-求相機的畸變係數"><span class="header-section-number">4.4</span> 求相機的畸變係數</a></li>
+<li><a class="nav-link" data-scroll-target="#標定工具" href="#標定工具" id="toc-標定工具"><span class="header-section-number">4.1</span> 标定工具</a></li>
+<li><a class="nav-link" data-scroll-target="#標定流程" href="#標定流程" id="toc-標定流程"><span class="header-section-number">4.2</span> 标定流程</a></li>
+<li><a class="nav-link" data-scroll-target="#內外參的閉式解" href="#內外參的閉式解" id="toc-內外參的閉式解"><span class="header-section-number">4.3</span> 内外参的闭式解</a></li>
+<li><a class="nav-link" data-scroll-target="#求相機的畸變係數" href="#求相機的畸變係數" id="toc-求相機的畸變係數"><span class="header-section-number">4.4</span> 求相机的畸变系数</a></li>
 </ul></li>
-<li><a class="nav-link" data-scroll-target="#思考題" href="#思考題" id="toc-思考題"><span class="header-section-number">5</span> 思考題</a></li>
-<li><a class="nav-link" data-scroll-target="#附錄" href="#附錄" id="toc-附錄"><span class="header-section-number">6</span> 附錄</a>
+<li><a class="nav-link" data-scroll-target="#思考題" href="#思考題" id="toc-思考題"><span class="header-section-number">5</span> 思考题</a></li>
+<li><a class="nav-link" data-scroll-target="#附錄" href="#附錄" id="toc-附錄"><span class="header-section-number">6</span> 附录</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#標定算法的python實現" href="#標定算法的python實現" id="toc-標定算法的python實現"><span class="header-section-number">6.1</span> 標定算法的Python實現</a></li>
-<li><a class="nav-link" data-scroll-target="#版權信息" href="#版權信息" id="toc-版權信息"><span class="header-section-number">6.2</span> 版權信息</a></li>
+<li><a class="nav-link" data-scroll-target="#標定算法的python實現" href="#標定算法的python實現" id="toc-標定算法的python實現"><span class="header-section-number">6.1</span> 标定算法的Python实现</a></li>
+<li><a class="nav-link" data-scroll-target="#版權信息" href="#版權信息" id="toc-版權信息"><span class="header-section-number">6.2</span> 版权信息</a></li>
 </ul></li>
 </ul>
 </nav>
@@ -256,29 +266,29 @@
 <main class="content" id="quarto-document-content">
 
 <section class="level2" data-number="1" id="什麼是相機標定">
-<h2 class="anchored" data-anchor-id="什麼是相機標定" data-number="1"><span class="header-section-number">1</span> 什麼是相機標定</h2>
-<p>影響相機成像過程的因素有很多。一束光先是從光源出發，落在物體表面。而後它又經過物體表面的反射，進入相機，穿過鏡頭和光圈，最後落在感光芯片上。這個過程中，物體的形狀、方位、焦距、光圈數、感光芯片的大小、感光單元的分佈間距……許許多多參數會對最終的成像產生影響。</p>
-<p><strong>相機標定是求解相機參數的過程</strong>。相機的參數又分爲內參和外參。 <strong>內參</strong>包括相機的焦距、感光單元的間距、鏡頭畸變係數等。<strong>外參</strong>是相機相對於其它外部事物的位姿。一旦外參和內參是確定的，那我們就能確切地知道外部世界的某一個點發出的光線會落在圖像的哪個位置。因此，許多任務，例如雙目視覺、增強現實、立體匹配、單目3D目標檢測……都需要使用準確的相機內外參。</p>
-<p>內外參常常是無法直接精確測得的。我們無法直接用尺子測量鏡頭到感光芯片的距離，更無法用普通工具測量芯片上感光單元之間的間距（這是微米級別的尺寸），而鏡頭的畸變模型還帶來更多更復雜的因素。要如何精確地得出這些數值呢？</p>
-<p>首先，我們要建立相機的數學模型。 本文介紹常見的針孔相機模型。它用小孔成像來近似相機的成像過程。理解針孔相機模型，有助於學習其它相機模型，例如魚眼相機模型和線陣相機模型。</p>
-<p>相機模型建立後，我們用相機拍攝特定標定物，根據標定物的參數及成像效果，可以間接推斷出相機的各項參數。</p>
+<h2 class="anchored" data-anchor-id="什麼是相機標定" data-number="1"><span class="header-section-number">1</span> 什么是相机标定</h2>
+<p>影响相机成像过程的因素有很多。一束光先是从光源出发，落在物体表面。而后它又经过物体表面的反射，进入相机，穿过镜头和光圈，最后落在感光芯片上。这个过程中，物体的形状、方位、焦距、光圈数、感光芯片的大小、感光单元的分布间距……许许多多参数会对最终的成像产生影响。</p>
+<p><strong>相机标定是求解相机参数的过程</strong>。相机的参数又分为内参和外参。 <strong>内参</strong>包括相机的焦距、感光单元的间距、镜头畸变系数等。<strong>外参</strong>是相机相对于其它外部事物的位姿。一旦外参和内参是确定的，那我们就能确切地知道外部世界的某一个点发出的光线会落在图像的哪个位置。因此，许多任务，例如双目视觉、增强现实、立体匹配、单目3D目标检测……都需要使用准确的相机内外参。</p>
+<p>内外参常常是无法直接精确测得的。我们无法直接用尺子测量镜头到感光芯片的距离，更无法用普通工具测量芯片上感光单元之间的间距（这是微米级别的尺寸），而镜头的畸变模型还带来更多更复杂的因素。要如何精确地得出这些数值呢？</p>
+<p>首先，我们要建立相机的数学模型。 本文介绍常见的针孔相机模型。它用小孔成像来近似相机的成像过程。理解针孔相机模型，有助于学习其它相机模型，例如鱼眼相机模型和线阵相机模型。</p>
+<p>相机模型建立后，我们用相机拍摄特定标定物，根据标定物的参数及成像效果，可以间接推断出相机的各项参数。</p>
 </section>
 <section class="level2" data-number="2" id="相機坐標系和世界坐標系">
-<h2 class="anchored" data-anchor-id="相機坐標系和世界坐標系" data-number="2"><span class="header-section-number">2</span> 相機坐標系和世界坐標系</h2>
+<h2 class="anchored" data-anchor-id="相機坐標系和世界坐標系" data-number="2"><span class="header-section-number">2</span> 相机坐标系和世界坐标系</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img class="img-fluid figure-img" src="calibration_20220222/imgs/cam_model/coord_system.png"/></p>
-<figcaption>相機坐標系</figcaption>
+<p><img class="img-fluid figure-img" src="/assets/calibration_20220222/imgs/cam_model/coord_system.png"/></p>
+<figcaption>相机坐标系</figcaption>
 </figure>
 </div>
-<p>常見的<strong>相機坐標系</strong>如上面的圖所示。相機鏡頭朝前時，x軸朝右，y軸朝下，z軸朝前。</p>
-<p>當然，你也可以採用不一樣的坐標系設定。坐標系的定義不同不會影響相機模型和參數標定過程的數學本質，標定的方法也是一樣的。但採取”另類”的設計有時會帶來一些不必要的麻煩。</p>
-<p>與相機坐標系相對的是<strong>世界坐標系</strong>。世界坐標系的定義根據問題的不同而不同。它可以定義在某張標定板上，也可以定義在某個傳感器上。某點世界坐標系與相機坐標系上的坐標可以通過剛性變換來轉換。假設 <span class="math inline">\(\mathbf p_w\)</span> 是世界坐標系下的坐標，<span class="math inline">\(\mathbf p_c\)</span> 是相機坐標系下的坐標，那麼存在旋轉矩陣 <span class="math inline">\(\mathbf R\)</span> 和平移向量 <span class="math inline">\(\mathbf t\)</span> 使得</p>
+<p>常见的<strong>相机坐标系</strong>如上面的图所示。相机镜头朝前时，x轴朝右，y轴朝下，z轴朝前。</p>
+<p>当然，你也可以采用不一样的坐标系设定。坐标系的定义不同不会影响相机模型和参数标定过程的数学本质，标定的方法也是一样的。但采取”另类”的设计有时会带来一些不必要的麻烦。</p>
+<p>与相机坐标系相对的是<strong>世界坐标系</strong>。世界坐标系的定义根据问题的不同而不同。它可以定义在某张标定板上，也可以定义在某个传感器上。某点世界坐标系与相机坐标系上的坐标可以通过刚性变换来转换。假设 <span class="math inline">\(\mathbf p_w\)</span> 是世界坐标系下的坐标，<span class="math inline">\(\mathbf p_c\)</span> 是相机坐标系下的坐标，那么存在旋转矩阵 <span class="math inline">\(\mathbf R\)</span> 和平移向量 <span class="math inline">\(\mathbf t\)</span> 使得</p>
 <p><span class="math display">\[
 \mathbf p_c= \mathbf R\mathbf p_w + \mathbf t
 \]</span></p>
-<p>這裏的向量 <span class="math inline">\(\mathbf t=(t_x, t_y, t_z)^T\)</span>。旋轉矩陣 <span class="math inline">\(\mathbf R\)</span> 是三行三列的方陣。</p>
-<p>解釋一下旋轉矩陣的計算。假設旋轉的過程是繞着z軸旋轉角度 <span class="math inline">\(\gamma\)</span>，再繞y軸旋轉角度 <span class="math inline">\(\beta\)</span>，再繞x軸旋轉角度 <span class="math inline">\(\alpha\)</span>，那麼旋轉矩陣</p>
+<p>这里的向量 <span class="math inline">\(\mathbf t=(t_x, t_y, t_z)^T\)</span>。旋转矩阵 <span class="math inline">\(\mathbf R\)</span> 是三行三列的方阵。</p>
+<p>解释一下旋转矩阵的计算。假设旋转的过程是绕着z轴旋转角度 <span class="math inline">\(\gamma\)</span>，再绕y轴旋转角度 <span class="math inline">\(\beta\)</span>，再绕x轴旋转角度 <span class="math inline">\(\alpha\)</span>，那么旋转矩阵</p>
 <p><span class="math display">\[
 \mathbf R(\alpha, \beta, \gamma) =
 \left(\begin{array}{ccc}
@@ -297,55 +307,55 @@
 0 &amp; 0 &amp; 1
 \end{array}\right).
 \]</span></p>
-<p>所以，旋轉矩陣可以由3個旋轉角度決定。這三個角度被稱爲歐拉角。</p>
+<p>所以，旋转矩阵可以由3个旋转角度决定。这三个角度被称为欧拉角。</p>
 <blockquote class="blockquote">
-<p><strong>注意</strong>：旋轉角度、旋轉軸的順序不是唯一的。比如，也可以先繞 <span class="math inline">\(x\)</span> 軸旋轉一個角度，再繞 <span class="math inline">\(z\)</span> 軸旋轉，再繞 <span class="math inline">\(x\)</span> 軸旋轉。在具體的問題中，要注意歐拉角的定義。</p>
+<p><strong>注意</strong>：旋转角度、旋转轴的顺序不是唯一的。比如，也可以先绕 <span class="math inline">\(x\)</span> 轴旋转一个角度，再绕 <span class="math inline">\(z\)</span> 轴旋转，再绕 <span class="math inline">\(x\)</span> 轴旋转。在具体的问题中，要注意欧拉角的定义。</p>
 </blockquote>
-<p>總而言之，六元組 <span class="math inline">\((t_x, t_y, t_z, \alpha, \beta, \gamma)\)</span> 決定了參考坐標系，它們構成相機的<strong>外參</strong>。</p>
+<p>总而言之，六元组 <span class="math inline">\((t_x, t_y, t_z, \alpha, \beta, \gamma)\)</span> 决定了参考坐标系，它们构成相机的<strong>外参</strong>。</p>
 </section>
 <section class="level2" data-number="3" id="針孔相機模型">
-<h2 class="anchored" data-anchor-id="針孔相機模型" data-number="3"><span class="header-section-number">3</span> 針孔相機模型</h2>
+<h2 class="anchored" data-anchor-id="針孔相機模型" data-number="3"><span class="header-section-number">3</span> 针孔相机模型</h2>
 <section class="level3" data-number="3.1" id="透視投影">
-<h3 class="anchored" data-anchor-id="透視投影" data-number="3.1"><span class="header-section-number">3.1</span> 透視投影</h3>
-<p>接下來介紹針孔相機模型。</p>
+<h3 class="anchored" data-anchor-id="透視投影" data-number="3.1"><span class="header-section-number">3.1</span> 透视投影</h3>
+<p>接下来介绍针孔相机模型。</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img class="img-fluid figure-img" src="calibration_20220222/imgs/pinhole_imaging/pinhole_cam.png"/></p>
-<figcaption>針孔相機模型</figcaption>
+<p><img class="img-fluid figure-img" src="/assets/calibration_20220222/imgs/pinhole_imaging/pinhole_cam.png"/></p>
+<figcaption>针孔相机模型</figcaption>
 </figure>
 </div>
-<p>我們忽略光線所具有的”波”的性質。我們僅需知道，“光是沿直線傳播的”。那麼，如上圖所示物體上發出的光只能經過小孔落在成像平面上。經過小孔，上方的光線落在下面，下方的光線落在上面。小孔成像所成的是倒立的實像。</p>
-<p>雖然小孔成像在物理上是這樣解釋的，但是，計算機從業者卻常用另外的圖示來表達這一過程。</p>
+<p>我们忽略光线所具有的”波”的性质。我们仅需知道，“光是沿直线传播的”。那么，如上图所示物体上发出的光只能经过小孔落在成像平面上。经过小孔，上方的光线落在下面，下方的光线落在上面。小孔成像所成的是倒立的实像。</p>
+<p>虽然小孔成像在物理上是这样解释的，但是，计算机从业者却常用另外的图示来表达这一过程。</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img class="img-fluid figure-img" src="calibration_20220222/imgs/pinhole_imaging/pinhole_cam_2.png"/></p>
-<figcaption>小孔成像的另一種表示法</figcaption>
+<p><img class="img-fluid figure-img" src="/assets/calibration_20220222/imgs/pinhole_imaging/pinhole_cam_2.png"/></p>
+<figcaption>小孔成像的另一种表示法</figcaption>
 </figure>
 </div>
-<p>在上圖中，你可以看到對象物體和所成像都畫在小孔（又被稱爲主點）的同一側，並且直接繪製正像。你可能會問，這種事在物理上怎麼可能發生呢？</p>
-<p>這在物理上當然是不合理的。之所以計算機的從業者這樣繪圖，只是因爲方便。這種畫法因爲能節省作圖空間，且避免了麻煩的坐標系旋轉而十分常見。通過避免坐標旋轉，可以簡化數學運算。</p>
-<p>小孔成像的原理可以很容易用數學公式描述。假設相機坐標系中有一點 <span class="math inline">\(\mathbf p_c=(x_c, y_c, z_c)^T\)</span>，這個點發出的光線經過了小孔，那麼可以通過如下公式求得成像點的位置：</p>
+<p>在上图中，你可以看到对象物体和所成像都画在小孔（又被称为主点）的同一侧，并且直接绘制正像。你可能会问，这种事在物理上怎么可能发生呢？</p>
+<p>这在物理上当然是不合理的。之所以计算机的从业者这样绘图，只是因为方便。这种画法因为能节省作图空间，且避免了麻烦的坐标系旋转而十分常见。通过避免坐标旋转，可以简化数学运算。</p>
+<p>小孔成像的原理可以很容易用数学公式描述。假设相机坐标系中有一点 <span class="math inline">\(\mathbf p_c=(x_c, y_c, z_c)^T\)</span>，这个点发出的光线经过了小孔，那么可以通过如下公式求得成像点的位置：</p>
 <p><span class="math display">\[
 x = \frac{x_c f}{z_c},  y = \frac{y_c f}{z_c}.
 \]</span></p>
-<p>其中 <span class="math inline">\(f\)</span> 是小孔到成像平面的距離。下面的圖或許有助於你理解該公式。從圖中我們可以看到，成像點總是位於 <span class="math inline">\(z = f\)</span> 的平面上，並且與原點 <span class="math inline">\(\mathbf o\)</span> 和被成像點 <span class="math inline">\(\mathbf p_c\)</span> 共線。因此，我們只須求出直線 <span class="math inline">\(\mathbf o \mathbf p_c\)</span> 與成像平面的交點，也就得到了成像點的坐標。</p>
+<p>其中 <span class="math inline">\(f\)</span> 是小孔到成像平面的距离。下面的图或许有助于你理解该公式。从图中我们可以看到，成像点总是位于 <span class="math inline">\(z = f\)</span> 的平面上，并且与原点 <span class="math inline">\(\mathbf o\)</span> 和被成像点 <span class="math inline">\(\mathbf p_c\)</span> 共线。因此，我们只须求出直线 <span class="math inline">\(\mathbf o \mathbf p_c\)</span> 与成像平面的交点，也就得到了成像点的坐标。</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img class="img-fluid figure-img" src="calibration_20220222/imgs/proj_transform/proj_transform.svg"/></p>
-<figcaption>投影變換的幾何圖示</figcaption>
+<p><img class="img-fluid figure-img" src="/assets/calibration_20220222/imgs/proj_transform/proj_transform.svg"/></p>
+<figcaption>投影变换的几何图示</figcaption>
 </figure>
 </div>
-<p>在計算機視覺應用中，圖像會被離散化爲以像素爲單位的矩陣。要將 <span class="math inline">\(x\)</span> 和 <span class="math inline">\(y\)</span> 坐標同像素的行列對應起來，還需要在成像公式中加入縮放係數和偏移量：</p>
+<p>在计算机视觉应用中，图像会被离散化为以像素为单位的矩阵。要将 <span class="math inline">\(x\)</span> 和 <span class="math inline">\(y\)</span> 坐标同像素的行列对应起来，还需要在成像公式中加入缩放系数和偏移量：</p>
 <p><span class="math display">\[
 c = \frac{x_c f}{z_c s_x} + c_x,  r = \frac{y_c f}{z_c s_y} + c_y.
 \]</span></p>
-<p>這裏 <span class="math inline">\(s_x\)</span> 和 <span class="math inline">\(s_y\)</span> 就是感光芯片陣列在橫向和縱向上的間距。 這樣，通過這個公式，我們就知道點 <span class="math inline">\(\mathbf p_c\)</span> 落在圖像 <span class="math inline">\(r\)</span> 行 <span class="math inline">\(c\)</span> 列的位置。</p>
-<p>令 <span class="math inline">\(f_x = f / s_x\)</span>，以及 <span class="math inline">\(f_y = f / s_y\)</span>，則有</p>
+<p>这里 <span class="math inline">\(s_x\)</span> 和 <span class="math inline">\(s_y\)</span> 就是感光芯片阵列在横向和纵向上的间距。 这样，通过这个公式，我们就知道点 <span class="math inline">\(\mathbf p_c\)</span> 落在图像 <span class="math inline">\(r\)</span> 行 <span class="math inline">\(c\)</span> 列的位置。</p>
+<p>令 <span class="math inline">\(f_x = f / s_x\)</span>，以及 <span class="math inline">\(f_y = f / s_y\)</span>，则有</p>
 <p><span class="math display">\[
 c = \frac{x_c f_x}{z_c} + c_x,  r = \frac{y_c f_y}{z_c} + c_y.
 \]</span></p>
-<p>對於市面上的相機，一般都有 <span class="math inline">\(s_x=s_y\)</span>，於是 <span class="math inline">\(f_x = f_y\)</span>。一種 <span class="math inline">\(s_x\neq s_y\)</span> 的特殊情況（見文獻<a class="footnote-ref" href="#fn1" id="fnref1" role="doc-noteref"><sup>1</sup></a> 71頁的2.3.1節），是採集卡的時鐘頻率與攝像機時鐘頻率不一致從而導致像素橫縱比率改變。這種情形比較少見。</p>
-<p>這兩個公式可以轉寫爲方便的矩陣乘法的形式：</p>
+<p>对于市面上的相机，一般都有 <span class="math inline">\(s_x=s_y\)</span>，于是 <span class="math inline">\(f_x = f_y\)</span>。一种 <span class="math inline">\(s_x\neq s_y\)</span> 的特殊情况（见文献<a class="footnote-ref" href="#fn1" id="fnref1" role="doc-noteref"><sup>1</sup></a> 71页的2.3.1节），是采集卡的时钟频率与摄像机时钟频率不一致从而导致像素横纵比率改变。这种情形比较少见。</p>
+<p>这两个公式可以转写为方便的矩阵乘法的形式：</p>
 <p><span class="math display">\[
 (c',r', z_c)^T =
 \left(
@@ -366,14 +376,14 @@ x_c\\ y_c\\ z_c \\
 \end{array}
 \right)
 \]</span></p>
-<p>其中 <span class="math inline">\(\mathbf P\)</span> 被稱爲投影矩陣，<span class="math inline">\(c'\)</span>、<span class="math inline">\(r'\)</span> 是橫縱坐標的分子，而 <span class="math inline">\(z_c\)</span> 是它們公共的分母：</p>
+<p>其中 <span class="math inline">\(\mathbf P\)</span> 被称为投影矩阵，<span class="math inline">\(c'\)</span>、<span class="math inline">\(r'\)</span> 是横纵坐标的分子，而 <span class="math inline">\(z_c\)</span> 是它们公共的分母：</p>
 <p><span class="math display">\[
 c = \frac{c'}{z_c}
 \]</span></p>
 <p><span class="math display">\[
 r = \frac{r'}{z_c}
 \]</span></p>
-<p>結合內參和外參，則成像點的計算公式是：</p>
+<p>结合内参和外参，则成像点的计算公式是：</p>
 <p><span class="math display">\[
 s\left(
 \begin{array}{c}
@@ -390,22 +400,22 @@ x_w\\ y_w\\ z_w\\ 1
 \right)
 \tag{1}
 \]</span></p>
-<p>其中 <span class="math inline">\(r_i\)</span> 是矩陣 <span class="math inline">\(\mathbf R\)</span> 的第i列。</p>
+<p>其中 <span class="math inline">\(r_i\)</span> 是矩阵 <span class="math inline">\(\mathbf R\)</span> 的第i列。</p>
 </section>
 <section class="level3" data-number="3.2" id="鏡頭畸變">
-<h3 class="anchored" data-anchor-id="鏡頭畸變" data-number="3.2"><span class="header-section-number">3.2</span> 鏡頭畸變</h3>
-<p>對於大多數鏡頭而言，它們的畸變都可以被近似爲徑向畸變。</p>
+<h3 class="anchored" data-anchor-id="鏡頭畸變" data-number="3.2"><span class="header-section-number">3.2</span> 镜头畸变</h3>
+<p>对于大多数镜头而言，它们的畸变都可以被近似为径向畸变。</p>
 <div class="quarto-float quarto-figure quarto-figure-center anchored" id="fig-barrel-distortion">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-barrel-distortion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img class="img-fluid figure-img" src="calibration_20220222/imgs/barrel_distortion/img.png"/>
+<img class="img-fluid figure-img" src="/assets/calibration_20220222/imgs/barrel_distortion/img.png"/>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-barrel-distortion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure 1: 桶形畸變
+Figure 1: 桶形畸变
 </figcaption>
 </figure>
 </div>
-<p>徑向畸變：</p>
+<p>径向畸变：</p>
 <p><span class="math display">\[
 \left(
 \begin{array}{c}
@@ -421,36 +431,36 @@ u \\ v
 \right)
 \]</span></p>
 <blockquote class="blockquote">
-<p><strong>注意</strong>：這是Halcon庫採用的畸變公式。不同的程序庫或文獻可能使用不同的畸變公式。例如，OpenCV有一套更復雜的<a href="https://docs.opencv.org/3.4.2/da/d54/group__imgproc__transform.html#ga7dfb72c9cf9780a347fbe3d1c47e5d5a">畸變描述方式</a>。 它們的共同特徵是用非線性函數來表示畸變。</p>
-<p>昂貴的工業相機可以使用簡單的畸變模型，而便宜的網絡相機可能需要使用複雜的畸變模型。</p>
+<p><strong>注意</strong>：这是Halcon库采用的畸变公式。不同的程序库或文献可能使用不同的畸变公式。例如，OpenCV有一套更复杂的<a href="https://docs.opencv.org/3.4.2/da/d54/group__imgproc__transform.html#ga7dfb72c9cf9780a347fbe3d1c47e5d5a">畸变描述方式</a>。 它们的共同特征是用非线性函数来表示畸变。</p>
+<p>昂贵的工业相机可以使用简单的畸变模型，而便宜的网络相机可能需要使用复杂的畸变模型。</p>
 </blockquote>
 </section>
 </section>
 <section class="level2" data-number="4" id="標定">
-<h2 class="anchored" data-anchor-id="標定" data-number="4"><span class="header-section-number">4</span> 標定</h2>
-<p>標定就是求解相機內外參的過程。對於針孔相機模型，我們有內參數 <span class="math inline">\((\kappa, f_x, f_y, c_x, c_y)\)</span>，外參數 <span class="math inline">\((\alpha, \beta, \gamma, t_x, t_y, t_z)\)</span>。 標定時我們需要拍攝多張標定板的圖像。雖然相機的內參是固定的，但每次拍攝，標定板的位置都不一樣，所以<strong>每次拍攝都產生一組待解的外參</strong>。總的待解參數的量是 <span class="math inline">\(\text{內參數量}+\text{外參數量}\times\text{圖片數量}\)</span>。</p>
+<h2 class="anchored" data-anchor-id="標定" data-number="4"><span class="header-section-number">4</span> 标定</h2>
+<p>标定就是求解相机内外参的过程。对于针孔相机模型，我们有内参数 <span class="math inline">\((\kappa, f_x, f_y, c_x, c_y)\)</span>，外参数 <span class="math inline">\((\alpha, \beta, \gamma, t_x, t_y, t_z)\)</span>。 标定时我们需要拍摄多张标定板的图像。虽然相机的内参是固定的，但每次拍摄，标定板的位置都不一样，所以<strong>每次拍摄都产生一组待解的外参</strong>。总的待解参数的量是 <span class="math inline">\(\text{内参数量}+\text{外参数量}\times\text{图片数量}\)</span>。</p>
 <section class="level3" data-number="4.1" id="標定工具">
-<h3 class="anchored" data-anchor-id="標定工具" data-number="4.1"><span class="header-section-number">4.1</span> 標定工具</h3>
-<p>我們使用張氏標定法來完成標定。需要使用標定板這一工具。</p>
+<h3 class="anchored" data-anchor-id="標定工具" data-number="4.1"><span class="header-section-number">4.1</span> 标定工具</h3>
+<p>我们使用张氏标定法来完成标定。需要使用标定板这一工具。</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img class="img-fluid figure-img" src="calibration_20220222/imgs/man_with_calibration_board/img.png"/></p>
-<figcaption>手持3x4標定板的人</figcaption>
+<p><img class="img-fluid figure-img" src="/assets/calibration_20220222/imgs/man_with_calibration_board/img.png"/></p>
+<figcaption>手持3x4标定板的人</figcaption>
 </figure>
 </div>
-<p>標定板是黑白相間的方格子，這種被稱爲”棋盤格標定板”。材質有A4紙的、鋁合金的，也有玻璃制的。材質決定了標定板的精度，也影響標定精度。如果你的應用場景對標定精度的要求很高，你可能需要選擇一種昂貴的材料，而不是簡單地用A4紙打印一張標定板。</p>
-<p>我們檢測的是棋盤格標定板上的角點。角點的個數最好是奇數個x偶數個。圖案最好不是旋轉對稱的。</p>
-<p>也有圓形圖案的標定板。但我更喜歡棋盤格圖案，因爲<strong>圓形的投影中心不一定是圓形的中心</strong>，這會給檢測帶來麻煩。另外，角點檢測也比邊緣檢測準確，後者容易受光照影響而發生偏移。橢圓擬合的準確性依賴於邊緣檢測，因此拍照時必須控制好光照。</p>
+<p>标定板是黑白相间的方格子，这种被称为”棋盘格标定板”。材质有A4纸的、铝合金的，也有玻璃制的。材质决定了标定板的精度，也影响标定精度。如果你的应用场景对标定精度的要求很高，你可能需要选择一种昂贵的材料，而不是简单地用A4纸打印一张标定板。</p>
+<p>我们检测的是棋盘格标定板上的角点。角点的个数最好是奇数个x偶数个。图案最好不是旋转对称的。</p>
+<p>也有圆形图案的标定板。但我更喜欢棋盘格图案，因为<strong>圆形的投影中心不一定是圆形的中心</strong>，这会给检测带来麻烦。另外，角点检测也比边缘检测准确，后者容易受光照影响而发生偏移。椭圆拟合的准确性依赖于边缘检测，因此拍照时必须控制好光照。</p>
 </section>
 <section class="level3" data-number="4.2" id="標定流程">
-<h3 class="anchored" data-anchor-id="標定流程" data-number="4.2"><span class="header-section-number">4.2</span> 標定流程</h3>
-<p>標定時，我們從多個方位拍攝標定板，產生若干圖像（例如15張，30張）。</p>
-<p>拍好照片後，可以使用廣爲人知、影響深遠的張氏標定法<a class="footnote-ref" href="#fn2" id="fnref2" role="doc-noteref"><sup>2</sup></a>求解相機內外參。</p>
+<h3 class="anchored" data-anchor-id="標定流程" data-number="4.2"><span class="header-section-number">4.2</span> 标定流程</h3>
+<p>标定时，我们从多个方位拍摄标定板，产生若干图像（例如15张，30张）。</p>
+<p>拍好照片后，可以使用广为人知、影响深远的张氏标定法<a class="footnote-ref" href="#fn2" id="fnref2" role="doc-noteref"><sup>2</sup></a>求解相机内外参。</p>
 </section>
 <section class="level3" data-number="4.3" id="內外參的閉式解">
-<h3 class="anchored" data-anchor-id="內外參的閉式解" data-number="4.3"><span class="header-section-number">4.3</span> 內外參的閉式解</h3>
-<p>先從簡單的情況着手——假設不存在畸變，此時問題有閉式解。</p>
-<p>我們需要做的只是求解線性變換：</p>
+<h3 class="anchored" data-anchor-id="內外參的閉式解" data-number="4.3"><span class="header-section-number">4.3</span> 内外参的闭式解</h3>
+<p>先从简单的情况着手——假设不存在畸变，此时问题有闭式解。</p>
+<p>我们需要做的只是求解线性变换：</p>
 <p><span class="math display">\[
 s\left(
 \begin{array}{c}
@@ -466,7 +476,7 @@ x_w\\ y_w\\ z_w\\ 1
 \end{array}
 \right)
 \]</span></p>
-<p>注意標定板是平面，所以 <span class="math inline">\(z_w = 0\)</span>，上式化簡爲</p>
+<p>注意标定板是平面，所以 <span class="math inline">\(z_w = 0\)</span>，上式化简为</p>
 <p><span class="math display">\[
 s\left(
 \begin{array}{c}
@@ -482,9 +492,9 @@ x_w\\ y_w\\ 1
 \end{array}
 \right)
 \]</span></p>
-<p>令 <span class="math inline">\(\mathbf H = \mathbf P(\mathbf r_1, \mathbf r_2 , \mathbf t)\)</span>，上式可以寫爲 <span class="math inline">\(\tilde{\mathbf m} = \mathbf H \tilde{\mathbf M}\)</span>，其中 <span class="math inline">\(\tilde{\mathbf m}\)</span> 表示點在圖像上的投影的齊次坐標，<span class="math inline">\(\tilde{\mathbf M}\)</span> 表示點在標定板上的坐標。 只要標定板上的點足夠多，那麼就可以用最小二乘法求得 <span class="math inline">\(\mathbf H\)</span>。</p>
-<p>又令 <span class="math inline">\(\mathbf H = \left[\mathbf h_1, \mathbf h_2, \mathbf h_3\right]\)</span>，其中 <span class="math inline">\(\mathbf h_i\)</span> 是其第i列的三維向量。</p>
-<p>由於R是單位正交陣，所以 <span class="math inline">\(r_1\)</span>, <span class="math inline">\(r_2\)</span> 是相互正交的單位向量，故而</p>
+<p>令 <span class="math inline">\(\mathbf H = \mathbf P(\mathbf r_1, \mathbf r_2 , \mathbf t)\)</span>，上式可以写为 <span class="math inline">\(\tilde{\mathbf m} = \mathbf H \tilde{\mathbf M}\)</span>，其中 <span class="math inline">\(\tilde{\mathbf m}\)</span> 表示点在图像上的投影的齐次坐标，<span class="math inline">\(\tilde{\mathbf M}\)</span> 表示点在标定板上的坐标。 只要标定板上的点足够多，那么就可以用最小二乘法求得 <span class="math inline">\(\mathbf H\)</span>。</p>
+<p>又令 <span class="math inline">\(\mathbf H = \left[\mathbf h_1, \mathbf h_2, \mathbf h_3\right]\)</span>，其中 <span class="math inline">\(\mathbf h_i\)</span> 是其第i列的三维向量。</p>
+<p>由于R是单位正交阵，所以 <span class="math inline">\(r_1\)</span>, <span class="math inline">\(r_2\)</span> 是相互正交的单位向量，故而</p>
 <p><span class="math display">\[
 \mathbf h_1^T \mathbf P^{-T} \mathbf P^{-1} \mathbf h_2 = 0
 \tag{2}
@@ -501,8 +511,8 @@ B_{12} &amp; B_{22} &amp; B_{23} \\
 B_{13} &amp; B_{23} &amp; B_{33} \\
 \end{array}\right)
 \]</span></p>
-<p>其中 <span class="math inline">\(\lambda\)</span> 是一個任意的縮放係數。<span class="math inline">\(\mathbf B\)</span> 是一個對稱矩陣。注意到由於本文對 <span class="math inline">\(\mathbf P\)</span> 的定義，<span class="math inline">\(B_{12}=0\)</span>。 所以 <span class="math inline">\(\mathbf B\)</span> 可以由六維向量 <span class="math inline">\(\mathbf b = \left(B_{11}, B_{22}, B_{13}, B_{23}, B_{33}\right)^T\)</span> 決定。</p>
-<p>設 <span class="math inline">\(\mathbf h_i = (h_{i1}, h_{i2}, h_{i3})^T\)</span> 是 <span class="math inline">\(\mathbf H\)</span> 的第i列，那麼，</p>
+<p>其中 <span class="math inline">\(\lambda\)</span> 是一个任意的缩放系数。<span class="math inline">\(\mathbf B\)</span> 是一个对称矩阵。注意到由于本文对 <span class="math inline">\(\mathbf P\)</span> 的定义，<span class="math inline">\(B_{12}=0\)</span>。 所以 <span class="math inline">\(\mathbf B\)</span> 可以由六维向量 <span class="math inline">\(\mathbf b = \left(B_{11}, B_{22}, B_{13}, B_{23}, B_{33}\right)^T\)</span> 决定。</p>
+<p>设 <span class="math inline">\(\mathbf h_i = (h_{i1}, h_{i2}, h_{i3})^T\)</span> 是 <span class="math inline">\(\mathbf H\)</span> 的第i列，那么，</p>
 <p><span class="math display">\[
 \mathbf h_i^T \mathbf{B} \mathbf h_j = \mathbf v_{ij}^T \mathbf b,
 \]</span></p>
@@ -510,19 +520,19 @@ B_{13} &amp; B_{23} &amp; B_{33} \\
 <p><span class="math display">\[
 \mathbf v_{ij} = (h_{i1}h_{j1}, h_{i2}h_{j2}, h_{i3}h_{j1} + h_{i1} h _{j3}, h_{i3}h_{j2} + h_{i2}h_{j3}, h_{i3}h_{j3})
 \]</span></p>
-<p>於是，公式 (2)、(3) 中的約束可以轉化爲如下線性約束：</p>
+<p>于是，公式 (2)、(3) 中的约束可以转化为如下线性约束：</p>
 <p><span class="math display">\[
 \left(\begin{array}{c}
 \mathbf v_{12}^T \\ (\mathbf v_{11} - \mathbf v_{12}) ^T
 \end{array}
 \right) \mathbf b = \mathbf 0
 \]</span></p>
-<p>假設我們拍攝了n張圖片，那麼將n個這樣的公式堆疊起來，就得到</p>
+<p>假设我们拍摄了n张图片，那么将n个这样的公式堆叠起来，就得到</p>
 <p><span class="math display">\[
 \mathbf V \mathbf b = \mathbf 0
 \]</span></p>
-<p><span class="math inline">\(\mathbf V\)</span> 是由 <span class="math inline">\(\mathbf H\)</span> 決定的，可以通過單張圖像求得，而 <span class="math inline">\(\mathbf b\)</span> 是由相機的內參決定的。我們要求得 <span class="math inline">\(\mathbf b\)</span>。可以用著名的線性最小二乘法求解這個問題。只要數據點足夠多，則這個問題有閉式解。</p>
-<p>一旦 <span class="math inline">\(\mathbf b\)</span> 得解，那麼我們可以恢復出相機的內參。可以證明</p>
+<p><span class="math inline">\(\mathbf V\)</span> 是由 <span class="math inline">\(\mathbf H\)</span> 决定的，可以通过单张图像求得，而 <span class="math inline">\(\mathbf b\)</span> 是由相机的内参决定的。我们要求得 <span class="math inline">\(\mathbf b\)</span>。可以用著名的线性最小二乘法求解这个问题。只要数据点足够多，则这个问题有闭式解。</p>
+<p>一旦 <span class="math inline">\(\mathbf b\)</span> 得解，那么我们可以恢复出相机的内参。可以证明</p>
 <p><span class="math display">\[
 \begin{aligned}
 c_y &amp;= - B_{11} B_{23} / (B_{11}B_{22})           \\
@@ -532,49 +542,49 @@ f_y &amp;= \sqrt{\lambda B_{11} / (B_{11}B_{22})}                     \\
 c_x &amp;= - B_{13} \alpha^2 / \lambda
 \end{aligned}
 \]</span></p>
-<p>接下來，各張圖像的外參也可依次求得。</p>
+<p>接下来，各张图像的外参也可依次求得。</p>
 <p><span class="math display">\[
 \mathbf r_1 = \lambda \mathbf A^{-1}\mathbf h_1, \mathbf r_2 = \lambda \mathbf A^{-1} \mathbf h_2
 , \mathbf r_3 = \mathbf r_1 \times \mathbf r_2, \mathbf t = \lambda \mathbf A ^{-1} \mathbf h_3
 \]</span></p>
-<p>注意，這裏求解出的旋轉矩陣可能不是單位正交矩陣，需要用SVD分解的方法將其轉變爲單位正交陣。</p>
-<p>總結一下本小節的內容：假設相機沒有畸變，那麼可以先求得每張圖像對應的單應性變換矩陣 <span class="math inline">\(\mathbf H\)</span>，然後，可以依次求得相機內外參。這種情況下，內外參數的解是閉式解。</p>
+<p>注意，这里求解出的旋转矩阵可能不是单位正交矩阵，需要用SVD分解的方法将其转变为单位正交阵。</p>
+<p>总结一下本小节的内容：假设相机没有畸变，那么可以先求得每张图像对应的单应性变换矩阵 <span class="math inline">\(\mathbf H\)</span>，然后，可以依次求得相机内外参。这种情况下，内外参数的解是闭式解。</p>
 </section>
 <section class="level3" data-number="4.4" id="求相機的畸變係數">
-<h3 class="anchored" data-anchor-id="求相機的畸變係數" data-number="4.4"><span class="header-section-number">4.4</span> 求相機的畸變係數</h3>
-<p>上一節，我們求解了相機的內外參。但這種解法存在幾個問題：</p>
+<h3 class="anchored" data-anchor-id="求相機的畸變係數" data-number="4.4"><span class="header-section-number">4.4</span> 求相机的畸变系数</h3>
+<p>上一节，我们求解了相机的内外参。但这种解法存在几个问题：</p>
 <ol type="1">
-<li>我們假設相機沒有畸變；</li>
-<li>我們通過最小二乘來求解問題。但這裏應用的最小二乘所最小化的距離度量<strong>沒有實際的物理意義</strong>。</li>
+<li>我们假设相机没有畸变；</li>
+<li>我们通过最小二乘来求解问题。但这里应用的最小二乘所最小化的距离度量<strong>没有实际的物理意义</strong>。</li>
 </ol>
-<p>所以，張氏標定法用上一節所介紹的方法求得的解作爲初始解，用LM算法繼續優化該解。目標函數爲：</p>
+<p>所以，张氏标定法用上一节所介绍的方法求得的解作为初始解，用LM算法继续优化该解。目标函数为：</p>
 <p><span class="math display">\[
 \sum_{i} \sum_{j} \left\| m_{ij} - \phi(\mathbf P, \mathbf R_i \mathbf t_i, \mathbf M_j)\right\| ^2
 \]</span></p>
-<p>其中 <span class="math inline">\(\phi\)</span> 是考慮了相機畸變的非線性投影函數，解決了問題1。 新的目標函數旨在最小化投影誤差，是具有實際物理意義的，解決了問題2。</p>
+<p>其中 <span class="math inline">\(\phi\)</span> 是考虑了相机畸变的非线性投影函数，解决了问题1。 新的目标函数旨在最小化投影误差，是具有实际物理意义的，解决了问题2。</p>
 </section>
 </section>
 <section class="level2" data-number="5" id="思考題">
-<h2 class="anchored" data-anchor-id="思考題" data-number="5"><span class="header-section-number">5</span> 思考題</h2>
-<p><strong>一張標定板最少應該有多少個點？至少應當拍攝多少張標定板圖像？</strong></p>
-<p>標定板的點數至少應該使得 <span class="math inline">\(H\)</span> 可解。而三維方陣 <span class="math inline">\(H\)</span> 作爲單應性變換，有8個自由度。 標定板的每個點都可以提供兩行投影方程，因此如果有四個點，則理論上 <span class="math inline">\(H\)</span> 可解。因爲 <span class="math inline">\(\mathbf V\)</span> 是 <span class="math inline">\(2n\)</span> 行的矩陣，而內參（不包括畸變係數，分別是 <span class="math inline">\(f_x\)</span>、<span class="math inline">\(f_y\)</span>、<span class="math inline">\(c_x\)</span>、<span class="math inline">\(c_y\)</span>）有4個，故而理論上圖片張數 <span class="math inline">\(n\geq 2\)</span> 時問題可解。</p>
-<p>當然，實際上爲了獲得較好的精度，我們會適當取多一些點，多幾張圖片。實踐中，如果點數、圖片數不夠多，解的精度是很差的。</p>
+<h2 class="anchored" data-anchor-id="思考題" data-number="5"><span class="header-section-number">5</span> 思考题</h2>
+<p><strong>一张标定板最少应该有多少个点？至少应当拍摄多少张标定板图像？</strong></p>
+<p>标定板的点数至少应该使得 <span class="math inline">\(H\)</span> 可解。而三维方阵 <span class="math inline">\(H\)</span> 作为单应性变换，有8个自由度。 标定板的每个点都可以提供两行投影方程，因此如果有四个点，则理论上 <span class="math inline">\(H\)</span> 可解。因为 <span class="math inline">\(\mathbf V\)</span> 是 <span class="math inline">\(2n\)</span> 行的矩阵，而内参（不包括畸变系数，分别是 <span class="math inline">\(f_x\)</span>、<span class="math inline">\(f_y\)</span>、<span class="math inline">\(c_x\)</span>、<span class="math inline">\(c_y\)</span>）有4个，故而理论上图片张数 <span class="math inline">\(n\geq 2\)</span> 时问题可解。</p>
+<p>当然，实际上为了获得较好的精度，我们会适当取多一些点，多几张图片。实践中，如果点数、图片数不够多，解的精度是很差的。</p>
 </section>
 <section class="level2" data-number="6" id="附錄">
-<h2 class="anchored" data-anchor-id="附錄" data-number="6"><span class="header-section-number">6</span> 附錄</h2>
+<h2 class="anchored" data-anchor-id="附錄" data-number="6"><span class="header-section-number">6</span> 附录</h2>
 <section class="level3" data-number="6.1" id="標定算法的python實現">
-<h3 class="anchored" data-anchor-id="標定算法的python實現" data-number="6.1"><span class="header-section-number">6.1</span> 標定算法的Python實現</h3>
-<p>OpenCV/Halcon等庫提供了標定用的函數，可以非常方便的用Python或者C++調用。儘管如此，不同的程序庫使用的相機模型有略微的差別。只有真正瞭解相機模型，理解每一個參數，才能正確地使用它們。</p>
-<p>參考Halcon的資料<a class="footnote-ref" href="#fn3" id="fnref3" role="doc-noteref"><sup>3</sup></a>，我用Python實現了一份標定算法。經測試，標定結果同Halcon的標定算法所產生的結果一致（誤差小於0.01）。這份代碼對於理解Halcon的相機模型、標定原理可能有幫助，僅供參考。</p>
+<h3 class="anchored" data-anchor-id="標定算法的python實現" data-number="6.1"><span class="header-section-number">6.1</span> 标定算法的Python实现</h3>
+<p>OpenCV/Halcon等库提供了标定用的函数，可以非常方便的用Python或者C++调用。尽管如此，不同的程序库使用的相机模型有略微的差别。只有真正了解相机模型，理解每一个参数，才能正确地使用它们。</p>
+<p>参考Halcon的资料<a class="footnote-ref" href="#fn3" id="fnref3" role="doc-noteref"><sup>3</sup></a>，我用Python实现了一份标定算法。经测试，标定结果同Halcon的标定算法所产生的结果一致（误差小于0.01）。这份代码对于理解Halcon的相机模型、标定原理可能有帮助，仅供参考。</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a><span class="im">import</span> cv2 <span class="im">as</span> cv</span>
 <span id="cb1-3"><a aria-hidden="true" href="#cb1-3" tabindex="-1"></a></span>
 <span id="cb1-4"><a aria-hidden="true" href="#cb1-4" tabindex="-1"></a>sin, cos <span class="op">=</span> np.sin, np.cos</span>
 <span id="cb1-5"><a aria-hidden="true" href="#cb1-5" tabindex="-1"></a></span>
 <span id="cb1-6"><a aria-hidden="true" href="#cb1-6" tabindex="-1"></a></span>
-<span id="cb1-7"><a aria-hidden="true" href="#cb1-7" tabindex="-1"></a><span class="co"># 旋轉矩陣分解爲歐拉角</span></span>
-<span id="cb1-8"><a aria-hidden="true" href="#cb1-8" tabindex="-1"></a><span class="co"># 該函數只能得到其中一種特解</span></span>
-<span id="cb1-9"><a aria-hidden="true" href="#cb1-9" tabindex="-1"></a><span class="co"># 參考：https://www.geometrictools.com/Documentation/EulerAngles.pdf</span></span>
+<span id="cb1-7"><a aria-hidden="true" href="#cb1-7" tabindex="-1"></a><span class="co"># 旋转矩阵分解为欧拉角</span></span>
+<span id="cb1-8"><a aria-hidden="true" href="#cb1-8" tabindex="-1"></a><span class="co"># 该函数只能得到其中一种特解</span></span>
+<span id="cb1-9"><a aria-hidden="true" href="#cb1-9" tabindex="-1"></a><span class="co"># 参考：https://www.geometrictools.com/Documentation/EulerAngles.pdf</span></span>
 <span id="cb1-10"><a aria-hidden="true" href="#cb1-10" tabindex="-1"></a><span class="kw">def</span> rotate_matrix_factorize(mat):</span>
 <span id="cb1-11"><a aria-hidden="true" href="#cb1-11" tabindex="-1"></a>    <span class="cf">assert</span>(mat.shape <span class="op">==</span> (<span class="dv">3</span>, <span class="dv">3</span>))</span>
 <span id="cb1-12"><a aria-hidden="true" href="#cb1-12" tabindex="-1"></a>    eps <span class="op">=</span> np.finfo(mat.dtype).eps</span>
@@ -740,14 +750,14 @@ c_x &amp;= - B_{13} \alpha^2 / \lambda
 <span id="cb1-172"><a aria-hidden="true" href="#cb1-172" tabindex="-1"></a>    cell_width <span class="op">=</span> params[<span class="st">'cell width'</span>]</span>
 <span id="cb1-173"><a aria-hidden="true" href="#cb1-173" tabindex="-1"></a>    image_count <span class="op">=</span> grids.shape[<span class="dv">0</span>]</span>
 <span id="cb1-174"><a aria-hidden="true" href="#cb1-174" tabindex="-1"></a></span>
-<span id="cb1-175"><a aria-hidden="true" href="#cb1-175" tabindex="-1"></a>    <span class="co"># 計算世界坐標系中的標定板坐標</span></span>
+<span id="cb1-175"><a aria-hidden="true" href="#cb1-175" tabindex="-1"></a>    <span class="co"># 计算世界坐标系中的标定板坐标</span></span>
 <span id="cb1-176"><a aria-hidden="true" href="#cb1-176" tabindex="-1"></a>    grid_x <span class="op">=</span> (np.arange(pattern_size[<span class="dv">0</span>] <span class="op">*</span> pattern_size[<span class="dv">1</span>]) <span class="op">%</span> pattern_size[<span class="dv">0</span>]) <span class="op">*</span> cell_width</span>
 <span id="cb1-177"><a aria-hidden="true" href="#cb1-177" tabindex="-1"></a>    grid_y <span class="op">=</span> np.asarray(np.arange(pattern_size[<span class="dv">0</span>] <span class="op">*</span> pattern_size[<span class="dv">1</span>]) <span class="op">/</span> pattern_size[<span class="dv">0</span>], np.<span class="bu">int</span>) <span class="op">*</span> cell_width</span>
 <span id="cb1-178"><a aria-hidden="true" href="#cb1-178" tabindex="-1"></a>    grid_world <span class="op">=</span> np.empty((pattern_size[<span class="dv">0</span>] <span class="op">*</span> pattern_size[<span class="dv">1</span>], <span class="dv">2</span>))</span>
 <span id="cb1-179"><a aria-hidden="true" href="#cb1-179" tabindex="-1"></a>    grid_world[:, <span class="dv">0</span>] <span class="op">=</span> grid_x</span>
 <span id="cb1-180"><a aria-hidden="true" href="#cb1-180" tabindex="-1"></a>    grid_world[:, <span class="dv">1</span>] <span class="op">=</span> grid_y</span>
 <span id="cb1-181"><a aria-hidden="true" href="#cb1-181" tabindex="-1"></a></span>
-<span id="cb1-182"><a aria-hidden="true" href="#cb1-182" tabindex="-1"></a>    <span class="co"># 提取內參初始值</span></span>
+<span id="cb1-182"><a aria-hidden="true" href="#cb1-182" tabindex="-1"></a>    <span class="co"># 提取内参初始值</span></span>
 <span id="cb1-183"><a aria-hidden="true" href="#cb1-183" tabindex="-1"></a>    obj_points <span class="op">=</span> np.float32(np.tile(np.hstack((grid_world, np.zeros((grid_world.shape[<span class="dv">0</span>], <span class="dv">1</span>)))), (image_count, <span class="dv">1</span>)))<span class="op">\</span></span>
 <span id="cb1-184"><a aria-hidden="true" href="#cb1-184" tabindex="-1"></a>        .reshape(image_count, pattern_size[<span class="dv">0</span>] <span class="op">*</span> pattern_size[<span class="dv">1</span>], <span class="dv">3</span>)</span>
 <span id="cb1-185"><a aria-hidden="true" href="#cb1-185" tabindex="-1"></a>    camera_matrix <span class="op">=</span> np.array(cv.initCameraMatrix2D(</span>
@@ -778,9 +788,9 @@ c_x &amp;= - B_{13} \alpha^2 / \lambda
 <span id="cb1-210"><a aria-hidden="true" href="#cb1-210" tabindex="-1"></a>        delta <span class="op">=</span> points_predict <span class="op">-</span> grids.reshape(pattern_size[<span class="dv">0</span>] <span class="op">*</span> pattern_size[<span class="dv">1</span>] <span class="op">*</span> image_count, <span class="dv">2</span>).T</span>
 <span id="cb1-211"><a aria-hidden="true" href="#cb1-211" tabindex="-1"></a>        <span class="cf">assert</span>(delta.shape <span class="op">==</span> (<span class="dv">2</span>, pattern_size[<span class="dv">0</span>] <span class="op">*</span> pattern_size[<span class="dv">1</span>] <span class="op">*</span> image_count))</span>
 <span id="cb1-212"><a aria-hidden="true" href="#cb1-212" tabindex="-1"></a>        error <span class="op">=</span> np.mean(np.<span class="bu">sum</span>(delta <span class="op">**</span> <span class="dv">2</span>, axis<span class="op">=</span><span class="dv">0</span>))</span>
-<span id="cb1-213"><a aria-hidden="true" href="#cb1-213" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">'平均誤差：'</span>, np.sqrt(error))</span>
+<span id="cb1-213"><a aria-hidden="true" href="#cb1-213" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">'平均误差：'</span>, np.sqrt(error))</span>
 <span id="cb1-214"><a aria-hidden="true" href="#cb1-214" tabindex="-1"></a></span>
-<span id="cb1-215"><a aria-hidden="true" href="#cb1-215" tabindex="-1"></a>        <span class="co"># 更新內外參</span></span>
+<span id="cb1-215"><a aria-hidden="true" href="#cb1-215" tabindex="-1"></a>        <span class="co"># 更新内外参</span></span>
 <span id="cb1-216"><a aria-hidden="true" href="#cb1-216" tabindex="-1"></a>        mat_a <span class="op">=</span> np.matmul(jac.T, jac)</span>
 <span id="cb1-217"><a aria-hidden="true" href="#cb1-217" tabindex="-1"></a>        step <span class="op">=</span> <span class="op">-</span>np.matmul(np.mat(mat_a <span class="op">+</span> lamb <span class="op">*</span> mat_i).I,</span>
 <span id="cb1-218"><a aria-hidden="true" href="#cb1-218" tabindex="-1"></a>                          np.matmul(jac.T, delta.reshape(pattern_size[<span class="dv">0</span>] <span class="op">*</span> pattern_size[<span class="dv">1</span>] <span class="op">*</span> image_count <span class="op">*</span> <span class="dv">2</span>, <span class="dv">1</span>)))</span>
@@ -789,7 +799,7 @@ c_x &amp;= - B_{13} \alpha^2 / \lambda
 <span id="cb1-221"><a aria-hidden="true" href="#cb1-221" tabindex="-1"></a>        cx, cy, sx, f, kappa <span class="op">=</span> np.array([cx, cy, sx, f, kappa]) <span class="op">+</span> step[:<span class="dv">5</span>]</span>
 <span id="cb1-222"><a aria-hidden="true" href="#cb1-222" tabindex="-1"></a>        outer_params <span class="op">+=</span> step[<span class="dv">5</span>:].reshape(outer_params.shape[<span class="dv">0</span>], <span class="dv">6</span>)</span>
 <span id="cb1-223"><a aria-hidden="true" href="#cb1-223" tabindex="-1"></a></span>
-<span id="cb1-224"><a aria-hidden="true" href="#cb1-224" tabindex="-1"></a>        <span class="co"># 更新LM算法的參數</span></span>
+<span id="cb1-224"><a aria-hidden="true" href="#cb1-224" tabindex="-1"></a>        <span class="co"># 更新LM算法的参数</span></span>
 <span id="cb1-225"><a aria-hidden="true" href="#cb1-225" tabindex="-1"></a>        points_predict2, _ <span class="op">=</span> predict1(grid_world, cx, cy, sx, sy, f, kappa, outer_params)</span>
 <span id="cb1-226"><a aria-hidden="true" href="#cb1-226" tabindex="-1"></a>        delta2 <span class="op">=</span> points_predict2 <span class="op">-</span> grids.reshape(pattern_size[<span class="dv">0</span>] <span class="op">*</span> pattern_size[<span class="dv">1</span>] <span class="op">*</span> image_count, <span class="dv">2</span>).T</span>
 <span id="cb1-227"><a aria-hidden="true" href="#cb1-227" tabindex="-1"></a>        error2 <span class="op">=</span> np.mean(np.<span class="bu">sum</span>(delta2 <span class="op">**</span> <span class="dv">2</span>, axis<span class="op">=</span><span class="dv">0</span>))</span>
@@ -803,7 +813,7 @@ c_x &amp;= - B_{13} \alpha^2 / \lambda
 <span id="cb1-235"><a aria-hidden="true" href="#cb1-235" tabindex="-1"></a>            g1 <span class="op">*</span> lamb</span>
 <span id="cb1-236"><a aria-hidden="true" href="#cb1-236" tabindex="-1"></a></span>
 <span id="cb1-237"><a aria-hidden="true" href="#cb1-237" tabindex="-1"></a>    <span class="bu">print</span>(</span>
-<span id="cb1-238"><a aria-hidden="true" href="#cb1-238" tabindex="-1"></a>        <span class="st">'''用LM法優化得到：</span></span>
+<span id="cb1-238"><a aria-hidden="true" href="#cb1-238" tabindex="-1"></a>        <span class="st">'''用LM法优化得到：</span></span>
 <span id="cb1-239"><a aria-hidden="true" href="#cb1-239" tabindex="-1"></a><span class="st">            cx: </span><span class="sc">%f</span><span class="st"> px;</span></span>
 <span id="cb1-240"><a aria-hidden="true" href="#cb1-240" tabindex="-1"></a><span class="st">            cy: </span><span class="sc">%f</span><span class="st"> px;</span></span>
 <span id="cb1-241"><a aria-hidden="true" href="#cb1-241" tabindex="-1"></a><span class="st">            sx: </span><span class="sc">%f</span><span class="st"> um;</span></span>
@@ -815,17 +825,17 @@ c_x &amp;= - B_{13} \alpha^2 / \lambda
 <span id="cb1-247"><a aria-hidden="true" href="#cb1-247" tabindex="-1"></a></span>
 <span id="cb1-248"><a aria-hidden="true" href="#cb1-248" tabindex="-1"></a></span>
 <span id="cb1-249"><a aria-hidden="true" href="#cb1-249" tabindex="-1"></a><span class="kw">def</span> main():</span>
-<span id="cb1-250"><a aria-hidden="true" href="#cb1-250" tabindex="-1"></a>    <span class="co"># 初始參數</span></span>
-<span id="cb1-251"><a aria-hidden="true" href="#cb1-251" tabindex="-1"></a>    <span class="co"># 實際距離全部以毫米爲單位</span></span>
+<span id="cb1-250"><a aria-hidden="true" href="#cb1-250" tabindex="-1"></a>    <span class="co"># 初始参数</span></span>
+<span id="cb1-251"><a aria-hidden="true" href="#cb1-251" tabindex="-1"></a>    <span class="co"># 实际距离全部以毫米为单位</span></span>
 <span id="cb1-252"><a aria-hidden="true" href="#cb1-252" tabindex="-1"></a>    params <span class="op">=</span> {</span>
-<span id="cb1-253"><a aria-hidden="true" href="#cb1-253" tabindex="-1"></a>        <span class="st">'pattern size'</span>: (<span class="dv">7</span>, <span class="dv">7</span>),  <span class="co"># 標記圓的個數</span></span>
-<span id="cb1-254"><a aria-hidden="true" href="#cb1-254" tabindex="-1"></a>        <span class="st">'cell width'</span>: <span class="dv">25</span>,  <span class="co"># 標記點間距</span></span>
+<span id="cb1-253"><a aria-hidden="true" href="#cb1-253" tabindex="-1"></a>        <span class="st">'pattern size'</span>: (<span class="dv">7</span>, <span class="dv">7</span>),  <span class="co"># 标记圆的个数</span></span>
+<span id="cb1-254"><a aria-hidden="true" href="#cb1-254" tabindex="-1"></a>        <span class="st">'cell width'</span>: <span class="dv">25</span>,  <span class="co"># 标记点间距</span></span>
 <span id="cb1-255"><a aria-hidden="true" href="#cb1-255" tabindex="-1"></a>        <span class="st">'sx'</span>: <span class="fl">4.8e-3</span>,</span>
 <span id="cb1-256"><a aria-hidden="true" href="#cb1-256" tabindex="-1"></a>        <span class="st">"sy"</span>: <span class="fl">4.8e-3</span></span>
 <span id="cb1-257"><a aria-hidden="true" href="#cb1-257" tabindex="-1"></a>    }</span>
 <span id="cb1-258"><a aria-hidden="true" href="#cb1-258" tabindex="-1"></a>    pattern_size <span class="op">=</span> params[<span class="st">'pattern size'</span>]</span>
 <span id="cb1-259"><a aria-hidden="true" href="#cb1-259" tabindex="-1"></a></span>
-<span id="cb1-260"><a aria-hidden="true" href="#cb1-260" tabindex="-1"></a>    <span class="co"># 列出文件夾下的所有圖片</span></span>
+<span id="cb1-260"><a aria-hidden="true" href="#cb1-260" tabindex="-1"></a>    <span class="co"># 列出文件夹下的所有图片</span></span>
 <span id="cb1-261"><a aria-hidden="true" href="#cb1-261" tabindex="-1"></a>    directory <span class="op">=</span> <span class="st">'./test_images_1'</span></span>
 <span id="cb1-262"><a aria-hidden="true" href="#cb1-262" tabindex="-1"></a>    files <span class="op">=</span> []</span>
 <span id="cb1-263"><a aria-hidden="true" href="#cb1-263" tabindex="-1"></a></span>
@@ -836,23 +846,23 @@ c_x &amp;= - B_{13} \alpha^2 / \lambda
 <span id="cb1-268"><a aria-hidden="true" href="#cb1-268" tabindex="-1"></a>        <span class="cf">if</span> os.path.isfile(path) <span class="kw">and</span> path.endswith(<span class="st">'.bmp'</span>):</span>
 <span id="cb1-269"><a aria-hidden="true" href="#cb1-269" tabindex="-1"></a>            files.append(path)</span>
 <span id="cb1-270"><a aria-hidden="true" href="#cb1-270" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(files) <span class="op">&lt;</span> <span class="dv">2</span>:</span>
-<span id="cb1-271"><a aria-hidden="true" href="#cb1-271" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">"至少需要兩份標定文件！"</span>, sys.stderr)</span>
+<span id="cb1-271"><a aria-hidden="true" href="#cb1-271" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">"至少需要两份标定文件！"</span>, sys.stderr)</span>
 <span id="cb1-272"><a aria-hidden="true" href="#cb1-272" tabindex="-1"></a></span>
-<span id="cb1-273"><a aria-hidden="true" href="#cb1-273" tabindex="-1"></a>    <span class="co"># 讀取圖片</span></span>
+<span id="cb1-273"><a aria-hidden="true" href="#cb1-273" tabindex="-1"></a>    <span class="co"># 读取图片</span></span>
 <span id="cb1-274"><a aria-hidden="true" href="#cb1-274" tabindex="-1"></a>    imgs <span class="op">=</span> []</span>
 <span id="cb1-275"><a aria-hidden="true" href="#cb1-275" tabindex="-1"></a>    <span class="cf">for</span> <span class="bu">file</span> <span class="kw">in</span> files:</span>
 <span id="cb1-276"><a aria-hidden="true" href="#cb1-276" tabindex="-1"></a>        imgs.append(cv.imread(<span class="bu">file</span>, cv.IMREAD_GRAYSCALE))</span>
 <span id="cb1-277"><a aria-hidden="true" href="#cb1-277" tabindex="-1"></a></span>
-<span id="cb1-278"><a aria-hidden="true" href="#cb1-278" tabindex="-1"></a>    <span class="co"># 檢測圓點</span></span>
+<span id="cb1-278"><a aria-hidden="true" href="#cb1-278" tabindex="-1"></a>    <span class="co"># 检测圆点</span></span>
 <span id="cb1-279"><a aria-hidden="true" href="#cb1-279" tabindex="-1"></a>    grids <span class="op">=</span> np.zeros((<span class="bu">len</span>(imgs), params[<span class="st">'pattern size'</span>][<span class="dv">0</span>] <span class="op">*</span> params[<span class="st">'pattern size'</span>][<span class="dv">1</span>], <span class="dv">2</span>))</span>
 <span id="cb1-280"><a aria-hidden="true" href="#cb1-280" tabindex="-1"></a></span>
-<span id="cb1-281"><a aria-hidden="true" href="#cb1-281" tabindex="-1"></a>    <span class="co"># 從圖片提取圓點</span></span>
+<span id="cb1-281"><a aria-hidden="true" href="#cb1-281" tabindex="-1"></a>    <span class="co"># 从图片提取圆点</span></span>
 <span id="cb1-282"><a aria-hidden="true" href="#cb1-282" tabindex="-1"></a>    <span class="cf">for</span> i, img <span class="kw">in</span> <span class="bu">enumerate</span>(imgs):</span>
 <span id="cb1-283"><a aria-hidden="true" href="#cb1-283" tabindex="-1"></a>        success, centers <span class="op">=</span> cv.findCirclesGrid(img, pattern_size)</span>
 <span id="cb1-284"><a aria-hidden="true" href="#cb1-284" tabindex="-1"></a>        <span class="cf">if</span> <span class="kw">not</span> success:</span>
 <span id="cb1-285"><a aria-hidden="true" href="#cb1-285" tabindex="-1"></a>            <span class="cf">return</span> {</span>
 <span id="cb1-286"><a aria-hidden="true" href="#cb1-286" tabindex="-1"></a>                <span class="st">'success'</span>: <span class="va">False</span>,</span>
-<span id="cb1-287"><a aria-hidden="true" href="#cb1-287" tabindex="-1"></a>                <span class="st">'msg'</span>: <span class="st">'標定板無法識別'</span>,</span>
+<span id="cb1-287"><a aria-hidden="true" href="#cb1-287" tabindex="-1"></a>                <span class="st">'msg'</span>: <span class="st">'标定板无法识别'</span>,</span>
 <span id="cb1-288"><a aria-hidden="true" href="#cb1-288" tabindex="-1"></a>                <span class="st">'error code 1'</span>: <span class="dv">123</span>,</span>
 <span id="cb1-289"><a aria-hidden="true" href="#cb1-289" tabindex="-1"></a>                <span class="st">'error code 2'</span>: i</span>
 <span id="cb1-290"><a aria-hidden="true" href="#cb1-290" tabindex="-1"></a>            }</span>
@@ -865,21 +875,21 @@ c_x &amp;= - B_{13} \alpha^2 / \lambda
 <span id="cb1-297"><a aria-hidden="true" href="#cb1-297" tabindex="-1"></a>    main()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </section>
 <section class="level3" data-number="6.2" id="版權信息">
-<h3 class="anchored" data-anchor-id="版權信息" data-number="6.2"><span class="header-section-number">6.2</span> 版權信息</h3>
-<p>圖像：</p>
+<h3 class="anchored" data-anchor-id="版權信息" data-number="6.2"><span class="header-section-number">6.2</span> 版权信息</h3>
+<p>图像：</p>
 <ul>
-<li>圖1（相機坐標系）基於<a href="https://wordpress.org/openverse/image/0e1d381b-fa16-4478-953b-beca85a5d967">此圖</a>修改而來。原圖許可證：<a href="https://creativecommons.org/licenses/by/2.0/?ref=openverse&amp;atype=rich">CC BY 2.0</a>。</li>
-<li>圖2（針孔相機模型）和圖3（小孔成像的另一種表示法）基於<a href="https://www.svgrepo.com/svg/39292/candle">此圖</a>修改而來。原圖許可證：<a href="https://www.svgrepo.com/page/licensing">CC0 License</a>。</li>
-<li>圖5（桶形畸變）來自於<a href="https://wordpress.org/openverse/image/a9279a80-f137-48dd-96ad-693c6d6e6b50">此</a>。許可詳情：<a href="https://creativecommons.org/licenses/by-nc-nd/2.0/">CC BY-NC-ND 2.0</a>。</li>
-<li>圖6（手持3x4標定板的人）的來源與許可詳情見<a href="https://wordpress.org/openverse/image/7643d624-15b3-47c5-ae7b-b2e99ed6ce5c">此</a>。</li>
+<li>图1（相机坐标系）基于<a href="https://wordpress.org/openverse/image/0e1d381b-fa16-4478-953b-beca85a5d967">此图</a>修改而来。原图许可证：<a href="https://creativecommons.org/licenses/by/2.0/?ref=openverse&amp;atype=rich">CC BY 2.0</a>。</li>
+<li>图2（针孔相机模型）和图3（小孔成像的另一种表示法）基于<a href="https://www.svgrepo.com/svg/39292/candle">此图</a>修改而来。原图许可证：<a href="https://www.svgrepo.com/page/licensing">CC0 License</a>。</li>
+<li>图5（桶形畸变）来自于<a href="https://wordpress.org/openverse/image/a9279a80-f137-48dd-96ad-693c6d6e6b50">此</a>。许可详情：<a href="https://creativecommons.org/licenses/by-nc-nd/2.0/">CC BY-NC-ND 2.0</a>。</li>
+<li>图6（手持3x4标定板的人）的来源与许可详情见<a href="https://wordpress.org/openverse/image/7643d624-15b3-47c5-ae7b-b2e99ed6ce5c">此</a>。</li>
 </ul>
 </section>
 </section>
-<div class="default" id="quarto-appendix"><section class="footnotes footnotes-end-of-document" id="footnotes" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">參考文獻</h2>
+<div class="default" id="quarto-appendix"><section class="footnotes footnotes-end-of-document" id="footnotes" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">参考文献</h2>
 <ol>
-<li id="fn1"><p>CARSTEN STEGER, MARKUS ULRICH, CHRISTIAN WIEDEMANN. 機器視覺算法與應用[M]. 楊少榮, 譯, 吳迪靖, 譯, 段德山, 譯. 清華大學出版社.<a class="footnote-back" href="#fnref1" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p>CARSTEN STEGER, MARKUS ULRICH, CHRISTIAN WIEDEMANN. 机器视觉算法与应用[M]. 杨少荣, 译, 吴迪靖, 译, 段德山, 译. 清华大学出版社.<a class="footnote-back" href="#fnref1" role="doc-backlink">↩︎</a></p></li>
 <li id="fn2"><p>ZHANG Z. A flexible new technique for camera calibration[J]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2000, 22(11): 1330–1334.<a class="footnote-back" href="#fnref2" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p>CARSTEN STEGER, MARKUS ULRICH, CHRISTIAN WIEDEMANN. 機器視覺算法與應用[M]. 楊少榮, 譯, 吳迪靖, 譯, 段德山, 譯. 清華大學出版社.<a class="footnote-back" href="#fnref3" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>CARSTEN STEGER, MARKUS ULRICH, CHRISTIAN WIEDEMANN. 机器视觉算法与应用[M]. 杨少荣, 译, 吴迪靖, 译, 段德山, 译. 清华大学出版社.<a class="footnote-back" href="#fnref3" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section></div></main>
 <!-- /main column -->
@@ -1308,9 +1318,9 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 算法">[ 算法 ]</a></span>
                 <span class="post_date">2022-02-22</span>
                 <div><span>Tags : </span>
@@ -1321,30 +1331,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././calibration_20220222.html&text=相機模型和相機標定&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/calibration_20220222.html&text=相机模型和相机标定&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././calibration_20220222.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/calibration_20220222.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././calibration_20220222.html&t=相機模型和相機標定"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/calibration_20220222.html&t=相机模型和相机标定"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././calibration_20220222.html&title=相機模型和相機標定"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/calibration_20220222.html&title=相机模型和相机标定"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=相機模型和相機標定&amp;body=Viens découvrir un article à propos de [相機模型和相機標定] sur le site de 執迷. ././calibration_20220222.html"
+                            href="mailto:?subject=相机模型和相机标定&amp;body=Viens découvrir un article à propos de [相机模型和相机标定] sur le site de 執迷. /calibration_20220222.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -1391,7 +1401,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./calibration_20220222_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/calibration_20220222.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

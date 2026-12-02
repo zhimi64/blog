@@ -1,197 +1,194 @@
-
-<rss version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>執迷的博客</title>
-        <link>.</link>
-        <description>做一個有趣的人！</description>
-        <language>zh-Hant</language>
-        <pubDate>2025-08-24</pubDate>
+        <title>执迷的博客</title>
+        <link>https://zhimi.vercel.app/index.html</link>
+        <description>用喜欢的方式，度过自己的一生。</description>
+        <language>zh-Hans</language>
+        <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
         <generator>Eureka</generator>
-
-        
+        <atom:link href="https://zhimi.vercel.app/feeds/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title>從DDPM到DDIM：一些擴散模型的必學基礎</title>
-            <link>././ddpm_ddim_20250824.html</link>
+            <title>KTO算法的学习和推导</title>
+            <link>https://zhimi.vercel.app/kto_20260621.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././ddpm_ddim_20250824.html</guid>
+            <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/kto_20260621.html</guid>
         </item>
-        
         <item>
-            <title>【論文精讀】從一個統一的視角理解擴散模型</title>
-            <link>././diffusion_models_20250809.html</link>
+            <title>吉他练习笔记和一些谱子</title>
+            <link>https://zhimi.vercel.app/guitar_practice_20260607.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././diffusion_models_20250809.html</guid>
+            <pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/guitar_practice_20260607.html</guid>
         </item>
-        
         <item>
-            <title>對torch中einsum函數的一些分析</title>
-            <link>././einsum_20250315.html</link>
+            <title>DPO算法的学习和推导</title>
+            <link>https://zhimi.vercel.app/dpo_20260508.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././einsum_20250315.html</guid>
+            <pubDate>Fri, 08 May 2026 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/dpo_20260508.html</guid>
         </item>
-        
         <item>
-            <title>【論文精讀】Linear Transformer</title>
-            <link>././linear_transformer_20250215.html</link>
-            <description></description>
-            <pubDate></pubDate>
-            <guid>././linear_transformer_20250215.html</guid>
+            <title>从DDPM到DDIM：一些扩散模型的必学基础</title>
+            <link>https://zhimi.vercel.app/ddpm_ddim_20250824.html</link>
+            <description>文章回顾两篇重要工作。一个是DDPM，另一个是DDIM. DDPM展现了扩散模型的强大生成能力，图像质量可与当时主流GAN媲美。它逐步添加噪声将图像转化为噪声，再训练神经网络学习逆向去噪过程。DDPM原本需要上千步迭代生成图像，效率较低。后续提出的DDIM通过调整采样轨迹将推理步数压缩到50-100步，大幅提升实用性。本文会梳理从DDPM到DDIM的关键推导过程，统一两篇文章的数学符号，让推理过程更加清晰容易理解。</description>
+            <pubDate>Sun, 24 Aug 2025 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/ddpm_ddim_20250824.html</guid>
         </item>
-        
         <item>
-            <title>Lean语言数学之旅——一階邏輯</title>
-            <link>././lean_fol_20250216.html</link>
+            <title>【论文精读】从一个统一的视角理解扩散模型</title>
+            <link>https://zhimi.vercel.app/diffusion_models_20250809.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././lean_fol_20250216.html</guid>
+            <pubDate>Sat, 09 Aug 2025 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/diffusion_models_20250809.html</guid>
         </item>
-        
         <item>
-            <title>Lean语言数学之旅——命題邏輯</title>
-            <link>././lean_logic_20250111.html</link>
-            <description></description>
-            <pubDate></pubDate>
-            <guid>././lean_logic_20250111.html</guid>
+            <title>对 torch 中 einsum 函数的一些分析</title>
+            <link>https://zhimi.vercel.app/einsum_20250315.html</link>
+            <description>这篇文章分享了一些关于 einsum 函数的有趣发现和思考：1. 顺序无关性；2. 手写 einsum 函数；3. einsum 的梯度。</description>
+            <pubDate>Sat, 15 Mar 2025 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/einsum_20250315.html</guid>
         </item>
-        
+        <item>
+            <title>Lean语言数学之旅——一阶逻辑</title>
+            <link>https://zhimi.vercel.app/lean_fol_20250216.html</link>
+            <description>命题逻辑又被称为0阶逻辑。而一阶逻辑从更细的粒度分析「句子」。例如，我们可以引入一个「谓词」`IsRed`来表示「是红色的」，用`(IsRed Apple)`表示苹果是红色的。本文介绍Lean语言中的一阶逻辑，介绍了全称量词、存在量词及其相关定理，提供了一些练习和参考答案。</description>
+            <pubDate>Sun, 16 Feb 2025 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/lean_fol_20250216.html</guid>
+        </item>
+        <item>
+            <title>【论文精读】Linear Transformer</title>
+            <link>https://zhimi.vercel.app/linear_transformer_20250215.html</link>
+            <description>本文介绍了 Transformer 模型 O(n²) 时空复杂度的痛点，详细解读了 Linear Transformer 如何通过核方法将注意力线性化，实现 O(n) 的训练和推理复杂度，并给出了梯度计算的完整推导。</description>
+            <pubDate>Sat, 15 Feb 2025 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/linear_transformer_20250215.html</guid>
+        </item>
+        <item>
+            <title>Lean语言数学之旅——命题逻辑</title>
+            <link>https://zhimi.vercel.app/lean_logic_20250111.html</link>
+            <description>介绍了如何在Lean中证明一个定理。命题逻辑涉及命题与命题之间的关系，有时又被称为零阶逻辑。命题指的是一个可以判断真假的陈述句，根据其真假命题可以分为真命题或假命题。本章介绍了命题逻辑的与、或、非运算在Lean中的实现以及应用方式。文章给出了一些可供练习的习题和参考答案。</description>
+            <pubDate>Sun, 12 Jan 2025 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/lean_logic_20250111.html</guid>
+        </item>
         <item>
             <title>Lean语言数学之旅——环境配置和一些基础概念</title>
-            <link>././lean_basics_20250109.html</link>
-            <description></description>
-            <pubDate></pubDate>
-            <guid>././lean_basics_20250109.html</guid>
+            <link>https://zhimi.vercel.app/lean_basics_20250109.html</link>
+            <description>作为Lean 4系列笔记的第一篇，本文介绍了Lean 4语言的基础特性、自动证明工具的基本概念，安装和配置Lean 4过程中的注意事项等。</description>
+            <pubDate>Thu, 09 Jan 2025 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/lean_basics_20250109.html</guid>
         </item>
-        
         <item>
-            <title>記錄一些端口映射的配置命令：iptables、ssh和netsh</title>
-            <link>././port_mapping_20241201.html</link>
-            <description></description>
-            <pubDate></pubDate>
-            <guid>././port_mapping_20241201.html</guid>
+            <title>记录一些端口映射的配置命令：iptables、ssh和netsh</title>
+            <link>https://zhimi.vercel.app/port_mapping_20241201.html</link>
+            <description>分别介绍了使用iptables、ssh、netsh命令配置端口映射的方法，讲解了如何在不同的操作系统（Linux/Windows）下配置端口映射，介绍了长期或临时配置端口映射的方法。</description>
+            <pubDate>Sun, 01 Dec 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/port_mapping_20241201.html</guid>
         </item>
-        
         <item>
-            <title>Sutton的The Bitter Lesson閱讀筆記</title>
-            <link>././bitter_lesson_20241013.html</link>
-            <description></description>
-            <pubDate></pubDate>
-            <guid>././bitter_lesson_20241013.html</guid>
+            <title>Sutton的The Bitter Lesson阅读笔记</title>
+            <link>https://zhimi.vercel.app/bitter_lesson_20241013.html</link>
+            <description>The Bitter Lesson是Sutton在2019年发布的一篇文章。文章指出「充分运用计算量的方法终能胜出」，「在通用方法中，学习（learning）和搜索（search）是两种能随著计算力增长发挥更强能力的方法。」本文是我阅读这篇文章的笔记和读后感。</description>
+            <pubDate>Sun, 13 Oct 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/bitter_lesson_20241013.html</guid>
         </item>
-        
         <item>
-            <title>生成式模型的Beam Search採樣原理</title>
-            <link>././beam_search_20240902.html</link>
+            <title>生成式模型的Beam Search采样原理</title>
+            <link>https://zhimi.vercel.app/beam_search_20240902.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././beam_search_20240902.html</guid>
+            <pubDate>Mon, 02 Sep 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/beam_search_20240902.html</guid>
         </item>
-        
         <item>
-            <title>淺談MinHash：求文檔的交並比</title>
-            <link>././minhash_exp_20240717.html</link>
+            <title>浅谈MinHash：求文档的交并比</title>
+            <link>https://zhimi.vercel.app/minhash_exp_20240717.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././minhash_exp_20240717.html</guid>
+            <pubDate>Sat, 20 Jul 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/minhash_exp_20240717.html</guid>
         </item>
-        
         <item>
-            <title>大模型算法工程師面試經驗</title>
-            <link>././llm_interview_exp_20240711.html</link>
+            <title>大模型算法工程师面试经验和题库</title>
+            <link>https://zhimi.vercel.app/llm_interview_exp_20240711.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././llm_interview_exp_20240711.html</guid>
+            <pubDate>Sat, 13 Jul 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/llm_interview_exp_20240711.html</guid>
         </item>
-        
         <item>
-            <title>用numpy實現神經網絡梯度下降</title>
-            <link>././gradient_descent_20240629.html</link>
-            <description></description>
-            <pubDate></pubDate>
-            <guid>././gradient_descent_20240629.html</guid>
+            <title>用numpy实现神经网络梯度下降</title>
+            <link>https://zhimi.vercel.app/gradient_descent_20240629.html</link>
+            <description>梯度下降法（Gradient Descent）构成了现代深度学习技术的基础。本文通过numpy库实现梯度下降，不依赖任何深度学习工具，从而展示了梯度下降的底层实现原理。代码实现了使用多层感知机拟合sin函数，讲解了如何做梯度检查，附带介绍了多种常见激活函数的梯度推导。</description>
+            <pubDate>Sat, 29 Jun 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/gradient_descent_20240629.html</guid>
         </item>
-        
         <item>
-            <title>遊戲王小世界現象一卡的檢索鏈分析</title>
-            <link>././yugioh_small_world_20240502.html</link>
+            <title>游戏王小世界现象一卡的检索链分析</title>
+            <link>https://zhimi.vercel.app/yugioh_small_world_20240502.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././yugioh_small_world_20240502.html</guid>
+            <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/yugioh_small_world_20240502.html</guid>
         </item>
-        
         <item>
-            <title>批歸一化（Batch Normalization）原理分析和代碼實現</title>
-            <link>././bn_20240318.html</link>
-            <description></description>
-            <pubDate></pubDate>
-            <guid>././bn_20240318.html</guid>
+            <title>批归一化（Batch Normalization）原理分析和代码实现</title>
+            <link>https://zhimi.vercel.app/bn_20240318.html</link>
+            <description>文章介绍了Batch Norm的实现原理，给出了代码实现。尽管Batch Norm的提出有效了解决了一些问题，但也有其局限性。文章也总结了一些Batch Norm的踩坑经验，例如BN在测试阶段和训练阶段行为差异、分布式训练的注意事项等。</description>
+            <pubDate>Mon, 18 Mar 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/bn_20240318.html</guid>
         </item>
-        
         <item>
-            <title>手寫Multi-Head Attention：從公式到代碼實現</title>
-            <link>././multi_head_20240311.html</link>
-            <description></description>
-            <pubDate></pubDate>
-            <guid>././multi_head_20240311.html</guid>
+            <title>手写 Multi-Head Attention：从公式到代码实现</title>
+            <link>https://zhimi.vercel.app/multi_head_20240311.html</link>
+            <description>本文介绍了应用广泛、影响深远的注意力机制，介绍了注意力、多头注意力的特点，详细解释了注意力矩阵的缩放系数，给出了对应的 Python 实现和完整的验证程序。注意力机制不仅是 Transformer 模型的基本模块，其在计算机视觉、3D 点云处理等方向也有应用潜力，值得我们深入理解其中的细节，思考它的优点和局限。</description>
+            <pubDate>Mon, 11 Mar 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/multi_head_20240311.html</guid>
         </item>
-        
         <item>
-            <title>導向濾波原理及其Python實現</title>
-            <link>././guided_filter_20240202.html</link>
+            <title>导向滤波原理及其Python实现</title>
+            <link>https://zhimi.vercel.app/guided_filter_20240202.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././guided_filter_20240202.html</guid>
+            <pubDate>Fri, 02 Feb 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/guided_filter_20240202.html</guid>
         </item>
-        
         <item>
-            <title>基於PID控制器的循跡小車簡單演示</title>
-            <link>././pid_demo_20240129.html</link>
+            <title>基于PID控制器的循迹小车简单演示</title>
+            <link>https://zhimi.vercel.app/pid_demo_20240129.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././pid_demo_20240129.html</guid>
+            <pubDate>Mon, 29 Jan 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/pid_demo_20240129.html</guid>
         </item>
-        
         <item>
-            <title>Softmax函數的性質</title>
-            <link>././softmax20240109.html</link>
+            <title>Softmax函数的性质</title>
+            <link>https://zhimi.vercel.app/softmax20240109.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././softmax20240109.html</guid>
+            <pubDate>Tue, 09 Jan 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/softmax20240109.html</guid>
         </item>
-        
         <item>
-            <title>五度相生律和十二平均律的計算</title>
-            <link>././temperament20240104.html</link>
+            <title>五度相生律和十二平均律的计算</title>
+            <link>https://zhimi.vercel.app/temperament20240104.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././temperament20240104.html</guid>
+            <pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/temperament20240104.html</guid>
         </item>
-        
         <item>
-            <title>相機模型和相機標定</title>
-            <link>././calibration_20220222.html</link>
+            <title>相机模型和相机标定</title>
+            <link>https://zhimi.vercel.app/calibration_20220222.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././calibration_20220222.html</guid>
+            <pubDate>Tue, 22 Feb 2022 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/calibration_20220222.html</guid>
         </item>
-        
         <item>
-            <title>前景分割任務和ViBe算法</title>
-            <link>././vibe_20220218.html</link>
+            <title>前景分割任务和ViBe算法</title>
+            <link>https://zhimi.vercel.app/vibe_20220218.html</link>
             <description></description>
-            <pubDate></pubDate>
-            <guid>././vibe_20220218.html</guid>
+            <pubDate>Fri, 18 Feb 2022 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/vibe_20220218.html</guid>
         </item>
-        
         <item>
-            <title>最小二乘法求解直線擬合問題</title>
-            <link>././least_squares_20220104.html</link>
-            <description></description>
-            <pubDate></pubDate>
-            <guid>././least_squares_20220104.html</guid>
+            <title>最小二乘法求解直线拟合问题</title>
+            <link>https://zhimi.vercel.app/least_squares_20220104.html</link>
+            <description>本文以直线拟合问题为例，介绍了线性最小二乘的求解方法，包括斜截式与一般式两种建模方式，并讨论了其局限性。</description>
+            <pubDate>Tue, 04 Jan 2022 00:00:00 +0000</pubDate>
+            <guid isPermaLink="true">https://zhimi.vercel.app/least_squares_20220104.html</guid>
         </item>
-        
     </channel>
 </rss>

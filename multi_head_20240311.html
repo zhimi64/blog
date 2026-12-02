@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/multi_head_20240311.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/multi_head_20240311.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/multi_head_20240311.html">
+        
         <!-- Site Meta Data -->
-        <title>手寫 Multi-Head Attention：從公式到代碼實現</title>
+        <title>手写 Multi-Head Attention：从公式到代码实现</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././multi_head_20240311.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 手寫 Multi-Head Attention：從公式到代碼實現">
+    <meta name="twitter:url" content="/multi_head_20240311.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 手写 Multi-Head Attention：从公式到代码实现">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 手寫 Multi-Head Attention：從公式到代碼實現"/>
+    <meta property="og:title" content="執迷的博客 ~ 手写 Multi-Head Attention：从公式到代码实现"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././multi_head_20240311.html" rel="bookmark"
-                                                  title="Permalink to 手寫 Multi-Head Attention：從公式到代碼實現">手寫 Multi-Head Attention：從公式到代碼實現</a></h2>
+            <h2 class="post_title post_detail"><a href="/multi_head_20240311.html" rel="bookmark"
+                                                  title="Permalink to 手写 Multi-Head Attention：从公式到代码实现">手写 Multi-Head Attention：从公式到代码实现</a></h2>
             
     
             <p>
@@ -232,31 +242,31 @@
 <ul>
 <li><a class="nav-link active" data-scroll-target="#scaled-dot-product-attention" href="#scaled-dot-product-attention" id="toc-scaled-dot-product-attention">Scaled Dot-product Attention</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#attention-的縮放係數" href="#attention-的縮放係數" id="toc-attention-的縮放係數">Attention 的縮放係數</a></li>
-<li><a class="nav-link" data-scroll-target="#代碼實現" href="#代碼實現" id="toc-代碼實現">代碼實現</a></li>
-<li><a class="nav-link" data-scroll-target="#正確性檢查" href="#正確性檢查" id="toc-正確性檢查">正確性檢查</a></li>
+<li><a class="nav-link" data-scroll-target="#attention-的縮放係數" href="#attention-的縮放係數" id="toc-attention-的縮放係數">Attention 的缩放系数</a></li>
+<li><a class="nav-link" data-scroll-target="#代碼實現" href="#代碼實現" id="toc-代碼實現">代码实现</a></li>
+<li><a class="nav-link" data-scroll-target="#正確性檢查" href="#正確性檢查" id="toc-正確性檢查">正确性检查</a></li>
 </ul></li>
 <li><a class="nav-link" data-scroll-target="#multi-head-attention" href="#multi-head-attention" id="toc-multi-head-attention">Multi-head Attention</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#代碼實現-1" href="#代碼實現-1" id="toc-代碼實現-1">代碼實現</a></li>
-<li><a class="nav-link" data-scroll-target="#正確性檢查-1" href="#正確性檢查-1" id="toc-正確性檢查-1">正確性檢查</a></li>
+<li><a class="nav-link" data-scroll-target="#代碼實現-1" href="#代碼實現-1" id="toc-代碼實現-1">代码实现</a></li>
+<li><a class="nav-link" data-scroll-target="#正確性檢查-1" href="#正確性檢查-1" id="toc-正確性檢查-1">正确性检查</a></li>
 </ul></li>
-<li><a class="nav-link" data-scroll-target="#練習題" href="#練習題" id="toc-練習題">練習題</a></li>
-<li><a class="nav-link" data-scroll-target="#總結" href="#總結" id="toc-總結">總結</a></li>
-<li><a class="nav-link" data-scroll-target="#參考文獻" href="#參考文獻" id="toc-參考文獻">參考文獻</a></li>
+<li><a class="nav-link" data-scroll-target="#練習題" href="#練習題" id="toc-練習題">练习题</a></li>
+<li><a class="nav-link" data-scroll-target="#總結" href="#總結" id="toc-總結">总结</a></li>
+<li><a class="nav-link" data-scroll-target="#參考文獻" href="#參考文獻" id="toc-參考文獻">参考文献</a></li>
 </ul>
 </nav>
 </div>
 <main class="content" id="quarto-document-content">
 
-<p>自從 “Attention is All You need” <span class="citation" data-cites="vaswani_attention_2017"><a href="#ref-vaswani_attention_2017" role="doc-biblioref">[1]</a></span> 這篇文章發佈之後，注意力機制開始廣爲人知。雖然一開始注意力機制被應用於自然語言處理領域，但人們很快發現它也能夠用於處理圖像、點雲等數據結構，並且取得非常好的效果。</p>
-<p>本文介紹如何用 PyTorch 實現文章 <span class="citation" data-cites="vaswani_attention_2017"><a href="#ref-vaswani_attention_2017" role="doc-biblioref">[1]</a></span> 提出的 multi-head attention（MHA）。MHA 是 scaled dot-product attention（SDPA）<span class="citation" data-cites="vaswani_attention_2017 Bahdanau2014NeuralMT"><a href="#ref-vaswani_attention_2017" role="doc-biblioref">[1]</a>, <a href="#ref-Bahdanau2014NeuralMT" role="doc-biblioref">[2]</a></span> 的改進。既然 MHA 是 SDPA 的 multi-head 版，那麼也許將 SDPA 稱爲單頭注意力會比較形象。讓我們先從單頭注意力開始。</p>
+<p>自从 “Attention is All You need” <span class="citation" data-cites="vaswani_attention_2017"><a href="#ref-vaswani_attention_2017" role="doc-biblioref">[1]</a></span> 这篇文章发布之后，注意力机制开始广为人知。虽然一开始注意力机制被应用于自然语言处理领域，但人们很快发现它也能够用于处理图像、点云等数据结构，并且取得非常好的效果。</p>
+<p>本文介绍如何用 PyTorch 实现文章 <span class="citation" data-cites="vaswani_attention_2017"><a href="#ref-vaswani_attention_2017" role="doc-biblioref">[1]</a></span> 提出的 multi-head attention（MHA）。MHA 是 scaled dot-product attention（SDPA）<span class="citation" data-cites="vaswani_attention_2017 Bahdanau2014NeuralMT"><a href="#ref-vaswani_attention_2017" role="doc-biblioref">[1]</a>, <a href="#ref-Bahdanau2014NeuralMT" role="doc-biblioref">[2]</a></span> 的改进。既然 MHA 是 SDPA 的 multi-head 版，那么也许将 SDPA 称为单头注意力会比较形象。让我们先从单头注意力开始。</p>
 <section class="level2" id="scaled-dot-product-attention">
 <h2 class="anchored" data-anchor-id="scaled-dot-product-attention">Scaled Dot-product Attention</h2>
-<p>SDPA 的計算公式如下：</p>
+<p>SDPA 的计算公式如下：</p>
 <p><span id="eq-sdpa"><span class="math display">\[ \text{Attention}(Q, K, V) = \text{Softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V  \tag{1}\]</span></span></p>
-<p>其中，<span class="math inline">\(Q\)</span>、<span class="math inline">\(K\)</span> 和 <span class="math inline">\(V\)</span> 分別爲輸入的 query、key 和 value 向量。<span class="math inline">\(Q\)</span> 的尺寸爲 <span class="math inline">\(L \times E_q\)</span>，<span class="math inline">\(K\)</span> 的尺寸爲 <span class="math inline">\(S \times E_q\)</span>，<span class="math inline">\(V\)</span> 的尺寸爲 <span class="math inline">\(S \times E_v\)</span>。</p>
-<p>在 <a class="quarto-xref" href="#eq-sdpa">Equation 1</a> 中，<span class="math inline">\(QK^T\)</span> 的計算可以理解爲求 query 向量和 key 向量間的”匹配程度”，使得 SDPA 能夠根據匹配程度從 value 中取得相關的數據。Softmax 函數在這裏起到歸一化的作用，使得 SDPA 的計算結果可以視爲 V 的加權平均。</p>
+<p>其中，<span class="math inline">\(Q\)</span>、<span class="math inline">\(K\)</span> 和 <span class="math inline">\(V\)</span> 分别为输入的 query、key 和 value 向量。<span class="math inline">\(Q\)</span> 的尺寸为 <span class="math inline">\(L \times E_q\)</span>，<span class="math inline">\(K\)</span> 的尺寸为 <span class="math inline">\(S \times E_q\)</span>，<span class="math inline">\(V\)</span> 的尺寸为 <span class="math inline">\(S \times E_v\)</span>。</p>
+<p>在 <a class="quarto-xref" href="#eq-sdpa">Equation 1</a> 中，<span class="math inline">\(QK^T\)</span> 的计算可以理解为求 query 向量和 key 向量间的”匹配程度”，使得 SDPA 能够根据匹配程度从 value 中取得相关的数据。Softmax 函数在这里起到归一化的作用，使得 SDPA 的计算结果可以视为 V 的加权平均。</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -267,14 +277,14 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>注意力機制是一個有趣的設計。RNN（Recurrent Neural Networks）結構面臨着長程記憶困難的問題；類似的，CNN（Convolutional Neural Networks）中也存在遠距離像素感知困難的問題。SDPA 的特點是，爲每一對 query 和 key 都作計算，不会因为query和key距离太远，就省略掉对应的计算。</p>
-<p>注意力機制就好像構造了一個”完全二部圖”。這個二部圖由 <span class="math inline">\(A\)</span> 和 <span class="math inline">\(B\)</span> 兩個頂點集合組成，其中 <span class="math inline">\(A\)</span> 集合代表 query，<span class="math inline">\(B\)</span> 集合代表 key 和 value。<span class="math inline">\(A\)</span> 和 <span class="math inline">\(B\)</span> 之間的結點兩兩之間都有一條邊，邊的權重由 query 和 key 的”匹配程度”決定。類似 SDPA，全連接層或卷積層也可以表示爲二部圖，只不過其邊的權重是通過訓練得到的、固定的值，而在注意力機制中，邊的權重是動態的，根據 query 和 key 計算得到的。</p>
+<p>注意力机制是一个有趣的设计。RNN（Recurrent Neural Networks）结构面临着长程记忆困难的问题；类似的，CNN（Convolutional Neural Networks）中也存在远距离像素感知困难的问题。SDPA 的特点是，为每一对 query 和 key 都作计算，不会因为query和key距离太远，就省略掉对应的计算。</p>
+<p>注意力机制就好像构造了一个”完全二部图”。这个二部图由 <span class="math inline">\(A\)</span> 和 <span class="math inline">\(B\)</span> 两个顶点集合组成，其中 <span class="math inline">\(A\)</span> 集合代表 query，<span class="math inline">\(B\)</span> 集合代表 key 和 value。<span class="math inline">\(A\)</span> 和 <span class="math inline">\(B\)</span> 之间的结点两两之间都有一条边，边的权重由 query 和 key 的”匹配程度”决定。类似 SDPA，全连接层或卷积层也可以表示为二部图，只不过其边的权重是通过训练得到的、固定的值，而在注意力机制中，边的权重是动态的，根据 query 和 key 计算得到的。</p>
 </div>
 </div>
 <section class="level3" id="attention-的縮放係數">
-<h3 class="anchored" data-anchor-id="attention-的縮放係數">Attention 的縮放係數</h3>
-<p>從 <a class="quarto-xref" href="#eq-sdpa">Equation 1</a> 可以看到，在執行 Softmax 函數前，SDPA 使用係數 <span class="math inline">\(\frac{1}{\sqrt{d_k}}\)</span> 對輸入作了縮放。<strong>爲什麼是 <span class="math inline">\(\sqrt{d_k}\)</span>，而不是其它係數呢？</strong> 本節主要摘錄<a href="https://spaces.ac.cn/archives/9812">蘇劍林的系列文章</a>中的結論，對這個問題作簡要的討論。</p>
-<p>Softmax 是一個將向量映射爲向量的函數。首先，我們注意到 Softmax 輸入向量的方差對於其輸出向量的分佈有重要影響。</p>
+<h3 class="anchored" data-anchor-id="attention-的縮放係數">Attention 的缩放系数</h3>
+<p>从 <a class="quarto-xref" href="#eq-sdpa">Equation 1</a> 可以看到，在执行 Softmax 函数前，SDPA 使用系数 <span class="math inline">\(\frac{1}{\sqrt{d_k}}\)</span> 对输入作了缩放。<strong>为什么是 <span class="math inline">\(\sqrt{d_k}\)</span>，而不是其它系数呢？</strong> 本节主要摘录<a href="https://spaces.ac.cn/archives/9812">苏剑林的系列文章</a>中的结论，对这个问题作简要的讨论。</p>
+<p>Softmax 是一个将向量映射为向量的函数。首先，我们注意到 Softmax 输入向量的方差对于其输出向量的分布有重要影响。</p>
 <div class="cell" data-execution_count="1" id="cell-fig-softmax-output">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a><span class="im">import</span> torch</span>
@@ -310,37 +320,37 @@ set_ticklabels() should only be used with a fixed number of ticks, i.e. after se
 <div class="quarto-float quarto-figure quarto-figure-center anchored" id="fig-softmax-output">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-softmax-output-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img class="figure-img" height="419" src="multi_head_20240311/figure-html/fig-softmax-output-output-2.png" width="490"/>
+<img class="figure-img" height="419" src="/assets/multi_head_20240311/figure-html/fig-softmax-output-output-2.png" width="490"/>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-softmax-output-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure 1: Softmax 輸入向量的方差對輸出向量的影響。橫軸表示輸入向量的方差。圖像的每一列表示 Softmax 對應該方差時輸出的向量。爲便於觀察，向量都經過排序。
+Figure 1: Softmax 输入向量的方差对输出向量的影响。横轴表示输入向量的方差。图像的每一列表示 Softmax 对应该方差时输出的向量。为便于观察，向量都经过排序。
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>由 <a class="quarto-xref" href="#fig-softmax-output">Figure 1</a> 可見，Softmax 函數的輸入向量方差越小，則輸出越接近 <span class="math inline">\(\vec 0\)</span>；反之，Softmax 的輸出越接近 one-hot 編碼，即只有一個元素是 1，其它元素都接近 0。然而，這兩種極端情況都容易引發梯度消失問題。（這在我的《<a href="./softmax20240109_zh-cn.html">Softmax 函數的性質</a>》一文中已經給出了推導。）</p>
-<p>爲了避免梯度消失，我們既不希望 Softmax 的輸出接近 <span class="math inline">\(\vec 0\)</span>，也不希望其成爲 one-hot 編碼。下面的程序通過直觀的方式演示了其中的原因：</p>
+<p>由 <a class="quarto-xref" href="#fig-softmax-output">Figure 1</a> 可见，Softmax 函数的输入向量方差越小，则输出越接近 <span class="math inline">\(\vec 0\)</span>；反之，Softmax 的输出越接近 one-hot 编码，即只有一个元素是 1，其它元素都接近 0。然而，这两种极端情况都容易引发梯度消失问题。（这在我的《<a href="/softmax20240109.html">Softmax 函数的性质</a>》一文中已经给出了推导。）</p>
+<p>为了避免梯度消失，我们既不希望 Softmax 的输出接近 <span class="math inline">\(\vec 0\)</span>，也不希望其成为 one-hot 编码。下面的程序通过直观的方式演示了其中的原因：</p>
 <div class="cell" data-execution_count="2" id="cell-fig-softmax-grad">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-hidden="true" href="#cb3-1" tabindex="-1"></a><span class="co"># 向量的長度</span></span>
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-hidden="true" href="#cb3-1" tabindex="-1"></a><span class="co"># 向量的长度</span></span>
 <span id="cb3-2"><a aria-hidden="true" href="#cb3-2" tabindex="-1"></a>length <span class="op">=</span> <span class="dv">128</span></span>
-<span id="cb3-3"><a aria-hidden="true" href="#cb3-3" tabindex="-1"></a><span class="co"># 縮放係數，影響輸入向量的方差大小</span></span>
+<span id="cb3-3"><a aria-hidden="true" href="#cb3-3" tabindex="-1"></a><span class="co"># 缩放系数，影响输入向量的方差大小</span></span>
 <span id="cb3-4"><a aria-hidden="true" href="#cb3-4" tabindex="-1"></a>scales <span class="op">=</span> [<span class="dv">2</span><span class="op">**</span>(i <span class="op">/</span> <span class="dv">3</span>) <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">10</span>)]</span>
 <span id="cb3-5"><a aria-hidden="true" href="#cb3-5" tabindex="-1"></a>xs <span class="op">=</span> []</span>
 <span id="cb3-6"><a aria-hidden="true" href="#cb3-6" tabindex="-1"></a>ys <span class="op">=</span> []</span>
 <span id="cb3-7"><a aria-hidden="true" href="#cb3-7" tabindex="-1"></a><span class="cf">for</span> _ <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1000</span>):</span>
-<span id="cb3-8"><a aria-hidden="true" href="#cb3-8" tabindex="-1"></a>    <span class="co"># 隨機選擇一個縮放係數</span></span>
+<span id="cb3-8"><a aria-hidden="true" href="#cb3-8" tabindex="-1"></a>    <span class="co"># 随机选择一个缩放系数</span></span>
 <span id="cb3-9"><a aria-hidden="true" href="#cb3-9" tabindex="-1"></a>    m <span class="op">=</span> np.random.choice(scales)</span>
-<span id="cb3-10"><a aria-hidden="true" href="#cb3-10" tabindex="-1"></a>    <span class="co"># 隨機初始化 Softmax 的輸入，並縮放</span></span>
+<span id="cb3-10"><a aria-hidden="true" href="#cb3-10" tabindex="-1"></a>    <span class="co"># 随机初始化 Softmax 的输入，并缩放</span></span>
 <span id="cb3-11"><a aria-hidden="true" href="#cb3-11" tabindex="-1"></a>    x <span class="op">=</span> torch.tensor(np.random.randn(length) <span class="op">*</span> m, requires_grad<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb3-12"><a aria-hidden="true" href="#cb3-12" tabindex="-1"></a>    <span class="co"># 執行 Softmax 函數</span></span>
+<span id="cb3-12"><a aria-hidden="true" href="#cb3-12" tabindex="-1"></a>    <span class="co"># 执行 Softmax 函数</span></span>
 <span id="cb3-13"><a aria-hidden="true" href="#cb3-13" tabindex="-1"></a>    y <span class="op">=</span> torch.softmax(x, dim<span class="op">=</span><span class="dv">0</span>)</span>
-<span id="cb3-14"><a aria-hidden="true" href="#cb3-14" tabindex="-1"></a>    <span class="co"># 橫軸爲 max(y)</span></span>
+<span id="cb3-14"><a aria-hidden="true" href="#cb3-14" tabindex="-1"></a>    <span class="co"># 横轴为 max(y)</span></span>
 <span id="cb3-15"><a aria-hidden="true" href="#cb3-15" tabindex="-1"></a>    xs.append(y.<span class="bu">max</span>().item())</span>
 <span id="cb3-16"><a aria-hidden="true" href="#cb3-16" tabindex="-1"></a>    label <span class="op">=</span> torch.rand(y.shape)</span>
 <span id="cb3-17"><a aria-hidden="true" href="#cb3-17" tabindex="-1"></a>    loss <span class="op">=</span> torch.<span class="bu">abs</span>(label <span class="op">-</span> y).mean()</span>
 <span id="cb3-18"><a aria-hidden="true" href="#cb3-18" tabindex="-1"></a>    loss.backward()</span>
-<span id="cb3-19"><a aria-hidden="true" href="#cb3-19" tabindex="-1"></a>    <span class="co"># 縱軸爲梯度絕對值的最大值</span></span>
+<span id="cb3-19"><a aria-hidden="true" href="#cb3-19" tabindex="-1"></a>    <span class="co"># 纵轴为梯度绝对值的最大值</span></span>
 <span id="cb3-20"><a aria-hidden="true" href="#cb3-20" tabindex="-1"></a>    ys.append(x.grad.<span class="bu">abs</span>().<span class="bu">max</span>().item())</span>
 <span id="cb3-21"><a aria-hidden="true" href="#cb3-21" tabindex="-1"></a>plt.scatter(xs, ys)</span>
 <span id="cb3-22"><a aria-hidden="true" href="#cb3-22" tabindex="-1"></a>plt.xlabel(<span class="st">'Max value of Softmax output'</span>)</span>
@@ -350,24 +360,24 @@ Figure 1: Softmax 輸入向量的方差對輸出向量的影響。橫軸表示�
 <div class="quarto-float quarto-figure quarto-figure-center anchored" id="fig-softmax-grad">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-softmax-grad-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img class="figure-img" height="429" src="multi_head_20240311/figure-html/fig-softmax-grad-output-1.png" width="614"/>
+<img class="figure-img" height="429" src="/assets/multi_head_20240311/figure-html/fig-softmax-grad-output-1.png" width="614"/>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-softmax-grad-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure 2: 圖像的橫軸爲 Softmax 的輸出最大值。當該數值接近最小值的時候，表示輸出向量接近均勻分佈。而當該數值接近 1 的時候，表明輸出向量接近 one-hot 向量；縱軸是經過損失的反向傳播後，梯度絕對值的最大值。
+Figure 2: 图像的横轴为 Softmax 的输出最大值。当该数值接近最小值的时候，表示输出向量接近均匀分布。而当该数值接近 1 的时候，表明输出向量接近 one-hot 向量；纵轴是经过损失的反向传播后，梯度绝对值的最大值。
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>從 <a class="quarto-xref" href="#fig-softmax-grad">Figure 2</a> 可以看到，當 Softmax 的輸入接近 <span class="math inline">\(0\)</span> 向量或者 one-hot 向量的時候，容易發生梯度消失現象，此時梯度的絕對值接近 <span class="math inline">\(0\)</span>。</p>
-<p>綜上所述，爲儘量避免 Softmax 的梯度消失，<strong>控制輸入向量的方差很重要</strong>。假設 <span class="math inline">\(\vec q\)</span> 和 <span class="math inline">\(\vec k\)</span> 都是 <span class="math inline">\(0\)</span> 均值的，二者相互獨立，方差分別爲 <span class="math inline">\(v_q\)</span> 和 <span class="math inline">\(v_k\)</span>，不難證明它們的內積 <span class="math inline">\(\vec q^T \vec k\)</span> 的數學期望爲 <span class="math inline">\(0\)</span>。</p>
+<p>从 <a class="quarto-xref" href="#fig-softmax-grad">Figure 2</a> 可以看到，当 Softmax 的输入接近 <span class="math inline">\(0\)</span> 向量或者 one-hot 向量的时候，容易发生梯度消失现象，此时梯度的绝对值接近 <span class="math inline">\(0\)</span>。</p>
+<p>综上所述，为尽量避免 Softmax 的梯度消失，<strong>控制输入向量的方差很重要</strong>。假设 <span class="math inline">\(\vec q\)</span> 和 <span class="math inline">\(\vec k\)</span> 都是 <span class="math inline">\(0\)</span> 均值的，二者相互独立，方差分别为 <span class="math inline">\(v_q\)</span> 和 <span class="math inline">\(v_k\)</span>，不难证明它们的内积 <span class="math inline">\(\vec q^T \vec k\)</span> 的数学期望为 <span class="math inline">\(0\)</span>。</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout" class="callout-header d-flex align-content-center" data-bs-target=".callout-2-contents" data-bs-toggle="collapse">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-展開證明
+展开证明
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -385,14 +395,14 @@ Figure 2: 圖像的橫軸爲 Softmax 的輸出最大值。當該數值接近最
 </div>
 </div>
 </div>
-<p><span class="math inline">\(\vec q^T \vec k\)</span> 的方差爲 <span class="math inline">\(d_k v_q v_k\)</span>。</p>
+<p><span class="math inline">\(\vec q^T \vec k\)</span> 的方差为 <span class="math inline">\(d_k v_q v_k\)</span>。</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout" class="callout-header d-flex align-content-center" data-bs-target=".callout-3-contents" data-bs-toggle="collapse">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-展開證明
+展开证明
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -403,7 +413,7 @@ Figure 2: 圖像的橫軸爲 Softmax 的輸出最大值。當該數值接近最
 \text{Var}(\vec q^T \vec k) &amp;= \text{Var}\left(\sum_{i=1}^{d_k} (q_i k_i)\right) \\
 \end{align*}
 \]</span></p>
-<p>假設 <span class="math inline">\(\vec q^T \vec k\)</span> 的任意兩個維度都是獨立同分布的，那麼</p>
+<p>假设 <span class="math inline">\(\vec q^T \vec k\)</span> 的任意两个维度都是独立同分布的，那么</p>
 <p><span class="math display">\[
 \begin{align*}
 \text{Var}(\vec q^T \vec k) &amp;= d_k \text{Var}(q_i k_i) \\
@@ -414,17 +424,17 @@ Figure 2: 圖像的橫軸爲 Softmax 的輸出最大值。當該數值接近最
 &amp;= d_k v_q v_k
 \end{align*}
 \]</span></p>
-<p>於是 <span class="math inline">\(\text{Var}(\vec q^T \vec k / \sqrt{d_k}) = v_q v_k\)</span>。</p>
+<p>于是 <span class="math inline">\(\text{Var}(\vec q^T \vec k / \sqrt{d_k}) = v_q v_k\)</span>。</p>
 </div>
 </div>
 </div>
-<p>因此，假設輸入的 query 和 value 是標準正態分佈（均值爲 <span class="math inline">\(0\)</span>，方差爲 <span class="math inline">\(1\)</span>），那麼經過 <span class="math inline">\(1/\sqrt{d_k}\)</span> 的縮放處理，就能保持 softmax 的輸入也是標準正態分佈，避免方差過小或過大。</p>
+<p>因此，假设输入的 query 和 value 是标准正态分布（均值为 <span class="math inline">\(0\)</span>，方差为 <span class="math inline">\(1\)</span>），那么经过 <span class="math inline">\(1/\sqrt{d_k}\)</span> 的缩放处理，就能保持 softmax 的输入也是标准正态分布，避免方差过小或过大。</p>
 </section>
 <section class="level3" id="代碼實現">
-<h3 class="anchored" data-anchor-id="代碼實現">代碼實現</h3>
-<p>在充分理解清楚 SDPA 的計算公式的前提下，用 PyTorch 實現它就不困難。需要注意的是 <a class="quarto-xref" href="#eq-sdpa">Equation 1</a> 中沒有體現 attention mask，但我們要在代碼實現中支持它。attention mask 用於在訓練中阻止模型看到未來的 token，這對訓練聊天機器人、機器翻譯模型等生成式模型是必要的。</p>
-<p>在實現中，<code>mask</code> 矩陣的值會被加到注意力矩陣上。如果 <code>mask</code> 矩陣中有一個值非常小（接近 <span class="math inline">\(-\infty\)</span>），那麼對應的注意力就會在 <code>softmax</code> 中被抑制。</p>
-<p>下列代碼實現了 scaled dot-product attention：</p>
+<h3 class="anchored" data-anchor-id="代碼實現">代码实现</h3>
+<p>在充分理解清楚 SDPA 的计算公式的前提下，用 PyTorch 实现它就不困难。需要注意的是 <a class="quarto-xref" href="#eq-sdpa">Equation 1</a> 中没有体现 attention mask，但我们要在代码实现中支持它。attention mask 用于在训练中阻止模型看到未来的 token，这对训练聊天机器人、机器翻译模型等生成式模型是必要的。</p>
+<p>在实现中，<code>mask</code> 矩阵的值会被加到注意力矩阵上。如果 <code>mask</code> 矩阵中有一个值非常小（接近 <span class="math inline">\(-\infty\)</span>），那么对应的注意力就会在 <code>softmax</code> 中被抑制。</p>
+<p>下列代码实现了 scaled dot-product attention：</p>
 <div class="cell" data-execution_count="3" id="b335c8d9">
 <div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a aria-hidden="true" href="#cb4-1" tabindex="-1"></a><span class="im">import</span> torch</span>
 <span id="cb4-2"><a aria-hidden="true" href="#cb4-2" tabindex="-1"></a><span class="im">import</span> torch.nn <span class="im">as</span> nn</span>
@@ -442,7 +452,7 @@ Figure 2: 圖像的橫軸爲 Softmax 的輸出最大值。當該數值接近最
 <span id="cb4-14"><a aria-hidden="true" href="#cb4-14" tabindex="-1"></a>    ret <span class="op">=</span> torch.einsum(<span class="st">'nls,nse-&gt;nle'</span>, attn_weights, v)</span>
 <span id="cb4-15"><a aria-hidden="true" href="#cb4-15" tabindex="-1"></a>    <span class="cf">return</span> ret, attn_weights</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </div>
-<p>讓我們看看實現的 <code>my_scaled_dot_product_attention</code> 函數能不能正常運行：</p>
+<p>让我们看看实现的 <code>my_scaled_dot_product_attention</code> 函数能不能正常运行：</p>
 <div class="cell" data-execution_count="4" id="40844b34">
 <div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a aria-hidden="true" href="#cb5-1" tabindex="-1"></a>batch_size <span class="op">=</span> <span class="dv">1</span></span>
 <span id="cb5-2"><a aria-hidden="true" href="#cb5-2" tabindex="-1"></a>length <span class="op">=</span> <span class="dv">2</span></span>
@@ -452,39 +462,39 @@ Figure 2: 圖像的橫軸爲 Softmax 的輸出最大值。當該數值接近最
 <span id="cb5-6"><a aria-hidden="true" href="#cb5-6" tabindex="-1"></a>v <span class="op">=</span> torch.rand((batch_size, length, embed_dim))</span>
 <span id="cb5-7"><a aria-hidden="true" href="#cb5-7" tabindex="-1"></a>mask <span class="op">=</span> torch.rand((length, length))</span>
 <span id="cb5-8"><a aria-hidden="true" href="#cb5-8" tabindex="-1"></a>ret, attn_weights <span class="op">=</span> my_scaled_dot_product_attention(q, k, v, mask)</span>
-<span id="cb5-9"><a aria-hidden="true" href="#cb5-9" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'attention 操作返回結果：'</span>, ret)</span>
-<span id="cb5-10"><a aria-hidden="true" href="#cb5-10" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'attention 矩陣爲：'</span>, attn_weights)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
+<span id="cb5-9"><a aria-hidden="true" href="#cb5-9" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'attention 操作返回结果：'</span>, ret)</span>
+<span id="cb5-10"><a aria-hidden="true" href="#cb5-10" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'attention 矩阵为：'</span>, attn_weights)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>attention 操作返回結果： tensor([[[0.1823, 0.8812, 0.8887, 0.5390],
+<pre><code>attention 操作返回结果： tensor([[[0.1823, 0.8812, 0.8887, 0.5390],
          [0.1700, 0.8743, 0.9031, 0.4876]]])
-attention 矩陣爲： tensor([[[0.2923, 0.7077],
+attention 矩阵为： tensor([[[0.2923, 0.7077],
          [0.4747, 0.5253]]])</code></pre>
 </div>
 </div>
 </section>
 <section class="level3" id="正確性檢查">
-<h3 class="anchored" data-anchor-id="正確性檢查">正確性檢查</h3>
-<p>實現完這一步，可以觀察返回 attention 矩陣的各行之和是否爲 1。如果不爲 1，說明實現有問題。</p>
+<h3 class="anchored" data-anchor-id="正確性檢查">正确性检查</h3>
+<p>实现完这一步，可以观察返回 attention 矩阵的各行之和是否为 1。如果不为 1，说明实现有问题。</p>
 <div class="cell" data-execution_count="5" id="ec5e12c4">
 <div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a aria-hidden="true" href="#cb7-1" tabindex="-1"></a><span class="cf">assert</span> torch.<span class="bu">all</span>(attn_weights.<span class="bu">sum</span>(<span class="op">-</span><span class="dv">1</span>) <span class="op">-</span> <span class="dv">1</span> <span class="op">&lt;</span> <span class="fl">1e-6</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </div>
-<p>在準備好 scaled dot product attention 的基礎上，我們便可以着手實現 multi-head attention 了。</p>
+<p>在准备好 scaled dot product attention 的基础上，我们便可以着手实现 multi-head attention 了。</p>
 </section>
 </section>
 <section class="level2" id="multi-head-attention">
 <h2 class="anchored" data-anchor-id="multi-head-attention">Multi-head Attention</h2>
 <section class="level3" id="代碼實現-1">
-<h3 class="anchored" data-anchor-id="代碼實現-1">代碼實現</h3>
-<p>根據原論文描述，MHA 的實現爲：</p>
+<h3 class="anchored" data-anchor-id="代碼實現-1">代码实现</h3>
+<p>根据原论文描述，MHA 的实现为：</p>
 <p><span class="math display">\[ \text{MultiHead}(Q, K, V) = \text{Concat}(\text{head}_1, ..., \text{head}_h)W^O \]</span></p>
-<p>其中 <span class="math inline">\(\text{head}_i = \text{Attention}(QW^Q_i, KW^K_i, VW^V_i)\)</span>。據此可知，MHA 操作爲：</p>
+<p>其中 <span class="math inline">\(\text{head}_i = \text{Attention}(QW^Q_i, KW^K_i, VW^V_i)\)</span>。据此可知，MHA 操作为：</p>
 <ol type="1">
-<li>將 query、key 和 value 拆分成若干個 head，對這些 head 分別作線性變換；</li>
-<li>對每個 head 分別執行 scaled dot-product attention；</li>
-<li>將所有 head 的 attention 的結果合併，經過一層線性變換後返回。</li>
+<li>将 query、key 和 value 拆分成若干个 head，对这些 head 分别作线性变换；</li>
+<li>对每个 head 分别执行 scaled dot-product attention；</li>
+<li>将所有 head 的 attention 的结果合并，经过一层线性变换后返回。</li>
 </ol>
-<p>通過在多個 head 上執行 attention，MHA 允許模型在不同的子空間收集不同位置的信息，增加了 attention 機制的表達能力。</p>
-<p>代碼實現如下：</p>
+<p>通过在多个 head 上执行 attention，MHA 允许模型在不同的子空间收集不同位置的信息，增加了 attention 机制的表达能力。</p>
+<p>代码实现如下：</p>
 <div class="cell" data-execution_count="6" id="047049a9">
 <div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a aria-hidden="true" href="#cb8-1" tabindex="-1"></a><span class="kw">class</span> MyMultiheadAttention(nn.Module):</span>
 <span id="cb8-2"><a aria-hidden="true" href="#cb8-2" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(</span>
@@ -530,8 +540,8 @@ attention 矩陣爲： tensor([[[0.2923, 0.7077],
 </div>
 </section>
 <section class="level3" id="正確性檢查-1">
-<h3 class="anchored" data-anchor-id="正確性檢查-1">正確性檢查</h3>
-<p>首先，我們先比較一下本文實現的 multi-head attention 和 torch 官方實現的參數設置。我們將會看到所有參數名稱和參數尺寸都是一致的。這表明我們的 multi-head attention 與 torch 的官方實現兼容。</p>
+<h3 class="anchored" data-anchor-id="正確性檢查-1">正确性检查</h3>
+<p>首先，我们先比较一下本文实现的 multi-head attention 和 torch 官方实现的参数设置。我们将会看到所有参数名称和参数尺寸都是一致的。这表明我们的 multi-head attention 与 torch 的官方实现兼容。</p>
 <div class="cell" data-execution_count="7" id="17bd987d">
 <div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a aria-hidden="true" href="#cb9-1" tabindex="-1"></a>batch_size <span class="op">=</span> <span class="dv">2</span></span>
 <span id="cb9-2"><a aria-hidden="true" href="#cb9-2" tabindex="-1"></a>embed_dim <span class="op">=</span> <span class="dv">16</span></span>
@@ -556,14 +566,14 @@ out_proj.weight torch.Size([16, 16])
 out_proj.bias torch.Size([16])</code></pre>
 </div>
 </div>
-<p>接下來，我們檢查我們實現的 MHA 和 torch 版本 MHA 的輸出是否完全一致。在進行比較之前，我們先進行參數的複製，保持兩個模塊的參數完全相同。</p>
+<p>接下来，我们检查我们实现的 MHA 和 torch 版本 MHA 的输出是否完全一致。在进行比较之前，我们先进行参数的复制，保持两个模块的参数完全相同。</p>
 <div class="cell" data-execution_count="8" id="1d98e747">
 <div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a aria-hidden="true" href="#cb11-1" tabindex="-1"></a>my_mha_parameters <span class="op">=</span> <span class="bu">dict</span>(my_mha.named_parameters())</span>
 <span id="cb11-2"><a aria-hidden="true" href="#cb11-2" tabindex="-1"></a><span class="cf">for</span> n, p <span class="kw">in</span> torch_mha.named_parameters():</span>
 <span id="cb11-3"><a aria-hidden="true" href="#cb11-3" tabindex="-1"></a>    my_mha_parameters[n].data.copy_(p)</span>
 <span id="cb11-4"><a aria-hidden="true" href="#cb11-4" tabindex="-1"></a>    <span class="cf">assert</span> torch.<span class="bu">all</span>(p <span class="op">==</span> my_mha_parameters[n])</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 </div>
-<p>下列代碼對函數的輸出進行檢查：</p>
+<p>下列代码对函数的输出进行检查：</p>
 <div class="cell" data-execution_count="9" id="b3432afa">
 <div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a aria-hidden="true" href="#cb12-1" tabindex="-1"></a>query <span class="op">=</span> torch.rand((length, batch_size, embed_dim))</span>
 <span id="cb12-2"><a aria-hidden="true" href="#cb12-2" tabindex="-1"></a>key <span class="op">=</span> torch.rand((length, batch_size, embed_dim))</span>
@@ -586,11 +596,11 @@ out_proj.bias torch.Size([16])</code></pre>
 <pre><code>Difference: 0.0000, 0.0000</code></pre>
 </div>
 </div>
-<p>檢查結果表明我們實現的 multi-head attention 輸出與 torch 官方實現的完全一致，驗證了代碼的正確性。</p>
+<p>检查结果表明我们实现的 multi-head attention 输出与 torch 官方实现的完全一致，验证了代码的正确性。</p>
 </section>
 </section>
 <section class="level2" id="練習題">
-<h2 class="anchored" data-anchor-id="練習題">練習題</h2>
+<h2 class="anchored" data-anchor-id="練習題">练习题</h2>
 <div class="callout callout-style-default callout-note callout-titled" title="例子 1">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -601,21 +611,21 @@ out_proj.bias torch.Size([16])</code></pre>
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>改變 MHA 的 heads 數會如何改變 MHA 的參數量？</p>
+<p>改变 MHA 的 heads 数会如何改变 MHA 的参数量？</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout" class="callout-header d-flex align-content-center" data-bs-target=".callout-4-contents" data-bs-toggle="collapse">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-參考答案
+参考答案
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div class="callout-4-contents callout-collapse collapse" id="callout-4">
 <div class="callout-body-container callout-body">
-<p>MHA 的參數量與 head 的數量無關，這從代碼中也能很容易看出來。</p>
-<p>實驗也驗證了這一點。</p>
+<p>MHA 的参数量与 head 的数量无关，这从代码中也能很容易看出来。</p>
+<p>实验也验证了这一点。</p>
 <div class="cell" data-execution_count="10" id="89cd889f">
 <div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a aria-hidden="true" href="#cb14-1" tabindex="-1"></a>embed_dim <span class="op">=</span> <span class="dv">16</span></span>
 <span id="cb14-2"><a aria-hidden="true" href="#cb14-2" tabindex="-1"></a>num_heads <span class="op">=</span> <span class="dv">4</span></span>
@@ -647,23 +657,23 @@ out_proj.bias torch.Size([16])</code></pre>
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>在自注意力機制中，MHA 的時間複雜度是多少？和 head 數有關嗎？</p>
+<p>在自注意力机制中，MHA 的时间复杂度是多少？和 head 数有关吗？</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout" class="callout-header d-flex align-content-center" data-bs-target=".callout-6-contents" data-bs-toggle="collapse">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-參考答案
+参考答案
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div class="callout-6-contents callout-collapse collapse" id="callout-6">
 <div class="callout-body-container callout-body">
-<p>首先，由 <a class="quarto-xref" href="#eq-sdpa">Equation 1</a> 可以看出，單頭注意力機制的時間複雜度是 <span class="math inline">\(O(n^2 d)\)</span>，其中 <span class="math inline">\(n\)</span> 爲序列長度，<span class="math inline">\(d\)</span> 爲特徵維度。</p>
-<p>接下來考慮 MHA 的時間複雜度。MHA 先對輸入向量作線性變換得到 Q、K、V，這部分的時間複雜度爲 <span class="math inline">\(O(n d^2)\)</span>；然後這些特徵被拆分爲 <span class="math inline">\(h\)</span> 個 head，分別做 attention，這個部分的時間複雜度爲 <span class="math inline">\(O(n^2 \frac{d}{h} \times h)\)</span>，其中 <span class="math inline">\(h\)</span> 爲 head 數。最後 MHA 再做一次線性變換，時間複雜度爲 <span class="math inline">\(O(n d^2)\)</span>。</p>
-<p>因此，總的來看，MHA 的時間複雜度爲 <span class="math inline">\(O(n^2 d + n d^2)\)</span>，與 head 數無關。</p>
-<p>從 <a href="https://stackoverflow.com/questions/65703260/computational-complexity-of-self-attention-in-the-transformer-model">Stack Overflow 的這個網頁</a>可以看到一些有趣的討論。</p>
+<p>首先，由 <a class="quarto-xref" href="#eq-sdpa">Equation 1</a> 可以看出，单头注意力机制的时间复杂度是 <span class="math inline">\(O(n^2 d)\)</span>，其中 <span class="math inline">\(n\)</span> 为序列长度，<span class="math inline">\(d\)</span> 为特征维度。</p>
+<p>接下来考虑 MHA 的时间复杂度。MHA 先对输入向量作线性变换得到 Q、K、V，这部分的时间复杂度为 <span class="math inline">\(O(n d^2)\)</span>；然后这些特征被拆分为 <span class="math inline">\(h\)</span> 个 head，分别做 attention，这个部分的时间复杂度为 <span class="math inline">\(O(n^2 \frac{d}{h} \times h)\)</span>，其中 <span class="math inline">\(h\)</span> 为 head 数。最后 MHA 再做一次线性变换，时间复杂度为 <span class="math inline">\(O(n d^2)\)</span>。</p>
+<p>因此，总的来看，MHA 的时间复杂度为 <span class="math inline">\(O(n^2 d + n d^2)\)</span>，与 head 数无关。</p>
+<p>从 <a href="https://stackoverflow.com/questions/65703260/computational-complexity-of-self-attention-in-the-transformer-model">Stack Overflow 的这个网页</a>可以看到一些有趣的讨论。</p>
 </div>
 </div>
 </div>
@@ -671,16 +681,16 @@ out_proj.bias torch.Size([16])</code></pre>
 </div>
 </section>
 <section class="level2" id="總結">
-<h2 class="anchored" data-anchor-id="總結">總結</h2>
-<p>推薦閱讀：</p>
+<h2 class="anchored" data-anchor-id="總結">总结</h2>
+<p>推荐阅读：</p>
 <ul>
-<li><a href="https://pytorch.org/docs/2.2/generated/torch.nn.functional.scaled_dot_product_attention.html#torch.nn.functional.scaled_dot_product_attention">torch 官方的 scaled dot-product attention 文檔</a>中簡要介紹了一種 scaled dot-product attention 的 Python 實現方式。</li>
-<li>論文 MQA <span class="citation" data-cites="Shazeer2019MQA"><a href="#ref-Shazeer2019MQA" role="doc-biblioref">[3]</a></span> 中的 Background 一節對各類 Attention 有詳細介紹，推薦一讀。</li>
+<li><a href="https://pytorch.org/docs/2.2/generated/torch.nn.functional.scaled_dot_product_attention.html#torch.nn.functional.scaled_dot_product_attention">torch 官方的 scaled dot-product attention 文档</a>中简要介绍了一种 scaled dot-product attention 的 Python 实现方式。</li>
+<li>论文 MQA <span class="citation" data-cites="Shazeer2019MQA"><a href="#ref-Shazeer2019MQA" role="doc-biblioref">[3]</a></span> 中的 Background 一节对各类 Attention 有详细介绍，推荐一读。</li>
 </ul>
 </section>
 <section class="level2 unnumbered" id="參考文獻">
 </section>
-<div class="default" id="quarto-appendix"><section class="quarto-appendix-contents" id="quarto-bibliography" role="doc-bibliography"><h2 class="anchored quarto-appendix-heading">參考文獻</h2><div class="references csl-bib-body" data-entry-spacing="0" id="refs" role="list">
+<div class="default" id="quarto-appendix"><section class="quarto-appendix-contents" id="quarto-bibliography" role="doc-bibliography"><h2 class="anchored quarto-appendix-heading">参考文献</h2><div class="references csl-bib-body" data-entry-spacing="0" id="refs" role="list">
 <div class="csl-entry" id="ref-vaswani_attention_2017" role="listitem">
 <div class="csl-left-margin">[1] </div><div class="csl-right-inline">A. Vaswani <em>et al.</em>, <span>“Attention is all you need,”</span> <em>Advances in Neural Information Processing Systems</em>, vol. 30, 2017, Available: <a href="https://arxiv.org/abs/1706.03762">https://arxiv.org/abs/1706.03762</a></div>
 </div>
@@ -1117,23 +1127,23 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 算法">[ 算法 ]</a></span>
                 <span class="post_date">2024-03-11</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#注意力機制, </a></span>
+                            <span><a href="/">#注意力機制, </a></span>
                         
-                            <span><a href="./">#多頭注意力, </a></span>
+                            <span><a href="/">#多頭注意力, </a></span>
                         
-                            <span><a href="./">#深度學習, </a></span>
+                            <span><a href="/">#深度學習, </a></span>
                         
-                            <span><a href="./">#自然語言處理, </a></span>
+                            <span><a href="/">#自然語言處理, </a></span>
                         
-                            <span><a href="./">#Multi-head Attention, </a></span>
+                            <span><a href="/">#Multi-head Attention, </a></span>
                         
                     
                 </div>
@@ -1142,30 +1152,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././multi_head_20240311.html&text=手寫 Multi-Head Attention：從公式到代碼實現&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/multi_head_20240311.html&text=手写 Multi-Head Attention：从公式到代码实现&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././multi_head_20240311.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/multi_head_20240311.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././multi_head_20240311.html&t=手寫 Multi-Head Attention：從公式到代碼實現"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/multi_head_20240311.html&t=手写 Multi-Head Attention：从公式到代码实现"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././multi_head_20240311.html&title=手寫 Multi-Head Attention：從公式到代碼實現"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/multi_head_20240311.html&title=手写 Multi-Head Attention：从公式到代码实现"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=手寫 Multi-Head Attention：從公式到代碼實現&amp;body=Viens découvrir un article à propos de [手寫 Multi-Head Attention：從公式到代碼實現] sur le site de 執迷. ././multi_head_20240311.html"
+                            href="mailto:?subject=手写 Multi-Head Attention：从公式到代码实现&amp;body=Viens découvrir un article à propos de [手写 Multi-Head Attention：从公式到代码实现] sur le site de 執迷. /multi_head_20240311.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -1212,7 +1222,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./multi_head_20240311_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/multi_head_20240311.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

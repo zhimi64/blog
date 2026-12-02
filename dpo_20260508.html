@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/dpo_20260508.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/dpo_20260508.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/dpo_20260508.html">
+        
         <!-- Site Meta Data -->
-        <title>DPO算法的學習和推導</title>
+        <title>DPO算法的学习和推导</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././dpo_20260508.html">
-    <meta name="twitter:title" content="執迷的博客 ~ DPO算法的學習和推導">
+    <meta name="twitter:url" content="/dpo_20260508.html">
+    <meta name="twitter:title" content="執迷的博客 ~ DPO算法的学习和推导">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ DPO算法的學習和推導"/>
+    <meta property="og:title" content="執迷的博客 ~ DPO算法的学习和推导"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././dpo_20260508.html" rel="bookmark"
-                                                  title="Permalink to DPO算法的學習和推導">DPO算法的學習和推導</a></h2>
+            <h2 class="post_title post_detail"><a href="/dpo_20260508.html" rel="bookmark"
+                                                  title="Permalink to DPO算法的学习和推导">DPO算法的学习和推导</a></h2>
             
     
             <p>
@@ -231,10 +241,10 @@
 <h2 id="toc-title">Table of contents</h2>
 <ul>
 <li><a class="nav-link active" data-scroll-target="#bt模型" href="#bt模型" id="toc-bt模型">BT模型</a></li>
-<li><a class="nav-link" data-scroll-target="#rl的目標函數" href="#rl的目標函數" id="toc-rl的目標函數">RL的目標函數</a></li>
-<li><a class="nav-link" data-scroll-target="#獎勵函數和最優策略之間的關係" href="#獎勵函數和最優策略之間的關係" id="toc-獎勵函數和最優策略之間的關係">獎勵函數和最優策略之間的關係</a></li>
-<li><a class="nav-link" data-scroll-target="#dpo的損失函數" href="#dpo的損失函數" id="toc-dpo的損失函數">DPO的損失函數</a></li>
-<li><a class="nav-link" data-scroll-target="#dpo的局限性和優化點" href="#dpo的局限性和優化點" id="toc-dpo的局限性和優化點">DPO的局限性和優化點</a></li>
+<li><a class="nav-link" data-scroll-target="#rl的目標函數" href="#rl的目標函數" id="toc-rl的目標函數">RL的目标函数</a></li>
+<li><a class="nav-link" data-scroll-target="#獎勵函數和最優策略之間的關係" href="#獎勵函數和最優策略之間的關係" id="toc-獎勵函數和最優策略之間的關係">奖励函数和最优策略之间的关系</a></li>
+<li><a class="nav-link" data-scroll-target="#dpo的損失函數" href="#dpo的損失函數" id="toc-dpo的損失函數">DPO的损失函数</a></li>
+<li><a class="nav-link" data-scroll-target="#dpo的局限性和優化點" href="#dpo的局限性和優化點" id="toc-dpo的局限性和優化點">DPO的局限性和优化点</a></li>
 </ul>
 </nav>
 </div>
@@ -254,18 +264,18 @@
   margin: 0.4em 0;
 }
 </style>
-<p>DPO（Direct Preference Optimization）是一種不需要顯式訓練獎勵模型、也不需要強化學習（RL）的偏好對齊方法。它直接將人類偏好信號融入策略模型的損失函數中，通過一個閉式推導繞過了傳統 RLHF 中的 PPO 步驟。</p>
-<p>本文從 Bradley-Terry 模型出發，逐步推導 DPO 的損失函數，並討論其局限性與改進方向。</p>
+<p>DPO（Direct Preference Optimization）是一种不需要显式训练奖励模型、也不需要强化学习（RL）的偏好对齐方法。它直接将人类偏好信号融入策略模型的损失函数中，通过一个闭式推导绕过了传统 RLHF 中的 PPO 步骤。</p>
+<p>本文从 Bradley-Terry 模型出发，逐步推导 DPO 的损失函数，并讨论其局限性与改进方向。</p>
 <section class="level2" id="bt模型">
 <h2 class="anchored" data-anchor-id="bt模型">BT模型</h2>
-<p>Bradley-Terry模型約定人類偏好分佈可以表示為如下形式： <span class="math display">\[
+<p>Bradley-Terry模型约定人类偏好分布可以表示为如下形式： <span class="math display">\[
 p^*(y_1 \succ y_2|x)=\frac{
     \exp(r^*(x, y_1))
 }{
     \exp(r^*(x, y_1)) + \exp(r^*(x, y_2 ))
 }
-\]</span> 其中<span class="math inline">\(r^*(x,y)\)</span>是一個隱式的獎勵函數。</p>
-<p>設我們訓練一個模型<span class="math inline">\(r_\phi\)</span>用於近似<span class="math inline">\(r^*\)</span>。將上面的問題視為二分類問題，可以得到如下對數似然損失： <span class="math display">\[
+\]</span> 其中<span class="math inline">\(r^*(x,y)\)</span>是一个隐式的奖励函数。</p>
+<p>设我们训练一个模型<span class="math inline">\(r_\phi\)</span>用于近似<span class="math inline">\(r^*\)</span>。将上面的问题视为二分类问题，可以得到如下对数似然损失： <span class="math display">\[
 \mathcal L_R(r_\phi, \mathcal D)= - \mathbb E_{(x, y_w, y_l)\sim \mathcal D}\left[ \log \sigma(r_\phi(x, y_w) - r_\phi(x, y_l)) \right]
 \]</span> 其中<span class="math inline">\(\sigma(z)=\frac{1}{1 + e^{-z}}\)</span>.</p>
 <div class="card">
@@ -279,40 +289,40 @@ p^*(y_1 \succ y_2|x) &amp;=\frac{
 } \\
 &amp;= \sigma(r^*(x, y_1) - r^*(x, y_2))
 \end{aligned}
-\]</span> 因此<span class="math inline">\(\mathcal L_R(r_\phi, \mathcal D)\)</span>是顯然的。</p>
+\]</span> 因此<span class="math inline">\(\mathcal L_R(r_\phi, \mathcal D)\)</span>是显然的。</p>
 </div>
 </section>
 <section class="level2" id="rl的目標函數">
-<h2 class="anchored" data-anchor-id="rl的目標函數">RL的目標函數</h2>
-<p>通常，我們考慮以下RLHF的優化目標 <span class="math display">\[
+<h2 class="anchored" data-anchor-id="rl的目標函數">RL的目标函数</h2>
+<p>通常，我们考虑以下RLHF的优化目标 <span class="math display">\[
 \max_{\pi_\theta} \mathbb E_{x\sim D, y\sim \pi_\theta(y|x)}[r_\phi(x, y)]
 -\beta \mathbb D_\text{KL}\left[
 \pi_\theta(y|x) \Vert \pi_\text{ref}(y|x)
 \right]
-\]</span> 對於離散的token sampling，這個expectation無法直接用普通反向傳播對樣本做微分，故通常用policy gradient類的強化學習方法來優化它，並將獎勵函數設為 <span class="math display">\[
+\]</span> 对于离散的token sampling，这个expectation无法直接用普通反向传播对样本做微分，故通常用policy gradient类的强化学习方法来优化它，并将奖励函数设为 <span class="math display">\[
 r(x, y) = r_\phi(x, y) - \beta (\log \pi_\theta(y|x) - \log \pi_\text{ref}(y | x)).
 \]</span></p>
 <div class="card">
-<p><strong>小技巧：將KL項吸收到reward裡。</strong> <span class="math display">\[
+<p><strong>小技巧：将KL项吸收到reward里。</strong> <span class="math display">\[
 \mathbb D_\text{KL} (\pi_\theta \Vert \pi_\text{ref}) = \mathbb E_{y\sim\pi_\theta} \left[
 \log \pi_\theta(y|x) - \log \pi_\text{ref}(y|x)
 \right]
-\]</span> 所以原本的目標可以寫成： <span class="math display">\[
+\]</span> 所以原本的目标可以写成： <span class="math display">\[
 \max_{\pi_\theta} \mathbb E_{y\sim\pi_\theta}\left[
 r_\phi(x, y) - \beta(\log \pi_\theta(y|x) - \log \pi_\text{ref}(y|x))    
 \right]
-\]</span> 這就實現了將KL項吸收到了reward裡。</p>
+\]</span> 这就实现了将KL项吸收到了reward里。</p>
 </div>
 </section>
 <section class="level2" id="獎勵函數和最優策略之間的關係">
-<h2 class="anchored" data-anchor-id="獎勵函數和最優策略之間的關係">獎勵函數和最優策略之間的關係</h2>
-<p>在這個函數下，我們可以推導出策略模型的最優解為： <span class="math display">\[
+<h2 class="anchored" data-anchor-id="獎勵函數和最優策略之間的關係">奖励函数和最优策略之间的关系</h2>
+<p>在这个函数下，我们可以推导出策略模型的最优解为： <span class="math display">\[
 \pi^*(y|x) = \frac{1}{Z(x)}\pi_\text{ref}(y|x)\exp(\frac{1}{\beta} r(x, y))
 \]</span> 其中 <span class="math display">\[
 Z(x) = \sum_y \pi_\text{ref}(y|x) \exp(\frac{1}{\beta} r(x, y))
 \]</span></p>
 <div class="card">
-<p>推導過程如下： <span class="math display">\[
+<p>推导过程如下： <span class="math display">\[
 \begin{aligned}
 &amp;\max_\pi \mathbb E_{x\sim\mathcal D, y\sim \pi}
 \left[r(x, y)\right] - \beta \mathbb D_\text{KL}\left[
@@ -324,19 +334,19 @@ Z(x) = \sum_y \pi_\text{ref}(y|x) \exp(\frac{1}{\beta} r(x, y))
 &amp;= \min_\pi \mathbb E_{x\sim \mathcal D}  \left(
   \mathbb D_\text{KL} (\pi(y|x)\Vert\frac{1}{Z(x)} \pi_\text{ref}(y|x)\exp(\frac{1}{\beta} r(x, y))) - \log Z(x) \right)\\
 \end{aligned}
-\]</span> 這裡我們需要<span class="math inline">\(Z(x)\)</span>的取值能夠使得<span class="math inline">\(\frac{1}{Z(x)} \pi_\text{ref}(y|x)\exp(\frac{1}{\beta} r(x, y))\)</span>能夠成為一個合理的分佈，因此顯然 <span class="math display">\[
+\]</span> 这里我们需要<span class="math inline">\(Z(x)\)</span>的取值能够使得<span class="math inline">\(\frac{1}{Z(x)} \pi_\text{ref}(y|x)\exp(\frac{1}{\beta} r(x, y))\)</span>能够成为一个合理的分布，因此显然 <span class="math display">\[
 Z(x) = \sum_y \pi_\text{ref}(y|x)\exp(\frac{1}{\beta}r(x, y)).
-\]</span> 於是可以看出令目標最小化的最優策略為 <span class="math display">\[
+\]</span> 于是可以看出令目标最小化的最优策略为 <span class="math display">\[
 \pi^*(y|x) = \frac{1}{Z(x)}\pi_\text{ref} (y|x)\exp(\frac{1}{\beta} r(x, y))
 \]</span></p>
 </div>
-<p>根據這個推導結果，<strong>如果已知獎勵函數<span class="math inline">\(r^*(x,y)\)</span>對應的最優策略<span class="math inline">\(\pi^*(y|x)\)</span>，那麼就可以反過來，用<span class="math inline">\(\pi^*\)</span>表示獎勵函數</strong>： <span class="math display">\[
+<p>根据这个推导结果，<strong>如果已知奖励函数<span class="math inline">\(r^*(x,y)\)</span>对应的最优策略<span class="math inline">\(\pi^*(y|x)\)</span>，那么就可以反过来，用<span class="math inline">\(\pi^*\)</span>表示奖励函数</strong>： <span class="math display">\[
 r^*(x, y) =\beta\log \frac{\pi^*(y|x)}{\pi_\text{ref}(y|x)} +\beta \log Z(x)
 \]</span></p>
 </section>
 <section class="level2" id="dpo的損失函數">
-<h2 class="anchored" data-anchor-id="dpo的損失函數">DPO的損失函數</h2>
-<p>這樣一來，就可以直接得到DPO的損失函數：</p>
+<h2 class="anchored" data-anchor-id="dpo的損失函數">DPO的损失函数</h2>
+<p>这样一来，就可以直接得到DPO的损失函数：</p>
 <p><span class="math display">\[
 \begin{aligned}
 p^*(y_1 \succ y_2|x) &amp;= \frac{
@@ -346,18 +356,18 @@ p^*(y_1 \succ y_2|x) &amp;= \frac{
 &amp;= \frac{1}{1 + \exp\left(\beta\log \frac{\pi^*(y_2|x)}{\pi_\text{ref}(y_2|x)} - \beta\log \frac{\pi^*(y_1|x)}{\pi_\text{ref}(y_1|x)}\right)} \\
 &amp;= \sigma(\beta\log \frac{\pi^*(y_1|x)}{\pi_\text{ref}(y_1|x)} - \beta\log \frac{\pi^*(y_2|x)}{\pi_\text{ref}(y_2|x)})
 \end{aligned}
-\]</span> 因此DPO的損失函數設計為 <span class="math display">\[
+\]</span> 因此DPO的损失函数设计为 <span class="math display">\[
 \mathcal L_\text{DPO}(\pi_\theta; \pi_\text{ref}) = - \mathbb E_{(x, y_w, y_l)\sim D} \left[
 \log \sigma(\beta\log \frac{\pi_\theta(y_w|x)}{\pi_\text{ref}(y_w|x)} - \beta\log \frac{\pi_\theta(y_l|x)}{\pi_\text{ref}(y_l|x)})
 \right]
 \]</span></p>
 </section>
 <section class="level2" id="dpo的局限性和優化點">
-<h2 class="anchored" data-anchor-id="dpo的局限性和優化點">DPO的局限性和優化點</h2>
-<p>本節記錄一下我在使用DPO的過程中遇到的一些優化問題和採取的改進策略，僅供參考：</p>
+<h2 class="anchored" data-anchor-id="dpo的局限性和優化點">DPO的局限性和优化点</h2>
+<p>本节记录一下我在使用DPO的过程中遇到的一些优化问题和采取的改进策略，仅供参考：</p>
 <ol type="1">
-<li>DPO的損失函數旨在拉大正負例樣本之間的距離（和對比學習還蠻像的），但是有可能造成正負例的概率同時增大或減小，從而導致最終的訓練結果不穩定。工程上一個簡單的修復策略，是在DPO損失的基礎上簡單增加一個SFT監督損失，如<span class="math inline">\(\mathcal{L}_{\text{final}} = \mathcal{L}_{\text{DPO}}(x, y_w, y_l) + \lambda \cdot \mathcal{L}_{\text{SFT}}(x, y_w)\)</span>;</li>
-<li>在一個實際項目的數據集中，正例的文本長度常常大於負例的文本長度，訓練出來的模型也偏好長文本，而且比訓練集文本的長度還長。針對這個問題，我們提出對樣本進行採樣和丟棄，使得正負例的文本長度均值接近，最終訓練出來的模型的回覆長度得以恢復正常。</li>
+<li>DPO的损失函数旨在拉大正负例样本之间的距离（和对比学习还蛮像的），但是有可能造成正负例的概率同时增大或减小，从而导致最终的训练结果不稳定。工程上一个简单的修复策略，是在DPO损失的基础上简单增加一个SFT监督损失，如<span class="math inline">\(\mathcal{L}_{\text{final}} = \mathcal{L}_{\text{DPO}}(x, y_w, y_l) + \lambda \cdot \mathcal{L}_{\text{SFT}}(x, y_w)\)</span>;</li>
+<li>在一个实际项目的数据集中，正例的文本长度常常大于负例的文本长度，训练出来的模型也偏好长文本，而且比训练集文本的长度还长。针对这个问题，我们提出对样本进行采样和丢弃，使得正负例的文本长度均值接近，最终训练出来的模型的回复长度得以恢复正常。</li>
 </ol>
 </section>
 </main>
@@ -787,9 +797,9 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 算法">[ 算法 ]</a></span>
                 <span class="post_date">2026-05-08</span>
                 <div><span>Tags : </span>
@@ -800,30 +810,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././dpo_20260508.html&text=DPO算法的學習和推導&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/dpo_20260508.html&text=DPO算法的学习和推导&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././dpo_20260508.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/dpo_20260508.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././dpo_20260508.html&t=DPO算法的學習和推導"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/dpo_20260508.html&t=DPO算法的学习和推导"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././dpo_20260508.html&title=DPO算法的學習和推導"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/dpo_20260508.html&title=DPO算法的学习和推导"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=DPO算法的學習和推導&amp;body=Viens découvrir un article à propos de [DPO算法的學習和推導] sur le site de 執迷. ././dpo_20260508.html"
+                            href="mailto:?subject=DPO算法的学习和推导&amp;body=Viens découvrir un article à propos de [DPO算法的学习和推导] sur le site de 執迷. /dpo_20260508.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -870,7 +880,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./dpo_20260508_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/dpo_20260508.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

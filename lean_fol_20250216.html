@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/lean_fol_20250216.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/lean_fol_20250216.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/lean_fol_20250216.html">
+        
         <!-- Site Meta Data -->
-        <title>Lean语言数学之旅——一階邏輯</title>
+        <title>Lean语言数学之旅——一阶逻辑</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././lean_fol_20250216.html">
-    <meta name="twitter:title" content="執迷的博客 ~ Lean语言数学之旅——一階邏輯">
+    <meta name="twitter:url" content="/lean_fol_20250216.html">
+    <meta name="twitter:title" content="執迷的博客 ~ Lean语言数学之旅——一阶逻辑">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ Lean语言数学之旅——一階邏輯"/>
+    <meta property="og:title" content="執迷的博客 ~ Lean语言数学之旅——一阶逻辑"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././lean_fol_20250216.html" rel="bookmark"
-                                                  title="Permalink to Lean语言数学之旅——一階邏輯">Lean语言数学之旅——一階邏輯</a></h2>
+            <h2 class="post_title post_detail"><a href="/lean_fol_20250216.html" rel="bookmark"
+                                                  title="Permalink to Lean语言数学之旅——一阶逻辑">Lean语言数学之旅——一阶逻辑</a></h2>
             
     
             <p>
@@ -231,14 +241,14 @@
 <h2 id="toc-title">Table of contents</h2>
 <ul>
 <li><a class="nav-link active" data-scroll-target="#背景" href="#背景" id="toc-背景">背景</a></li>
-<li><a class="nav-link" data-scroll-target="#全稱量詞" href="#全稱量詞" id="toc-全稱量詞">全稱量詞</a></li>
-<li><a class="nav-link" data-scroll-target="#存在量詞" href="#存在量詞" id="toc-存在量詞">存在量詞</a></li>
+<li><a class="nav-link" data-scroll-target="#全稱量詞" href="#全稱量詞" id="toc-全稱量詞">全称量词</a></li>
+<li><a class="nav-link" data-scroll-target="#存在量詞" href="#存在量詞" id="toc-存在量詞">存在量词</a></li>
 <li><a class="nav-link" data-scroll-target="#一些有用的工具" href="#一些有用的工具" id="toc-一些有用的工具">一些有用的工具</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#自動匹配構造函數" href="#自動匹配構造函數" id="toc-自動匹配構造函數">自動匹配構造函數</a></li>
-<li><a class="nav-link" data-scroll-target="#match-關鍵詞" href="#match-關鍵詞" id="toc-match-關鍵詞"><code>match</code> 關鍵詞</a></li>
+<li><a class="nav-link" data-scroll-target="#自動匹配構造函數" href="#自動匹配構造函數" id="toc-自動匹配構造函數">自动匹配构造函数</a></li>
+<li><a class="nav-link" data-scroll-target="#match-關鍵詞" href="#match-關鍵詞" id="toc-match-關鍵詞"><code>match</code> 关键词</a></li>
 </ul></li>
-<li><a class="nav-link" data-scroll-target="#練習" href="#練習" id="toc-練習">練習</a></li>
+<li><a class="nav-link" data-scroll-target="#練習" href="#練習" id="toc-練習">练习</a></li>
 </ul>
 </nav>
 </div>
@@ -246,21 +256,21 @@
 
 <section class="level2" id="背景">
 <h2 class="anchored" data-anchor-id="背景">背景</h2>
-<p>在<a href="./lean_logic_20250111.html">命題邏輯</a>中，我們討論了一些或真或假的命題之間的關係，例如我們可以記”蘋果是紅色的”為命題 <code>p</code>，然後基於 <code>p</code> 進行一些運算。</p>
-<p>命題邏輯又被稱爲0階邏輯。而一階邏輯從更細的粒度分析”句子”。例如，我們可以引入一個”謂詞” <code>IsRed</code> 來表示”是紅色的”，用 <code>(IsRed Apple)</code> 表示蘋果是紅色的。</p>
-<p>當變量為兩個時，一階邏輯引入”關係”的概念。例如對於”馬克思和孔子是朋友”，我們可以設 <code>IsFriend</code> 是一個關係，用 <code>(IsFriend 馬克思 孔子)</code> 表示”馬克思和孔子是朋友”。</p>
-<p>一階邏輯還引入了全稱量詞”∀“和存在量詞”∃“。例如，我們可以說”所有的蘋果都是紅色的”，用 <code>∀ (x : Apple), IsRed x</code> 表示。我們也可以說”存在有不是紅色的蘋果”，可以表示為 <code>∃ (x : Apple), ¬(IsRed x)</code>。</p>
-<pre class="lean"><code>-- 本章會使用如下的變量
+<p>在<a href="./lean_logic_20250111.html">命题逻辑</a>中，我们讨论了一些或真或假的命题之间的关系，例如我们可以记”苹果是红色的”为命题 <code>p</code>，然后基于 <code>p</code> 进行一些运算。</p>
+<p>命题逻辑又被称为0阶逻辑。而一阶逻辑从更细的粒度分析”句子”。例如，我们可以引入一个”谓词” <code>IsRed</code> 来表示”是红色的”，用 <code>(IsRed Apple)</code> 表示苹果是红色的。</p>
+<p>当变量为两个时，一阶逻辑引入”关系”的概念。例如对于”马克思和孔子是朋友”，我们可以设 <code>IsFriend</code> 是一个关系，用 <code>(IsFriend 马克思 孔子)</code> 表示”马克思和孔子是朋友”。</p>
+<p>一阶逻辑还引入了全称量词”∀“和存在量词”∃“。例如，我们可以说”所有的苹果都是红色的”，用 <code>∀ (x : Apple), IsRed x</code> 表示。我们也可以说”存在有不是红色的苹果”，可以表示为 <code>∃ (x : Apple), ¬(IsRed x)</code>。</p>
+<pre class="lean"><code>-- 本章会使用如下的变量
 variable (α : Type) (p q : α → Prop) (r : Prop)</code></pre>
-<p>接下來我們介紹全稱量詞 <span class="math inline">\(\forall\)</span>、存在量詞 <span class="math inline">\(\exists\)</span>。</p>
+<p>接下来我们介绍全称量词 <span class="math inline">\(\forall\)</span>、存在量词 <span class="math inline">\(\exists\)</span>。</p>
 </section>
 <section class="level2" id="全稱量詞">
-<h2 class="anchored" data-anchor-id="全稱量詞">全稱量詞</h2>
-<p><code>∀ x : α, p x</code> 表示對於任意 <code>x : α</code>，都有 <code>p x</code> 成立。這裡 <code>p</code> 的類型為 <code>α → Prop</code>，如前所述，是一個”謂詞”。</p>
-<p>在Lean語言中，對於任意的表達式 <code>prop</code>，<code>∀ x : α, prop</code> 都等同於 <code>(x : α) → prop</code>。前者是一個使用了全稱量詞的表達式，而後者是一個函數，但它們的含義是相同的。</p>
-<p>下面這個例子清楚的展示了這點。</p>
+<h2 class="anchored" data-anchor-id="全稱量詞">全称量词</h2>
+<p><code>∀ x : α, p x</code> 表示对于任意 <code>x : α</code>，都有 <code>p x</code> 成立。这里 <code>p</code> 的类型为 <code>α → Prop</code>，如前所述，是一个”谓词”。</p>
+<p>在Lean语言中，对于任意的表达式 <code>prop</code>，<code>∀ x : α, prop</code> 都等同于 <code>(x : α) → prop</code>。前者是一个使用了全称量词的表达式，而后者是一个函数，但它们的含义是相同的。</p>
+<p>下面这个例子清楚的展示了这点。</p>
 <pre class="lean"><code>example : (∀ x : α, p x) ↔ ((x : α) → p x) := Iff.rfl</code></pre>
-<p>上面的證明表示 <code>∀ x : α, p x</code> 和 <code>(x : α) → p x</code> 是等價的。</p>
+<p>上面的证明表示 <code>∀ x : α, p x</code> 和 <code>(x : α) → p x</code> 是等价的。</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -271,73 +281,73 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>這裡使用了 <code>Iff.rfl</code>（自反律），表示對於任何命題 <code>a</code>, <code>a ↔︎ a</code>。我們可以用 <code>#check</code> 指令查看 <code>Iff.rfl</code> 的類型：</p>
+<p>这里使用了 <code>Iff.rfl</code>（自反律），表示对于任何命题 <code>a</code>, <code>a ↔︎ a</code>。我们可以用 <code>#check</code> 指令查看 <code>Iff.rfl</code> 的类型：</p>
 <pre class="lean"><code>#check Iff.rfl -- Iff.rfl {a : Prop} : a ↔ a</code></pre>
 </div>
 </div>
-<p>下面這個例子很好地展示了全稱量詞和函數之間的關係：</p>
+<p>下面这个例子很好地展示了全称量词和函数之间的关系：</p>
 <pre class="lean"><code>example (α : Type) (p q : α → Prop) : (∀ x : α, p x ∧ q x) → ∀ y : α, p y :=
   fun h : ∀ x : α, p x ∧ q x =&gt;
-  -- 我們需要證明∀ y : α, p y，即函數y : α → p y
+  -- 我们需要证明∀ y : α, p y，即函数y : α → p y
   fun y : α =&gt;
-  -- 只需證明p y
+  -- 只需证明p y
   show p y from (h y).left
-  -- 注意h的類型為∀ x : α, p x ∧ q x. h也可以作為函數使用。</code></pre>
+  -- 注意h的类型为∀ x : α, p x ∧ q x. h也可以作为函数使用。</code></pre>
 </section>
 <section class="level2" id="存在量詞">
-<h2 class="anchored" data-anchor-id="存在量詞">存在量詞</h2>
-<p><code>∃ x : α, p x</code> 表示存在 <code>x : α</code> 使得 <code>p x</code> 成立，也可以寫作 <code>exists x : α, p x</code> 或者 <code>Exists (fun x : α =&gt; p x)</code>。從下面的證明可以看出，這幾種寫法是等價的。</p>
+<h2 class="anchored" data-anchor-id="存在量詞">存在量词</h2>
+<p><code>∃ x : α, p x</code> 表示存在 <code>x : α</code> 使得 <code>p x</code> 成立，也可以写作 <code>exists x : α, p x</code> 或者 <code>Exists (fun x : α =&gt; p x)</code>。从下面的证明可以看出，这几种写法是等价的。</p>
 <pre class="lean"><code>example : (∃ x : α, p x) ↔ exists x : α, p x := Iff.rfl
 example : (∃ x : α, p x) ↔ Exists (fun x : α =&gt; p x) := Iff.rfl</code></pre>
-<p>關於存在量詞的兩條重要規則是 <code>Exists.intro</code>（引入）和 <code>Exists.elim</code>（消去）。</p>
+<p>关于存在量词的两条重要规则是 <code>Exists.intro</code>（引入）和 <code>Exists.elim</code>（消去）。</p>
 <pre class="lean"><code>#check Exists.intro
 -- Exists.intro.{u} {α : Sort u} {p : α → Prop} (w : α) (h : p w) : Exists p</code></pre>
-<p><code>Exists.intro</code> 表明如果存在 <code>w : α</code> 且 <code>h : p a</code> 成立，那麼 <code>⟨a, h⟩</code> 就構成 <code>∃ x : α, p x</code> 的證明。</p>
-<p>下面這個例子是關於”存在大於零的自然數”的證明：</p>
+<p><code>Exists.intro</code> 表明如果存在 <code>w : α</code> 且 <code>h : p a</code> 成立，那么 <code>⟨a, h⟩</code> 就构成 <code>∃ x : α, p x</code> 的证明。</p>
+<p>下面这个例子是关于”存在大于零的自然数”的证明：</p>
 <pre class="lean"><code>example : ∃ x : Nat, x &gt; 0 :=
-  -- 首先，我們先舉例說明，1就是一個大於零的自然數。將這個證明命名為`h`.
+  -- 首先，我们先举例说明，1就是一个大于零的自然数。将这个证明命名为`h`.
   have h : 1 &gt; 0 := Nat.zero_lt_succ 0
-  -- 那麼，⟨1, h⟩就是一個對於該命題的證明
+  -- 那么，⟨1, h⟩就是一个对于该命题的证明
   Exists.intro 1 h</code></pre>
-<p>接下來介紹 <code>Exists.elim</code>：</p>
+<p>接下来介绍 <code>Exists.elim</code>：</p>
 <pre class="lean"><code>#check Exists.elim
 -- Exists.elim.{u} {α : Sort u} {p : α → Prop} {b : Prop} (h₁ : ∃ x, p x) (h₂ : ∀ (a : α), p a → b) : b</code></pre>
-<p><code>Exists.elim</code> 表明如果 <code>∃ x, p x</code> 成立，且 <code>∀ (a : α), p a → b</code>，那麼命題 <code>b</code> 成立。</p>
-<p>之前說過，<code>∀ (a : α), p a → b</code> 等價於 <code>(a : α) → (p a → b)</code>，因此在實際使用中，我們需要構造一個類型為 <code>(a : α) → (p a → b)</code> 的函數</p>
+<p><code>Exists.elim</code> 表明如果 <code>∃ x, p x</code> 成立，且 <code>∀ (a : α), p a → b</code>，那么命题 <code>b</code> 成立。</p>
+<p>之前说过，<code>∀ (a : α), p a → b</code> 等价于 <code>(a : α) → (p a → b)</code>，因此在实际使用中，我们需要构造一个类型为 <code>(a : α) → (p a → b)</code> 的函数</p>
 <pre class="lean"><code>example (h : ∃ x, p x ∧ q x) : ∃ x, q x ∧ p x :=
   Exists.elim h
-    -- 接下來我們需要證明∀ (w : α), p w ∧ q w → ∃ x, q x ∧ p x
+    -- 接下来我们需要证明∀ (w : α), p w ∧ q w → ∃ x, q x ∧ p x
     (fun w =&gt;
      fun hw : p w ∧ q w =&gt;
-     -- 已知 p w ∧ q w ，只需證明∃ x, q x ∧ p x
+     -- 已知 p w ∧ q w ，只需证明∃ x, q x ∧ p x
      show ∃ x, q x ∧ p x from Exists.intro w (And.intro hw.right hw.left))</code></pre>
 </section>
 <section class="level2" id="一些有用的工具">
 <h2 class="anchored" data-anchor-id="一些有用的工具">一些有用的工具</h2>
 <section class="level3" id="自動匹配構造函數">
-<h3 class="anchored" data-anchor-id="自動匹配構造函數">自動匹配構造函數</h3>
-<p>在Lean中，<code>⟨⟩</code> 能自動匹配構造函數的類型和參數。</p>
+<h3 class="anchored" data-anchor-id="自動匹配構造函數">自动匹配构造函数</h3>
+<p>在Lean中，<code>⟨⟩</code> 能自动匹配构造函数的类型和参数。</p>
 <pre class="lean"><code>example (h : ∃ x, p x ∧ q x) : ∃ x, q x ∧ p x :=
   Exists.elim h
-    -- 接下來我們需要證明∀ (w : α), p w ∧ q w → ∃ x, q x ∧ p x
+    -- 接下来我们需要证明∀ (w : α), p w ∧ q w → ∃ x, q x ∧ p x
     (fun w =&gt;
      fun hw : p w ∧ q w =&gt;
-     -- 已知 p w ∧ q w ，只需證明∃ x, q x ∧ p x
+     -- 已知 p w ∧ q w ，只需证明∃ x, q x ∧ p x
      show ∃ x, q x ∧ p x from ⟨w, hw.right, hw.left⟩
     )</code></pre>
-<p>上面的例子的末位使用了 <code>⟨w, hw.right, hw.left⟩</code> 來構造 <code>∃ x, q x ∧ p x</code>，這是因為 <code>⟨⟩</code> 能自動匹配構造函數的類型和參數。<code>⟨⟩</code> 的輸入方式是在編輯器中依次輸入 <code>\&lt;&gt;</code>。</p>
+<p>上面的例子的末位使用了 <code>⟨w, hw.right, hw.left⟩</code> 来构造 <code>∃ x, q x ∧ p x</code>，这是因为 <code>⟨⟩</code> 能自动匹配构造函数的类型和参数。<code>⟨⟩</code> 的输入方式是在编辑器中依次输入 <code>\&lt;&gt;</code>。</p>
 </section>
 <section class="level3" id="match-關鍵詞">
-<h3 class="anchored" data-anchor-id="match-關鍵詞"><code>match</code> 關鍵詞</h3>
-<p>你還可以結合 <code>match</code> 語句進一步簡化上面的證明：</p>
+<h3 class="anchored" data-anchor-id="match-關鍵詞"><code>match</code> 关键词</h3>
+<p>你还可以结合 <code>match</code> 语句进一步简化上面的证明：</p>
 <pre class="lean"><code>example (h : ∃ x, p x ∧ q x) : ∃ x, q x ∧ p x :=
   match h with
   | ⟨w, hw⟩ =&gt; ⟨w, hw.right, hw.left⟩</code></pre>
 </section>
 </section>
 <section class="level2" id="練習">
-<h2 class="anchored" data-anchor-id="練習">練習</h2>
-<p>在這個部分的練習中，你可以使用經典邏輯。（但不是所有證明都需要使用經典邏輯，你可以自行判斷。）</p>
+<h2 class="anchored" data-anchor-id="練習">练习</h2>
+<p>在这个部分的练习中，你可以使用经典逻辑。（但不是所有证明都需要使用经典逻辑，你可以自行判断。）</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -348,10 +358,10 @@ example : (∃ x : α, p x) ↔ Exists (fun x : α =&gt; p x) := Iff.rfl</code><
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>證明：<code>(∀ x, p x ∧ q x) ↔︎ (∀ x, p x) ∧ (∀ x, q x)</code></p>
+<p>证明：<code>(∀ x, p x ∧ q x) ↔︎ (∀ x, p x) ∧ (∀ x, q x)</code></p>
 <details>
 <summary>
-參考答案
+参考答案
 </summary>
 <pre class="lean"><code>example : (∀ x, p x ∧ q x) ↔ (∀ x, p x) ∧ (∀ x, q x) :=
   Iff.intro
@@ -381,10 +391,10 @@ example : (∃ x : α, p x) ↔ Exists (fun x : α =&gt; p x) := Iff.rfl</code><
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>證明：<code>(∀ x, p x → q x) → (∀ x, p x) → (∀ x, q x)</code></p>
+<p>证明：<code>(∀ x, p x → q x) → (∀ x, p x) → (∀ x, q x)</code></p>
 <details>
 <summary>
-參考答案
+参考答案
 </summary>
 <pre class="lean"><code>example : (∀ x, p x → q x) → (∀ x, p x) → (∀ x, q x) :=
   fun (h1 : ∀ x, p x → q x) (h2 : ∀ x, p x) =&gt;
@@ -404,10 +414,10 @@ example : (∃ x : α, p x) ↔ Exists (fun x : α =&gt; p x) := Iff.rfl</code><
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>證明：<code>(∀ x, p x) ∨ (∀ x, q x) → ∀ x, p x ∨ q x</code></p>
+<p>证明：<code>(∀ x, p x) ∨ (∀ x, q x) → ∀ x, p x ∨ q x</code></p>
 <details>
 <summary>
-參考答案
+参考答案
 </summary>
 <pre class="lean"><code>example : (∀ x, p x) ∨ (∀ x, q x) → ∀ x, p x ∨ q x :=
   fun h :( ∀ x, p x) ∨ (∀ x, q x) =&gt;
@@ -434,10 +444,10 @@ example : (∃ x : α, p x) ↔ Exists (fun x : α =&gt; p x) := Iff.rfl</code><
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>證明 <code>(∃ x : α, r) → r</code></p>
+<p>证明 <code>(∃ x : α, r) → r</code></p>
 <details>
 <summary>
-參考答案
+参考答案
 </summary>
 <pre class="lean"><code>example : (∃ x : α, r) → r :=
   fun h : (∃ x : α, r) =&gt;
@@ -459,10 +469,10 @@ example : (∃ x : α, p x) ↔ Exists (fun x : α =&gt; p x) := Iff.rfl</code><
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>證明 <code>(a : α) : r → (∃ x : α, r)</code></p>
+<p>证明 <code>(a : α) : r → (∃ x : α, r)</code></p>
 <details>
 <summary>
-參考答案
+参考答案
 </summary>
 <pre class="lean"><code>example (a : α) : r → (∃ x : α, r) :=
   fun (h : r) =&gt;
@@ -480,10 +490,10 @@ example : (∃ x : α, p x) ↔ Exists (fun x : α =&gt; p x) := Iff.rfl</code><
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>證明：<code>(∃ x, p x ∧ r) ↔︎ (∃ x, p x) ∧ r</code></p>
+<p>证明：<code>(∃ x, p x ∧ r) ↔︎ (∃ x, p x) ∧ r</code></p>
 <details>
 <summary>
-參考答案
+参考答案
 </summary>
 <pre class="lean"><code>example : (∃ x, p x ∧ r) ↔ (∃ x, p x) ∧ r :=
   Iff.intro
@@ -518,10 +528,10 @@ example : (∃ x : α, p x) ↔ Exists (fun x : α =&gt; p x) := Iff.rfl</code><
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>證明：<code>(∃ x, p x ∨ q x) ↔︎ (∃ x, p x) ∨ (∃ x, q x)</code></p>
+<p>证明：<code>(∃ x, p x ∨ q x) ↔︎ (∃ x, p x) ∨ (∃ x, q x)</code></p>
 <details>
 <summary>
-參考答案
+参考答案
 </summary>
 <pre class="lean"><code>example : (∃ x, p x ∨ q x) ↔ (∃ x, p x) ∨ (∃ x, q x) :=
   Iff.intro
@@ -994,23 +1004,23 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 數學">[ 數學 ]</a></span>
                 <span class="post_date">2025-02-16</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#Lean, </a></span>
+                            <span><a href="/">#Lean, </a></span>
                         
-                            <span><a href="./">#Lean 4, </a></span>
+                            <span><a href="/">#Lean 4, </a></span>
                         
-                            <span><a href="./">#一階邏輯, </a></span>
+                            <span><a href="/">#一階邏輯, </a></span>
                         
-                            <span><a href="./">#定理證明, </a></span>
+                            <span><a href="/">#定理證明, </a></span>
                         
-                            <span><a href="./">#形式化驗證, </a></span>
+                            <span><a href="/">#形式化驗證, </a></span>
                         
                     
                 </div>
@@ -1019,30 +1029,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././lean_fol_20250216.html&text=Lean语言数学之旅——一階邏輯&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/lean_fol_20250216.html&text=Lean语言数学之旅——一阶逻辑&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././lean_fol_20250216.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/lean_fol_20250216.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././lean_fol_20250216.html&t=Lean语言数学之旅——一階邏輯"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/lean_fol_20250216.html&t=Lean语言数学之旅——一阶逻辑"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././lean_fol_20250216.html&title=Lean语言数学之旅——一階邏輯"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/lean_fol_20250216.html&title=Lean语言数学之旅——一阶逻辑"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=Lean语言数学之旅——一階邏輯&amp;body=Viens découvrir un article à propos de [Lean语言数学之旅——一階邏輯] sur le site de 執迷. ././lean_fol_20250216.html"
+                            href="mailto:?subject=Lean语言数学之旅——一阶逻辑&amp;body=Viens découvrir un article à propos de [Lean语言数学之旅——一阶逻辑] sur le site de 執迷. /lean_fol_20250216.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -1089,7 +1099,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./lean_fol_20250216_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/lean_fol_20250216.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

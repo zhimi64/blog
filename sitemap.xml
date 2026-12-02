@@ -1,81 +1,264 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
-    <loc>https://zhimi.vercel.app/kto_20260621_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/kto_20260621.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/kto_20260621.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/kto_20260621.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/guitar_practice_20260607_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/kto_20260621.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/kto_20260621.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/kto_20260621.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/dpo_20260508_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/guitar_practice_20260607.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/guitar_practice_20260607.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/guitar_practice_20260607.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/ddpm_ddim_20250824_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/guitar_practice_20260607.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/guitar_practice_20260607.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/guitar_practice_20260607.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/diffusion_models_20250809_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/dpo_20260508.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/dpo_20260508.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/dpo_20260508.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/einsum_20250315_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/dpo_20260508.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/dpo_20260508.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/dpo_20260508.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/lean_fol_20250216_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/ddpm_ddim_20250824.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/linear_transformer_20250215_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/ddpm_ddim_20250824.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/ddpm_ddim_20250824.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/lean_logic_20250111_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/diffusion_models_20250809.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/diffusion_models_20250809.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/diffusion_models_20250809.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/lean_basics_20250109_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/diffusion_models_20250809.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/diffusion_models_20250809.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/diffusion_models_20250809.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/port_mapping_20241201_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/einsum_20250315.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/einsum_20250315.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/einsum_20250315.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/bitter_lesson_20241013_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/einsum_20250315.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/einsum_20250315.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/einsum_20250315.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/beam_search_20240902_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/lean_fol_20250216.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/lean_fol_20250216.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/lean_fol_20250216.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/minhash_exp_20240717_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/lean_fol_20250216.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/lean_fol_20250216.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/lean_fol_20250216.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/llm_interview_exp_20240711_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/linear_transformer_20250215.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/linear_transformer_20250215.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/linear_transformer_20250215.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/gradient_descent_20240629_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/linear_transformer_20250215.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/linear_transformer_20250215.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/linear_transformer_20250215.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/yugioh_small_world_20240502_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/lean_logic_20250111.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/lean_logic_20250111.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/lean_logic_20250111.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/bn_20240318_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/lean_logic_20250111.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/lean_logic_20250111.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/lean_logic_20250111.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/multi_head_20240311_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/lean_basics_20250109.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/lean_basics_20250109.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/lean_basics_20250109.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/guided_filter_20240202_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/lean_basics_20250109.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/lean_basics_20250109.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/lean_basics_20250109.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/pid_demo_20240129_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/port_mapping_20241201.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/port_mapping_20241201.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/port_mapping_20241201.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/softmax20240109_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/port_mapping_20241201.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/port_mapping_20241201.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/port_mapping_20241201.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/temperament20240104_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/bitter_lesson_20241013.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/bitter_lesson_20241013.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/bitter_lesson_20241013.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/calibration_20220222_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/bitter_lesson_20241013.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/bitter_lesson_20241013.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/bitter_lesson_20241013.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/vibe_20220218_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/zh-hant/beam_search_20240902.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/beam_search_20240902.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/beam_search_20240902.html"/>
 </url>
 <url>
-    <loc>https://zhimi.vercel.app/least_squares_20220104_zh-cn.html</loc>
+    <loc>https://zhimi.vercel.app/beam_search_20240902.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/beam_search_20240902.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/beam_search_20240902.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/minhash_exp_20240717.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/minhash_exp_20240717.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/minhash_exp_20240717.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/minhash_exp_20240717.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/minhash_exp_20240717.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/minhash_exp_20240717.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/llm_interview_exp_20240711.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/llm_interview_exp_20240711.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/llm_interview_exp_20240711.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/llm_interview_exp_20240711.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/llm_interview_exp_20240711.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/llm_interview_exp_20240711.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/gradient_descent_20240629.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/gradient_descent_20240629.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/gradient_descent_20240629.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/gradient_descent_20240629.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/gradient_descent_20240629.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/gradient_descent_20240629.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/yugioh_small_world_20240502.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/yugioh_small_world_20240502.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/yugioh_small_world_20240502.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/yugioh_small_world_20240502.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/yugioh_small_world_20240502.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/yugioh_small_world_20240502.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/bn_20240318.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/bn_20240318.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/bn_20240318.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/bn_20240318.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/bn_20240318.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/bn_20240318.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/multi_head_20240311.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/multi_head_20240311.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/multi_head_20240311.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/multi_head_20240311.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/multi_head_20240311.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/multi_head_20240311.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/guided_filter_20240202.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/guided_filter_20240202.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/guided_filter_20240202.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/guided_filter_20240202.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/guided_filter_20240202.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/guided_filter_20240202.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/pid_demo_20240129.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/pid_demo_20240129.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/pid_demo_20240129.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/pid_demo_20240129.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/pid_demo_20240129.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/pid_demo_20240129.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/softmax20240109.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/softmax20240109.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/softmax20240109.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/softmax20240109.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/softmax20240109.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/softmax20240109.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/temperament20240104.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/temperament20240104.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/temperament20240104.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/temperament20240104.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/temperament20240104.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/temperament20240104.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/calibration_20220222.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/calibration_20220222.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/calibration_20220222.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/calibration_20220222.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/calibration_20220222.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/calibration_20220222.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/vibe_20220218.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/vibe_20220218.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/vibe_20220218.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/vibe_20220218.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/vibe_20220218.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/vibe_20220218.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/zh-hant/least_squares_20220104.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/least_squares_20220104.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/least_squares_20220104.html"/>
+</url>
+<url>
+    <loc>https://zhimi.vercel.app/least_squares_20220104.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/least_squares_20220104.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/least_squares_20220104.html"/>
 </url>
 </urlset>

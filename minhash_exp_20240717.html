@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/minhash_exp_20240717.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/minhash_exp_20240717.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/minhash_exp_20240717.html">
+        
         <!-- Site Meta Data -->
-        <title>淺談MinHash：求文檔的交並比</title>
+        <title>浅谈MinHash：求文档的交并比</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././minhash_exp_20240717.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 淺談MinHash：求文檔的交並比">
+    <meta name="twitter:url" content="/minhash_exp_20240717.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 浅谈MinHash：求文档的交并比">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 淺談MinHash：求文檔的交並比"/>
+    <meta property="og:title" content="執迷的博客 ~ 浅谈MinHash：求文档的交并比"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././minhash_exp_20240717.html" rel="bookmark"
-                                                  title="Permalink to 淺談MinHash：求文檔的交並比">淺談MinHash：求文檔的交並比</a></h2>
+            <h2 class="post_title post_detail"><a href="/minhash_exp_20240717.html" rel="bookmark"
+                                                  title="Permalink to 浅谈MinHash：求文档的交并比">浅谈MinHash：求文档的交并比</a></h2>
             
     
             <p>
@@ -231,20 +241,20 @@
 <h2 id="toc-title">目录</h2>
 <ul>
 <li><a class="nav-link active" data-scroll-target="#将文档看作集合" href="#将文档看作集合" id="toc-将文档看作集合"><span class="header-section-number">1</span> 将文档看作集合</a></li>
-<li><a class="nav-link" data-scroll-target="#用最小值估計文檔相似度" href="#用最小值估計文檔相似度" id="toc-用最小值估計文檔相似度"><span class="header-section-number">2</span> 用最小值估計文檔相似度</a></li>
+<li><a class="nav-link" data-scroll-target="#用最小值估計文檔相似度" href="#用最小值估計文檔相似度" id="toc-用最小值估計文檔相似度"><span class="header-section-number">2</span> 用最小值估计文档相似度</a></li>
 <li><a class="nav-link" data-scroll-target="#哈希函数" href="#哈希函数" id="toc-哈希函数"><span class="header-section-number">3</span> 哈希函数</a></li>
 <li><a class="nav-link" data-scroll-target="#局部敏感哈希" href="#局部敏感哈希" id="toc-局部敏感哈希"><span class="header-section-number">4</span> 局部敏感哈希</a></li>
-<li><a class="nav-link" data-scroll-target="#總結" href="#總結" id="toc-總結"><span class="header-section-number">5</span> 總結</a></li>
-<li><a class="nav-link" data-scroll-target="#一些參考資料" href="#一些參考資料" id="toc-一些參考資料"><span class="header-section-number">6</span> 一些參考資料</a></li>
+<li><a class="nav-link" data-scroll-target="#總結" href="#總結" id="toc-總結"><span class="header-section-number">5</span> 总结</a></li>
+<li><a class="nav-link" data-scroll-target="#一些參考資料" href="#一些參考資料" id="toc-一些參考資料"><span class="header-section-number">6</span> 一些参考资料</a></li>
 <li><a class="nav-link" data-scroll-target="#参考" href="#参考" id="toc-参考">参考</a></li>
 </ul>
 </nav>
 </div>
 <main class="content" id="quarto-document-content">
 
-<p>最近在工作中用到了MinHash<span class="citation" data-cites="minhash_1997"><sup>[<a href="#ref-minhash_1997" role="doc-biblioref">1</a>]</sup></span>，使用它做了一些文檔去重和查找相似數據的任務。工欲善其事，必先利其器。要想用好一個算法/工具，就需要深入瞭解它的底層細節。本文簡單記錄了我對MinHash方法的理解，並展示了一些簡單的實驗。</p>
-<p>本文先介紹了將文檔視爲數字的集合這一思想，並演示了幾種不同的實現方案；既然文章可以視爲數的集合，那麽自然可以用集合的交并比這一度量來衡量文章之間的相似度；接著，文章介紹了MinHash的核心：對集合的最小值進行采樣，借此估測集合間的交並比；最後，文章介紹了MinHash作爲一種局部敏感哈希（Locality Sensitive Hashing，LSH）具有怎樣的特點，可以如何利用LSH的特點來加速文檔去重過程。</p>
-<p>在文章的開頭，我們先羅列和導入後續會需要用到的包：</p>
+<p>最近在工作中用到了MinHash<span class="citation" data-cites="minhash_1997"><sup>[<a href="#ref-minhash_1997" role="doc-biblioref">1</a>]</sup></span>，使用它做了一些文档去重和查找相似数据的任务。工欲善其事，必先利其器。要想用好一个算法/工具，就需要深入了解它的底层细节。本文简单记录了我对MinHash方法的理解，并展示了一些简单的实验。</p>
+<p>本文先介绍了将文档视为数字的集合这一思想，并演示了几种不同的实现方案；既然文章可以视为数的集合，那么自然可以用集合的交并比这一度量来衡量文章之间的相似度；接著，文章介绍了MinHash的核心：对集合的最小值进行采样，借此估测集合间的交并比；最后，文章介绍了MinHash作为一种局部敏感哈希（Locality Sensitive Hashing，LSH）具有怎样的特点，可以如何利用LSH的特点来加速文档去重过程。</p>
+<p>在文章的开头，我们先罗列和导入后续会需要用到的包：</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-3"><a aria-hidden="true" href="#cb1-3" tabindex="-1"></a><span class="im">from</span> typing <span class="im">import</span> Tuple, List, Set, Dict </span>
@@ -255,16 +265,16 @@
 <span id="cb1-8"><a aria-hidden="true" href="#cb1-8" tabindex="-1"></a>random.seed(<span class="dv">0</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <section class="level2" data-number="1" id="将文档看作集合">
 <h2 class="anchored" data-anchor-id="将文档看作集合" data-number="1"><span class="header-section-number">1</span> 将文档看作集合</h2>
-<p>文檔可以看作是字符組成的序列。儘管現在使用RNN、Transformer等深度神經網絡來處理文本的方法已經十分普遍，但當要處理文本規模達到上百萬的量級時，忽略詞語的語義、語序，僅考慮其詞語構成，進行“機械的”相似度比較仍是一種有效的方法。</p>
-<p>以文檔A<code>"a rose is a rose is a rose"</code>和文檔B<code>"a rose is a flower which is a rose"</code>為例，兩個文檔可以分別被拆解為如下的單詞：</p>
+<p>文档可以看作是字符组成的序列。尽管现在使用RNN、Transformer等深度神经网络来处理文本的方法已经十分普遍，但当要处理文本规模达到上百万的量级时，忽略词语的语义、语序，仅考虑其词语构成，进行“机械的”相似度比较仍是一种有效的方法。</p>
+<p>以文档A<code>"a rose is a rose is a rose"</code>和文档B<code>"a rose is a flower which is a rose"</code>为例，两个文档可以分别被拆解为如下的单词：</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a aria-hidden="true" href="#cb2-1" tabindex="-1"></a>A <span class="op">=</span> (<span class="st">"a"</span>, <span class="st">"rose"</span>, <span class="st">"is"</span>, <span class="st">"a"</span>, <span class="st">"rose"</span>, <span class="st">"is"</span>, <span class="st">"a"</span>, <span class="st">"rose"</span>)</span>
 <span id="cb2-2"><a aria-hidden="true" href="#cb2-2" tabindex="-1"></a>B <span class="op">=</span> (<span class="st">"a"</span>, <span class="st">"rose"</span>, <span class="st">"is"</span>, <span class="st">"a"</span>, <span class="st">"flower"</span>, <span class="st">"which"</span>, <span class="st">"is"</span>, <span class="st">"a"</span>, <span class="st">"rose"</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>將A和B分別表示為其使用到的單詞的集合是一種簡單的方法。除此之外，還可以考慮將相鄰的若干單詞組成“Shingle”（又被稱為n-gram），將文檔考慮為Shingle的集合。</p>
-<p>顯然，Shingle可以被定義為字符串組成的n元組。</p>
+<p>将A和B分别表示为其使用到的单词的集合是一种简单的方法。除此之外，还可以考虑将相邻的若干单词组成“Shingle”（又被称为n-gram），将文档考虑为Shingle的集合。</p>
+<p>显然，Shingle可以被定义为字符串组成的n元组。</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-hidden="true" href="#cb3-1" tabindex="-1"></a>Shingle <span class="op">=</span> Tuple[<span class="bu">str</span>]</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>忽略Shingle的出現順序，我們可以將文章看作是Shingle的集合。我們分<strong>普通集合</strong>和<strong>多重集</strong>兩種情況分別討論。</p>
-<p>下面的代碼展示了如何將一個文檔轉化為由Shingle構成的<strong>多重集</strong>。與普通的集合不同，多重集允許元素多次重複出現，這使得我們可以統計每種Shingle的出現次數。</p>
-<p>代碼使用<code>Dict</code>來模擬多重集。函數返回的<code>Dict</code>統計了文檔中出現的每種Shingle的數量。</p>
+<p>忽略Shingle的出现顺序，我们可以将文章看作是Shingle的集合。我们分<strong>普通集合</strong>和<strong>多重集</strong>两种情况分别讨论。</p>
+<p>下面的代码展示了如何将一个文档转化为由Shingle构成的<strong>多重集</strong>。与普通的集合不同，多重集允许元素多次重复出现，这使得我们可以统计每种Shingle的出现次数。</p>
+<p>代码使用<code>Dict</code>来模拟多重集。函数返回的<code>Dict</code>统计了文档中出现的每种Shingle的数量。</p>
 <div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a aria-hidden="true" href="#cb4-1" tabindex="-1"></a><span class="kw">def</span> doc_to_shingle_bag(doc: List[<span class="bu">str</span>], w:<span class="bu">int</span>) <span class="op">-&gt;</span> Dict[Shingle, <span class="bu">int</span>]: </span>
 <span id="cb4-2"><a aria-hidden="true" href="#cb4-2" tabindex="-1"></a>    <span class="cf">assert</span> w <span class="op">&gt;</span> <span class="dv">0</span>, w </span>
 <span id="cb4-3"><a aria-hidden="true" href="#cb4-3" tabindex="-1"></a>    ret <span class="op">=</span> defaultdict(<span class="bu">int</span>)</span>
@@ -272,15 +282,15 @@
 <span id="cb4-5"><a aria-hidden="true" href="#cb4-5" tabindex="-1"></a>        ret[<span class="bu">tuple</span>(doc[i:i<span class="op">+</span>w])] <span class="op">+=</span> <span class="dv">1</span> </span>
 <span id="cb4-6"><a aria-hidden="true" href="#cb4-6" tabindex="-1"></a>    <span class="cf">return</span> ret </span>
 <span id="cb4-7"><a aria-hidden="true" href="#cb4-7" tabindex="-1"></a>    </span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>下面的代碼展示了將文檔A轉化為Shingle的多重集的結果。Shingle的大小分別被設置為1、2、4.</p>
+<p>下面的代码展示了将文档A转化为Shingle的多重集的结果。Shingle的大小分别被设置为1、2、4.</p>
 <div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a aria-hidden="true" href="#cb5-1" tabindex="-1"></a><span class="bu">print</span>(doc_to_shingle_bag(A, <span class="dv">1</span>))</span>
 <span id="cb5-2"><a aria-hidden="true" href="#cb5-2" tabindex="-1"></a><span class="bu">print</span>(doc_to_shingle_bag(A, <span class="dv">2</span>))</span>
 <span id="cb5-3"><a aria-hidden="true" href="#cb5-3" tabindex="-1"></a><span class="bu">print</span>(doc_to_shingle_bag(A, <span class="dv">4</span>))</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <pre><code>defaultdict(&lt;class 'int'&gt;, {('a',): 3, ('rose',): 3, ('is',): 2})
 defaultdict(&lt;class 'int'&gt;, {('a', 'rose'): 3, ('rose', 'is'): 2, ('is', 'a'): 2})
 defaultdict(&lt;class 'int'&gt;, {('a', 'rose', 'is', 'a'): 2, ('rose', 'is', 'a', 'rose'): 2, ('is', 'a', 'rose', 'is'): 1})</code></pre>
-<p>其實不考慮Shingle的出現次數，將文檔視為Shingle的普通集合也是可行的。這樣的做法稍微粗糙一些，但效率更高。</p>
-<p><code>doc_to_shingles</code>函數提供了將文檔轉化為Shingle的集合的方法：</p>
+<p>其实不考虑Shingle的出现次数，将文档视为Shingle的普通集合也是可行的。这样的做法稍微粗糙一些，但效率更高。</p>
+<p><code>doc_to_shingles</code>函数提供了将文档转化为Shingle的集合的方法：</p>
 <div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a aria-hidden="true" href="#cb7-1" tabindex="-1"></a><span class="kw">def</span> doc_to_shingles(doc: List[<span class="bu">str</span>], w: <span class="bu">int</span>) <span class="op">-&gt;</span> Set[Shingle]:</span>
 <span id="cb7-2"><a aria-hidden="true" href="#cb7-2" tabindex="-1"></a>    <span class="cf">assert</span> w <span class="op">&gt;</span> <span class="dv">0</span>, w </span>
 <span id="cb7-3"><a aria-hidden="true" href="#cb7-3" tabindex="-1"></a>    ret <span class="op">=</span> <span class="bu">set</span>()</span>
@@ -293,11 +303,11 @@ defaultdict(&lt;class 'int'&gt;, {('a', 'rose', 'is', 'a'): 2, ('rose', 'is', 'a
 <pre><code>{('a',), ('rose',), ('is',)}
 {('rose', 'is'), ('is', 'a'), ('a', 'rose')}
 {('is', 'a', 'rose', 'is'), ('a', 'rose', 'is', 'a'), ('rose', 'is', 'a', 'rose')}</code></pre>
-<p>MinHash方法<span class="citation" data-cites="minhash_1997"><sup>[<a href="#ref-minhash_1997" role="doc-biblioref">1</a>]</sup></span>提出使用交並比（又被稱為Jaccard相似度）來衡量文檔間的相似度（resemblance）。交並比（即交集大小與並集大小之比）的計算公式如下：</p>
+<p>MinHash方法<span class="citation" data-cites="minhash_1997"><sup>[<a href="#ref-minhash_1997" role="doc-biblioref">1</a>]</sup></span>提出使用交并比（又被称为Jaccard相似度）来衡量文档间的相似度（resemblance）。交并比（即交集大小与并集大小之比）的计算公式如下：</p>
 <p><span class="math display">\[
 J(A, B) = \frac{|A\cap B|} {|A\cup B|}
 \]</span></p>
-<p>如果文檔被表示為多重集的話，我們可以使用下面的函數來計算其相似度：</p>
+<p>如果文档被表示为多重集的话，我们可以使用下面的函数来计算其相似度：</p>
 <div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a aria-hidden="true" href="#cb10-1" tabindex="-1"></a><span class="kw">def</span> naive_resemblance_a(</span>
 <span id="cb10-2"><a aria-hidden="true" href="#cb10-2" tabindex="-1"></a>    shingles_a: defaultdict[Shingle, <span class="bu">int</span>],</span>
 <span id="cb10-3"><a aria-hidden="true" href="#cb10-3" tabindex="-1"></a>    shingles_b: defaultdict[Shingle, <span class="bu">int</span>]</span>
@@ -308,7 +318,7 @@ J(A, B) = \frac{|A\cap B|} {|A\cup B|}
 <span id="cb10-8"><a aria-hidden="true" href="#cb10-8" tabindex="-1"></a>        i <span class="op">+=</span> <span class="bu">min</span>(shingles_a[k], shingles_b[k])</span>
 <span id="cb10-9"><a aria-hidden="true" href="#cb10-9" tabindex="-1"></a>        u <span class="op">+=</span> <span class="bu">max</span>(shingles_a[k], shingles_b[k])</span>
 <span id="cb10-10"><a aria-hidden="true" href="#cb10-10" tabindex="-1"></a>    <span class="cf">return</span> i <span class="op">/</span> <span class="bu">max</span>(u, <span class="fl">1e-6</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>下面的代碼對相似度計算結果進行檢查，可以看到計算結果與論文<span class="citation" data-cites="minhash_1997"><sup>[<a href="#ref-minhash_1997" role="doc-biblioref">1</a>]</sup></span>提供的數據保持一致。</p>
+<p>下面的代码对相似度计算结果进行检查，可以看到计算结果与论文<span class="citation" data-cites="minhash_1997"><sup>[<a href="#ref-minhash_1997" role="doc-biblioref">1</a>]</sup></span>提供的数据保持一致。</p>
 <div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a aria-hidden="true" href="#cb11-1" tabindex="-1"></a>eps <span class="op">=</span> <span class="fl">1e-6</span></span>
 <span id="cb11-2"><a aria-hidden="true" href="#cb11-2" tabindex="-1"></a>ret <span class="op">=</span> naive_resemblance_a(doc_to_shingle_bag(A, <span class="dv">1</span>), doc_to_shingle_bag(B, <span class="dv">1</span>)) </span>
 <span id="cb11-3"><a aria-hidden="true" href="#cb11-3" tabindex="-1"></a><span class="cf">assert</span> <span class="bu">abs</span>(ret <span class="op">-</span> <span class="fl">0.7</span>) <span class="op">&lt;</span> eps, ret</span>
@@ -321,7 +331,7 @@ J(A, B) = \frac{|A\cap B|} {|A\cup B|}
 <span id="cb11-10"><a aria-hidden="true" href="#cb11-10" tabindex="-1"></a></span>
 <span id="cb11-11"><a aria-hidden="true" href="#cb11-11" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'All test cases passed.'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <pre><code>All test cases passed.</code></pre>
-<p>類似的，如下代碼提供了將文檔表示為Shingle的普通集合時，resemblance的計算方法，並作了檢查：</p>
+<p>类似的，如下代码提供了将文档表示为Shingle的普通集合时，resemblance的计算方法，并作了检查：</p>
 <div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a aria-hidden="true" href="#cb13-1" tabindex="-1"></a><span class="kw">def</span> naive_resemblance_b(</span>
 <span id="cb13-2"><a aria-hidden="true" href="#cb13-2" tabindex="-1"></a>    shingles_a: Set[Shingle], </span>
 <span id="cb13-3"><a aria-hidden="true" href="#cb13-3" tabindex="-1"></a>    shingles_b: Set[Shingle]</span>
@@ -339,76 +349,76 @@ J(A, B) = \frac{|A\cap B|} {|A\cup B|}
 <span id="cb14-8"><a aria-hidden="true" href="#cb14-8" tabindex="-1"></a></span>
 <span id="cb14-9"><a aria-hidden="true" href="#cb14-9" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'All test cases passed'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <pre><code>All test cases passed</code></pre>
-<p>將Shingle的大小記為<span class="math inline">\(w\)</span>，從以上的計算中我們可以看到<span class="math inline">\(w\)</span>越大，resemblance就对差異越敏感。</p>
-<p>至此，文章展示了如何將文檔轉化為Shingle的集合，並用交並比衡量文檔相似性。在實際程序中，我們可以為每一種可能的Shingle分配一個id。至此，我們介紹了如何將文檔表示為數字的集合。</p>
-<p>上文介紹的方法與MinHash論文<span class="citation" data-cites="minhash_1997"><sup>[<a href="#ref-minhash_1997" role="doc-biblioref">1</a>]</sup></span>保持一致。但這種方法仍是粗淺的。在實際的應用中，我們可以考慮是否去除stop words（即“a”, “the”，“of”等對文章語義貢獻較小的詞彙）。我們還可以考慮合併單詞的不同形態，例如為“learn”、“learning”、“learned”賦予相同的id……除此之外，如何實現中文的分詞也是一個值得深入的問題。本文就不再就此作更多探討了。接下來，讓我們假設文檔已經被轉化為數字的集合。</p>
+<p>将Shingle的大小记为<span class="math inline">\(w\)</span>，从以上的计算中我们可以看到<span class="math inline">\(w\)</span>越大，resemblance就对差异越敏感。</p>
+<p>至此，文章展示了如何将文档转化为Shingle的集合，并用交并比衡量文档相似性。在实际程序中，我们可以为每一种可能的Shingle分配一个id。至此，我们介绍了如何将文档表示为数字的集合。</p>
+<p>上文介绍的方法与MinHash论文<span class="citation" data-cites="minhash_1997"><sup>[<a href="#ref-minhash_1997" role="doc-biblioref">1</a>]</sup></span>保持一致。但这种方法仍是粗浅的。在实际的应用中，我们可以考虑是否去除stop words（即“a”, “the”，“of”等对文章语义贡献较小的词汇）。我们还可以考虑合并单词的不同形态，例如为“learn”、“learning”、“learned”赋予相同的id……除此之外，如何实现中文的分词也是一个值得深入的问题。本文就不再就此作更多探讨了。接下来，让我们假设文档已经被转化为数字的集合。</p>
 </section>
 <section class="level2" data-number="2" id="用最小值估計文檔相似度">
-<h2 class="anchored" data-anchor-id="用最小值估計文檔相似度" data-number="2"><span class="header-section-number">2</span> 用最小值估計文檔相似度</h2>
-<p>前文我們介紹了如何將文檔表示為數字的集合，我們將這種操作記為<span class="math inline">\(S(A, w)\)</span>，其中<span class="math inline">\(A\)</span>為輸入的文檔，<span class="math inline">\(w\)</span>為shingle的尺寸。</p>
-<p>在後面的文章中，我們可以生成一些隨機集合用於實驗（跳過shingle操作）。假設變量<code>vocab_size</code>規定了集合的最大尺寸，下面的代碼能隨機為我們生成一些“文章”：</p>
+<h2 class="anchored" data-anchor-id="用最小值估計文檔相似度" data-number="2"><span class="header-section-number">2</span> 用最小值估计文档相似度</h2>
+<p>前文我们介绍了如何将文档表示为数字的集合，我们将这种操作记为<span class="math inline">\(S(A, w)\)</span>，其中<span class="math inline">\(A\)</span>为输入的文档，<span class="math inline">\(w\)</span>为shingle的尺寸。</p>
+<p>在后面的文章中，我们可以生成一些随机集合用于实验（跳过shingle操作）。假设变量<code>vocab_size</code>规定了集合的最大尺寸，下面的代码能随机为我们生成一些“文章”：</p>
 <div class="sourceCode" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a aria-hidden="true" href="#cb16-1" tabindex="-1"></a>vocab_size <span class="op">=</span> <span class="dv">60000</span></span>
 <span id="cb16-2"><a aria-hidden="true" href="#cb16-2" tabindex="-1"></a><span class="kw">def</span> random_doc(k):</span>
 <span id="cb16-3"><a aria-hidden="true" href="#cb16-3" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">set</span>(random.sample(<span class="bu">range</span>(vocab_size), k))</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a aria-hidden="true" href="#cb17-1" tabindex="-1"></a>random_doc(<span class="dv">4</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <pre><code>{25247, 49673, 55340, 58343}</code></pre>
-<p>如前所述，文章的相似度可以用交並比（又名Jaccard similarity）衡量。既然文章被表示為集合，那麼相似度的計算可以被實現為：</p>
+<p>如前所述，文章的相似度可以用交并比（又名Jaccard similarity）衡量。既然文章被表示为集合，那么相似度的计算可以被实现为：</p>
 <div class="sourceCode" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a aria-hidden="true" href="#cb19-1" tabindex="-1"></a><span class="kw">def</span> Jaccard_similarity(doc_a, doc_b):</span>
 <span id="cb19-2"><a aria-hidden="true" href="#cb19-2" tabindex="-1"></a>    doc_a <span class="op">=</span> <span class="bu">set</span>(doc_a)</span>
 <span id="cb19-3"><a aria-hidden="true" href="#cb19-3" tabindex="-1"></a>    doc_b <span class="op">=</span> <span class="bu">set</span>(doc_b)</span>
 <span id="cb19-4"><a aria-hidden="true" href="#cb19-4" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">len</span>(doc_a <span class="op">&amp;</span> doc_b) <span class="op">/</span> <span class="bu">len</span>(doc_a <span class="op">|</span> doc_b)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>假設<span class="math inline">\(\Omega\)</span>是所有可能的Shingle組成的集合。設<span class="math inline">\(\Omega\)</span>是一個有序集，因此我們可以比較<span class="math inline">\(\Omega\)</span>中所有元素的大小。對於<span class="math inline">\(\Omega\)</span>的子集<span class="math inline">\(W\)</span>，定義</p>
+<p>假设<span class="math inline">\(\Omega\)</span>是所有可能的Shingle组成的集合。设<span class="math inline">\(\Omega\)</span>是一个有序集，因此我们可以比较<span class="math inline">\(\Omega\)</span>中所有元素的大小。对于<span class="math inline">\(\Omega\)</span>的子集<span class="math inline">\(W\)</span>，定义</p>
 <p><span class="math display">\[
 \text{MIN}_s(W) = \left\{
     \begin{aligned}
-    &amp;\text{W中最小的s個元素}, &amp;\text{if} |W|\geq s \\
+    &amp;\text{W中最小的s个元素}, &amp;\text{if} |W|\geq s \\
     &amp;W, &amp;\text{otherwise}
     \end{aligned}
 \right.,
 \]</span></p>
-<p>定義</p>
+<p>定义</p>
 <p><span class="math display">\[
 M(A) = \text{MIN}_s(\pi(S(A, w))),
 \]</span></p>
-<p>其中<span class="math inline">\(\pi:\Omega\rightarrow\Omega\)</span>是定義在集合<span class="math inline">\(\Omega\)</span>上的一個“置換”（即將<span class="math inline">\(\Omega\)</span>集合作了一次“洗牌”，一一對應地將<span class="math inline">\(\Omega\)</span>中的一個元素映射到另一個元素）。</p>
-<p>那麼：</p>
+<p>其中<span class="math inline">\(\pi:\Omega\rightarrow\Omega\)</span>是定义在集合<span class="math inline">\(\Omega\)</span>上的一个“置换”（即将<span class="math inline">\(\Omega\)</span>集合作了一次“洗牌”，一一对应地将<span class="math inline">\(\Omega\)</span>中的一个元素映射到另一个元素）。</p>
+<p>那么：</p>
 <div class="theorem" id="thm-minhash">
 <p><span class="theorem-title"><strong>Theorem 1</strong></span> <span class="theorem-title"><strong>定理 1</strong> </span><span id="eq-minhash"><span class="math display">\[
 \frac{|\text{MIN}_s(M(A)\cup M(B))\cap M(A) \cap M(B)|}{|\text{MIN}_s(M(A)\cup M(B)|}
 \tag{1}
-\]</span></span> 是文檔A和文檔B的resemblance的無偏估計（以置換操作<span class="math inline">\(\pi\)</span>是隨機挑選的為前提）。</p>
-<p><strong>證明</strong>： 顯然</p>
+\]</span></span> 是文档A和文档B的resemblance的无偏估计（以置换操作<span class="math inline">\(\pi\)</span>是随机挑选的为前提）。</p>
+<p><strong>证明</strong>： 显然</p>
 <p><span class="math display">\[
 \begin{aligned}
 \text{MIN}_s(M(A)\cup M(B)) &amp;= \text{MIN}_s(\pi(S(A, w))\cup \pi(S(B, w))) \\
 &amp;= \text{MIN}_s (\pi(S(A, w)\cup S(B, w)))
 \end{aligned}
 \]</span></p>
-<p>設<span class="math inline">\(\alpha\)</span>是<span class="math inline">\(\pi(S(A, w)\cup S(B, w))\)</span>中最小的元素，那麼</p>
+<p>设<span class="math inline">\(\alpha\)</span>是<span class="math inline">\(\pi(S(A, w)\cup S(B, w))\)</span>中最小的元素，那么</p>
 <p><span class="math display">\[
 \begin{aligned}
 P(\alpha \in M(A) \cap M(B)) &amp;= P(\pi^{-1}(\alpha)\in S(A, w)\cap S(B, w)) \\
 &amp;= \frac{|S(A, w)\cap S(B, w)|}{|S(A, w)\cup S(B, w)|}
 \end{aligned}
 \]</span></p>
-<p>假設<span class="math inline">\(\alpha\)</span>是<span class="math inline">\(\pi(S(A, w)\cup S(B, w))\)</span>中第二小、第三小……的元素，上式同樣成立。因此命題成立。</p>
-<p>這實際上是一個關於“超幾何分佈”的期望的問題，你可以在網絡上查找<a href="https://math.stackexchange.com/questions/119145/expected-value-of-a-hypergeometric-random-variable">相關討論</a>。</p>
+<p>假设<span class="math inline">\(\alpha\)</span>是<span class="math inline">\(\pi(S(A, w)\cup S(B, w))\)</span>中第二小、第三小……的元素，上式同样成立。因此命题成立。</p>
+<p>这实际上是一个关于“超几何分布”的期望的问题，你可以在网络上查找<a href="https://math.stackexchange.com/questions/119145/expected-value-of-a-hypergeometric-random-variable">相关讨论</a>。</p>
 </div>
-<p>以上介紹的命題就是MinHash工作的核心原理。接下來，文章使用代碼驗證這個命題，並演示相關函數是如何工作的。</p>
-<p>首先，我們先實現<span class="math inline">\(\text{MIN}_s\)</span>函數：</p>
+<p>以上介绍的命题就是MinHash工作的核心原理。接下来，文章使用代码验证这个命题，并演示相关函数是如何工作的。</p>
+<p>首先，我们先实现<span class="math inline">\(\text{MIN}_s\)</span>函数：</p>
 <div class="sourceCode" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a aria-hidden="true" href="#cb20-1" tabindex="-1"></a><span class="kw">def</span> min_s(doc, s):</span>
 <span id="cb20-2"><a aria-hidden="true" href="#cb20-2" tabindex="-1"></a>    doc <span class="op">=</span> np.asarray(<span class="bu">list</span>(doc))</span>
 <span id="cb20-3"><a aria-hidden="true" href="#cb20-3" tabindex="-1"></a>    <span class="cf">return</span> <span class="op">-</span>find_top_k(<span class="op">-</span>doc, s) <span class="op">\</span></span>
 <span id="cb20-4"><a aria-hidden="true" href="#cb20-4" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">len</span>(doc) <span class="op">&gt;</span> s <span class="op">\</span></span>
 <span id="cb20-5"><a aria-hidden="true" href="#cb20-5" tabindex="-1"></a>        <span class="cf">else</span> doc</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p><code>min_s</code>的實現使用到了<code>find_top_k</code>函數。我隱藏了它的實現，實際上<code>find_top_k</code>是一個返回數組中最大的<span class="math inline">\(k\)</span>個數的函數，可以用排序法或者quick select算法實現。</p>
-<p>假設我們有一個大小為<span class="math inline">\(4\)</span>的集合作為輸入，那麼<code>min_s</code>取<span class="math inline">\(s=2\)</span>時的輸出為：</p>
+<p><code>min_s</code>的实现使用到了<code>find_top_k</code>函数。我隐藏了它的实现，实际上<code>find_top_k</code>是一个返回数组中最大的<span class="math inline">\(k\)</span>个数的函数，可以用排序法或者quick select算法实现。</p>
+<p>假设我们有一个大小为<span class="math inline">\(4\)</span>的集合作为输入，那么<code>min_s</code>取<span class="math inline">\(s=2\)</span>时的输出为：</p>
 <div class="sourceCode" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a aria-hidden="true" href="#cb21-1" tabindex="-1"></a>d <span class="op">=</span> random_doc(<span class="dv">4</span>)</span>
 <span id="cb21-2"><a aria-hidden="true" href="#cb21-2" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'document:'</span>, d)</span>
 <span id="cb21-3"><a aria-hidden="true" href="#cb21-3" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'min_s(document):'</span>, min_s(d, <span class="dv">2</span>))</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <pre><code>document: {37120, 22297, 40130, 50311}
 min_s(document): [37120 22297]</code></pre>
-<p>MinHash中，隨機性的來源是對置換操作<span class="math inline">\(\pi\)</span>的採樣。下面的代碼隨機初始化了一些候選的置換操作，可以作為<span class="math inline">\(\pi\)</span>的候選。</p>
+<p>MinHash中，随机性的来源是对置换操作<span class="math inline">\(\pi\)</span>的采样。下面的代码随机初始化了一些候选的置换操作，可以作为<span class="math inline">\(\pi\)</span>的候选。</p>
 <div class="sourceCode" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a aria-hidden="true" href="#cb23-1" tabindex="-1"></a>random_permutations <span class="op">=</span> []</span>
 <span id="cb23-2"><a aria-hidden="true" href="#cb23-2" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1000</span>):</span>
 <span id="cb23-3"><a aria-hidden="true" href="#cb23-3" tabindex="-1"></a>    indices <span class="op">=</span> <span class="bu">list</span>(<span class="bu">range</span>(vocab_size))</span>
@@ -423,16 +433,16 @@ min_s(document): [37120 22297]</code></pre>
 <span id="cb24-5"><a aria-hidden="true" href="#cb24-5" tabindex="-1"></a>    random_permutation_index <span class="op">%=</span> <span class="bu">len</span>(random_permutations)</span>
 <span id="cb24-6"><a aria-hidden="true" href="#cb24-6" tabindex="-1"></a>    pi <span class="op">=</span> <span class="kw">lambda</span> x: [indices[i] <span class="cf">for</span> i <span class="kw">in</span> x]</span>
 <span id="cb24-7"><a aria-hidden="true" href="#cb24-7" tabindex="-1"></a>    <span class="cf">return</span> pi    </span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>接著實現<span class="math inline">\(M(A)\)</span>函數。<span class="math inline">\(M(A) = \text{MIN}_s(\pi(S(A, w)))\)</span>，其代碼實現為：</p>
+<p>接著实现<span class="math inline">\(M(A)\)</span>函数。<span class="math inline">\(M(A) = \text{MIN}_s(\pi(S(A, w)))\)</span>，其代码实现为：</p>
 <div class="sourceCode" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a aria-hidden="true" href="#cb25-1" tabindex="-1"></a><span class="kw">def</span> m(pi, doc, s):</span>
 <span id="cb25-2"><a aria-hidden="true" href="#cb25-2" tabindex="-1"></a>    <span class="cf">return</span> min_s(pi(doc), s)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>利用<code>min_s</code>和<code>m</code>函數，resemblance計算的實現就直觀明了了。根據<a href="#eq-minhash">公式 1</a>，resemblance可以用如下代碼估計：</p>
+<p>利用<code>min_s</code>和<code>m</code>函数，resemblance计算的实现就直观明了了。根据<a href="#eq-minhash">公式 1</a>，resemblance可以用如下代码估计：</p>
 <div class="sourceCode" id="cb26"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a aria-hidden="true" href="#cb26-1" tabindex="-1"></a><span class="kw">def</span> estimate_resemblance(pi, doc_a, doc_b, s):</span>
 <span id="cb26-2"><a aria-hidden="true" href="#cb26-2" tabindex="-1"></a>    ma <span class="op">=</span> <span class="bu">set</span>(m(pi, doc_a, s))</span>
 <span id="cb26-3"><a aria-hidden="true" href="#cb26-3" tabindex="-1"></a>    mb <span class="op">=</span> <span class="bu">set</span>(m(pi, doc_b, s))</span>
 <span id="cb26-4"><a aria-hidden="true" href="#cb26-4" tabindex="-1"></a>    tmp <span class="op">=</span> <span class="bu">set</span>(min_s(ma <span class="op">|</span> mb, s))</span>
 <span id="cb26-5"><a aria-hidden="true" href="#cb26-5" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">len</span>(tmp <span class="op">&amp;</span> ma <span class="op">&amp;</span> mb) <span class="op">/</span> <span class="bu">len</span>(tmp)   </span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>下面的程序檢驗了<code>estimate_resemblance</code>函數對resemblance的估計結果與真值（Jaccard similarity）的一致性。實驗表明MinHash所提出的方法確實能比較好地對Jaccard similarity進行估計。</p>
+<p>下面的程序检验了<code>estimate_resemblance</code>函数对resemblance的估计结果与真值（Jaccard similarity）的一致性。实验表明MinHash所提出的方法确实能比较好地对Jaccard similarity进行估计。</p>
 <div class="sourceCode" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a aria-hidden="true" href="#cb27-1" tabindex="-1"></a>errors <span class="op">=</span> []</span>
 <span id="cb27-2"><a aria-hidden="true" href="#cb27-2" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">8</span>):</span>
 <span id="cb27-3"><a aria-hidden="true" href="#cb27-3" tabindex="-1"></a>    length_a <span class="op">=</span> random.randint(<span class="dv">10000</span>, <span class="dv">30000</span>)</span>
@@ -461,22 +471,22 @@ min_s(document): [37120 22297]</code></pre>
 7：0.1928 ≈ 0.1980
 8：0.1944 ≈ 0.1961
 Average error: 0.008473042802044726</code></pre>
-<p>後續的方法<span class="citation" data-cites="minwise_2000"><sup>[<a href="#ref-minwise_2000" role="doc-biblioref">2</a>]</sup></span>往往採用<span class="math inline">\(s=1\)</span>的MinHash的特例。在<span class="math inline">\(s=1\)</span>時，<a href="#eq-minhash">公式 1</a>的含義就變為：</p>
+<p>后续的方法<span class="citation" data-cites="minwise_2000"><sup>[<a href="#ref-minwise_2000" role="doc-biblioref">2</a>]</sup></span>往往采用<span class="math inline">\(s=1\)</span>的MinHash的特例。在<span class="math inline">\(s=1\)</span>时，<a href="#eq-minhash">公式 1</a>的含义就变为：</p>
 <blockquote class="blockquote">
-<p>設<span class="math inline">\(A\)</span>和<span class="math inline">\(B\)</span>為待比較的輸入文檔，<span class="math inline">\(\pi\)</span>為隨機採樣的置換。<span class="math inline">\(a=\min(\pi(A))\)</span>，<span class="math inline">\(b=\min(\pi(B))\)</span>，<span class="math inline">\(J(A, B) = P(a=b)\)</span>.</p>
+<p>设<span class="math inline">\(A\)</span>和<span class="math inline">\(B\)</span>为待比较的输入文档，<span class="math inline">\(\pi\)</span>为随机采样的置换。<span class="math inline">\(a=\min(\pi(A))\)</span>，<span class="math inline">\(b=\min(\pi(B))\)</span>，<span class="math inline">\(J(A, B) = P(a=b)\)</span>.</p>
 </blockquote>
-<p>讀者可以自行通過實驗驗證：當<span class="math inline">\(s=1\)</span>時，MinHash也能很好地估計文檔的相似度。</p>
+<p>读者可以自行通过实验验证：当<span class="math inline">\(s=1\)</span>时，MinHash也能很好地估计文档的相似度。</p>
 </section>
 <section class="level2" data-number="3" id="哈希函数">
 <h2 class="anchored" data-anchor-id="哈希函数" data-number="3"><span class="header-section-number">3</span> 哈希函数</h2>
-<p>前文已經介紹了MinHash的核心思想，即基於隨機採樣的置換操作<span class="math inline">\(\pi\)</span>選取最小的<span class="math inline">\(s\)</span>個元素，根據這些元素是否相同，可以估計輸入文檔的相似度。但是隨機置換<span class="math inline">\(\pi\)</span>的生成比較耗時。考慮到shingle集合一般可以通過哈希函數<span class="math inline">\(h(\cdot)\)</span>轉化為範圍有限的數字，然後這些數字經過置換操作<span class="math inline">\(\pi:\Omega\rightarrow\Omega\)</span>在變換為<span class="math inline">\(\Omega\)</span>內的其它數字，我們可以假設哈希函數<span class="math inline">\(h\)</span>內部已經實現了置換操作，從而將<span class="math inline">\(\pi\)</span>省略掉。這種假設的前提是<span class="math inline">\(h\)</span>的哈希碰撞很少。</p>
-<p>以下代碼實現了一種哈希函數：</p>
+<p>前文已经介绍了MinHash的核心思想，即基于随机采样的置换操作<span class="math inline">\(\pi\)</span>选取最小的<span class="math inline">\(s\)</span>个元素，根据这些元素是否相同，可以估计输入文档的相似度。但是随机置换<span class="math inline">\(\pi\)</span>的生成比较耗时。考虑到shingle集合一般可以通过哈希函数<span class="math inline">\(h(\cdot)\)</span>转化为范围有限的数字，然后这些数字经过置换操作<span class="math inline">\(\pi:\Omega\rightarrow\Omega\)</span>在变换为<span class="math inline">\(\Omega\)</span>内的其它数字，我们可以假设哈希函数<span class="math inline">\(h\)</span>内部已经实现了置换操作，从而将<span class="math inline">\(\pi\)</span>省略掉。这种假设的前提是<span class="math inline">\(h\)</span>的哈希碰撞很少。</p>
+<p>以下代码实现了一种哈希函数：</p>
 <p><span class="math display">\[
 h_i(x) = (a_i x + b_i) \mod P
 \]</span></p>
-<p>，其實現參考了<a href="">chrisjmccormick的开源代码</a>。</p>
-<p>該哈希函數中，<span class="math inline">\(a_i\)</span>和<span class="math inline">\(b_i\)</span>分別是隨機採樣的係數，這使得哈希函數<span class="math inline">\(h_i\)</span>具有隨機性，對應於原<span class="math inline">\(\pi\)</span>的隨機性。</p>
-<p>首先，我們需要隨機選取<span class="math inline">\(a_i\)</span>和<span class="math inline">\(b_i\)</span>，在代碼中對應於<code>coeff_a</code>和<code>coeff_b</code>. 待要生成的哈希函數的數量記為<code>num_hashes</code>.</p>
+<p>，其实现参考了<a href="">chrisjmccormick的开源代码</a>。</p>
+<p>该哈希函数中，<span class="math inline">\(a_i\)</span>和<span class="math inline">\(b_i\)</span>分别是随机采样的系数，这使得哈希函数<span class="math inline">\(h_i\)</span>具有随机性，对应于原<span class="math inline">\(\pi\)</span>的随机性。</p>
+<p>首先，我们需要随机选取<span class="math inline">\(a_i\)</span>和<span class="math inline">\(b_i\)</span>，在代码中对应于<code>coeff_a</code>和<code>coeff_b</code>. 待要生成的哈希函数的数量记为<code>num_hashes</code>.</p>
 <div class="sourceCode" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a aria-hidden="true" href="#cb29-1" tabindex="-1"></a>max_shingle_ID <span class="op">=</span> <span class="dv">2</span><span class="op">**</span><span class="dv">32</span><span class="op">-</span><span class="dv">1</span></span>
 <span id="cb29-2"><a aria-hidden="true" href="#cb29-2" tabindex="-1"></a>next_prime <span class="op">=</span> <span class="dv">4294967311</span></span>
 <span id="cb29-3"><a aria-hidden="true" href="#cb29-3" tabindex="-1"></a>num_hashes <span class="op">=</span> <span class="dv">128</span></span>
@@ -498,7 +508,7 @@ h_i(x) = (a_i x + b_i) \mod P
 <span id="cb29-19"><a aria-hidden="true" href="#cb29-19" tabindex="-1"></a>coeff_b <span class="op">=</span> pick_random_coeffs(num_hashes)</span>
 <span id="cb29-20"><a aria-hidden="true" href="#cb29-20" tabindex="-1"></a><span class="bu">print</span>(coeff_a[:<span class="dv">8</span>], coeff_b[:<span class="dv">8</span>])</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <pre><code>[1725382162, 4099968420, 181011877, 2646584740, 2425745411, 1382556146, 2811366918, 584506969] [4024735497, 432468821, 4092063574, 1311785557, 3815225036, 3844735591, 2426666110, 66760331]</code></pre>
-<p>那麼，記錄了<code>num_hashes</code>條隨機哈希函數的列表可以實現為：</p>
+<p>那么，记录了<code>num_hashes</code>条随机哈希函数的列表可以实现为：</p>
 <div class="sourceCode" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a aria-hidden="true" href="#cb31-1" tabindex="-1"></a><span class="im">from</span> functools <span class="im">import</span> partial </span>
 <span id="cb31-2"><a aria-hidden="true" href="#cb31-2" tabindex="-1"></a></span>
 <span id="cb31-3"><a aria-hidden="true" href="#cb31-3" tabindex="-1"></a>hash_functions <span class="op">=</span> [</span>
@@ -508,17 +518,17 @@ h_i(x) = (a_i x + b_i) \mod P
 <span id="cb31-7"><a aria-hidden="true" href="#cb31-7" tabindex="-1"></a>    )</span>
 <span id="cb31-8"><a aria-hidden="true" href="#cb31-8" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(num_hashes)</span>
 <span id="cb31-9"><a aria-hidden="true" href="#cb31-9" tabindex="-1"></a>]</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>以下是一些例子，說明不同的哈希函數對於同樣的輸入，輸出是不同的：</p>
+<p>以下是一些例子，说明不同的哈希函数对于同样的输入，输出是不同的：</p>
 <div class="sourceCode" id="cb32"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb32-1"><a aria-hidden="true" href="#cb32-1" tabindex="-1"></a>hash_functions[<span class="dv">0</span>](<span class="dv">0</span>), hash_functions[<span class="dv">1</span>](<span class="dv">0</span>), hash_functions[<span class="dv">0</span>](<span class="dv">0</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
 <pre><code>(4024735497, 432468821, 4024735497)</code></pre>
-<p>於是，對於輸入文檔<code>doc</code>，我們可以對應應用<code>num_hashes</code>條哈希函數，得到對應的哈希值作為它的“signature”。</p>
+<p>于是，对于输入文档<code>doc</code>，我们可以对应应用<code>num_hashes</code>条哈希函数，得到对应的哈希值作为它的“signature”。</p>
 <div class="sourceCode" id="cb34"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb34-1"><a aria-hidden="true" href="#cb34-1" tabindex="-1"></a><span class="kw">def</span> get_min_hash(doc):</span>
 <span id="cb34-2"><a aria-hidden="true" href="#cb34-2" tabindex="-1"></a>    hash_codes <span class="op">=</span> [</span>
 <span id="cb34-3"><a aria-hidden="true" href="#cb34-3" tabindex="-1"></a>        <span class="bu">min</span>((hash_function(x) <span class="cf">for</span> x <span class="kw">in</span> doc))</span>
 <span id="cb34-4"><a aria-hidden="true" href="#cb34-4" tabindex="-1"></a>        <span class="cf">for</span> hash_function <span class="kw">in</span> hash_functions </span>
 <span id="cb34-5"><a aria-hidden="true" href="#cb34-5" tabindex="-1"></a>    ]</span>
 <span id="cb34-6"><a aria-hidden="true" href="#cb34-6" tabindex="-1"></a>    <span class="cf">return</span> hash_codes </span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p>根據<a href="#eq-minhash">公式 1</a>，signature的漢明距離（即數一數不同的哈希值的數量）就衡量了兩篇文檔的距離。讓我們用實驗來驗證這一點：</p>
+<p>根据<a href="#eq-minhash">公式 1</a>，signature的汉明距离（即数一数不同的哈希值的数量）就衡量了两篇文档的距离。让我们用实验来验证这一点：</p>
 <div class="sourceCode" id="cb35"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a aria-hidden="true" href="#cb35-1" tabindex="-1"></a>random_docs <span class="op">=</span> [random_doc(random.randint(<span class="dv">10000</span>, <span class="dv">30000</span>)) <span class="cf">for</span> _ <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">8</span>)]</span>
 <span id="cb35-2"><a aria-hidden="true" href="#cb35-2" tabindex="-1"></a>hash_codes <span class="op">=</span> [get_min_hash(doc) <span class="cf">for</span> doc <span class="kw">in</span> random_docs]</span>
 <span id="cb35-3"><a aria-hidden="true" href="#cb35-3" tabindex="-1"></a></span>
@@ -575,20 +585,20 @@ h_i(x) = (a_i x + b_i) \mod P
 6-7：0.1370 ≈ 0.1484
 Average error: 0.03030614381569787
 Time Difference: 0.1847s:0.09761s</code></pre>
-<p>我們注意到該方法確實能大體反應文檔間的Jaccard similarity。如果增大<code>num_hashes</code>，計算的結果可以變得更加準確。</p>
-<p>此外，還可以看到比較signature的方法比直接計算Jaccard similarity要快上不少，這是因為<strong>signature的計算可以提前準備</strong>，而比較signature的漢明距離是很快的。</p>
-<p>儘管將文檔轉化為Signature的方式加速了文檔的兩兩比較，但這種方法的時間複雜度還是<span class="math inline">\(O(n^2)\)</span>. 面對海量的大規模數據，有沒有能夠避免兩兩比對的，快速找出相似數據的方法呢？</p>
+<p>我们注意到该方法确实能大体反应文档间的Jaccard similarity。如果增大<code>num_hashes</code>，计算的结果可以变得更加准确。</p>
+<p>此外，还可以看到比较signature的方法比直接计算Jaccard similarity要快上不少，这是因为<strong>signature的计算可以提前准备</strong>，而比较signature的汉明距离是很快的。</p>
+<p>尽管将文档转化为Signature的方式加速了文档的两两比较，但这种方法的时间复杂度还是<span class="math inline">\(O(n^2)\)</span>. 面对海量的大规模数据，有没有能够避免两两比对的，快速找出相似数据的方法呢？</p>
 </section>
 <section class="level2" data-number="4" id="局部敏感哈希">
 <h2 class="anchored" data-anchor-id="局部敏感哈希" data-number="4"><span class="header-section-number">4</span> 局部敏感哈希</h2>
-<p>如前所述，我們希望避免大量數據將兩兩比對的情況。已知每個文檔都可以表示為一個由哈希值構成的列表，我們可以考慮两种简单的做法：</p>
+<p>如前所述，我们希望避免大量数据将两两比对的情况。已知每个文档都可以表示为一个由哈希值构成的列表，我们可以考虑两种简单的做法：</p>
 <ol type="1">
 <li>将所有哈希值完全一致的文档挑出来；</li>
-<li>只要有一个任意位置，在列表的這個位置上哈希值重复，就将這些文檔視為重複；</li>
+<li>只要有一个任意位置，在列表的这个位置上哈希值重复，就将这些文档视为重复；</li>
 </ol>
-<p>首先注意到這兩種方法的時間複雜度都小於<span class="math inline">\(O(n^2)\)</span>，因為挑出哈希值重複的數據可以通過<code>dict</code>等數據結構實現；其次，这两种做法都是极端的。随着哈希函数数量的增加，1将挑不出任何数据，而2将返回所有数据——尽管如此，结合1和2，我们能得到一种折衷的，能实际应用的方案。</p>
-<p>局部敏感哈希（Locality-Sensitive Hashing，LSH）就是這樣一種，實現1和2的折中的技術。LSH方法首先要求相似的文檔的哈希值有更大的概率相同，反之則希望它們大概率不同；其次，LSH方法將哈希函數分組，並鼓勵相似的文檔落入相同的bucket內。</p>
-<p>接下來我們討論哈希函數的分組。一組哈希函數被稱為一個band。 设<span class="math inline">\(b\)</span>为一个band内hash函数的数量，<span class="math inline">\(r\)</span>為band的數量，於是使用到的哈希函數的總數為<span class="math inline">\(t=rb\)</span>. 那麼對於隨機選取的兩個文檔，它們的相似度為<span class="math inline">\(p\)</span>；那麼在使用MinHash的前提下，其哈希值相同的概率也為<span class="math inline">\(p\)</span>。有如下等式成立：</p>
+<p>首先注意到这两种方法的时间复杂度都小于<span class="math inline">\(O(n^2)\)</span>，因为挑出哈希值重复的数据可以通过<code>dict</code>等数据结构实现；其次，这两种做法都是极端的。随着哈希函数数量的增加，1将挑不出任何数据，而2将返回所有数据——尽管如此，结合1和2，我们能得到一种折衷的，能实际应用的方案。</p>
+<p>局部敏感哈希（Locality-Sensitive Hashing，LSH）就是这样一种，实现1和2的折中的技术。LSH方法首先要求相似的文档的哈希值有更大的概率相同，反之则希望它们大概率不同；其次，LSH方法将哈希函数分组，并鼓励相似的文档落入相同的bucket内。</p>
+<p>接下来我们讨论哈希函数的分组。一组哈希函数被称为一个band。 设<span class="math inline">\(b\)</span>为一个band内hash函数的数量，<span class="math inline">\(r\)</span>为band的数量，于是使用到的哈希函数的总数为<span class="math inline">\(t=rb\)</span>. 那么对于随机选取的两个文档，它们的相似度为<span class="math inline">\(p\)</span>；那么在使用MinHash的前提下，其哈希值相同的概率也为<span class="math inline">\(p\)</span>。有如下等式成立：</p>
 <p><span class="math display">\[
 \begin{aligned}
 \text{一个band内所有哈希值都相同的概率} &amp;= p^r \\
@@ -597,7 +607,7 @@ Time Difference: 0.1847s:0.09761s</code></pre>
 \text{至少存在一个完全相同的band的概率为} &amp;= f(p) = 1 - (1 - p^r)^b \\
 \end{aligned}
 \]</span></p>
-<p>將這個函數繪製出來，我們可以看到這樣的圖像：</p>
+<p>将这个函数绘制出来，我们可以看到这样的图像：</p>
 <div class="sourceCode" id="cb37"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb37-1"><a aria-hidden="true" href="#cb37-1" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">128</span></span>
 <span id="cb37-2"><a aria-hidden="true" href="#cb37-2" tabindex="-1"></a>rb_list <span class="op">=</span> [</span>
 <span id="cb37-3"><a aria-hidden="true" href="#cb37-3" tabindex="-1"></a>    [<span class="dv">32</span>, <span class="dv">4</span>],</span>
@@ -618,19 +628,19 @@ Time Difference: 0.1847s:0.09761s</code></pre>
 <span id="cb37-18"><a aria-hidden="true" href="#cb37-18" tabindex="-1"></a>plt.ylabel(<span class="st">'f(p)'</span>)</span>
 <span id="cb37-19"><a aria-hidden="true" href="#cb37-19" tabindex="-1"></a>plt.show()</span>
 <span id="cb37-20"><a aria-hidden="true" href="#cb37-20" tabindex="-1"></a>plt.close()</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<p><img class="img-fluid" src="minhash_exp_20240717/figure-html/cell-31-output-1.png"/></p>
-<p>該函數的圖像是一個遞增的S形曲線。在<span class="math inline">\(p\)</span>的值不超過某個閾值的時候，概率<span class="math inline">\(f(p)\)</span>很小；反之一旦超過這個值，<span class="math inline">\(f(p)\)</span>就驟然增大。</p>
-<p>用通俗的話來說，MinHash方法具有一個很好的性質：相似的兩個文檔（<span class="math inline">\(p\)</span>的值比較大）有很大的概率（<span class="math inline">\(f(p)\)</span>）使得至少存在一個band，這個band內的兩文檔的哈希值全部相同——這會使得它們落在同一個bucket內；函數圖像中中部的跳變意味著<strong>存在一個可以調控的界限</strong>，在這個界限兩端，文檔落在同一bucket內的概率有鮮明的差別。</p>
-<p>對於實際應用，該函數圖像的“跳變點”是需要調控的一個重要參數。设我们希望提取相似度在阈值<span class="math inline">\(\tau\)</span>以上的数据，那么上图的斜率最大点可以近似为<span class="math inline">\(\tau \approx (1/b)^{1/r}\)</span>，据此可以解出<span class="math inline">\(r,b\)</span>的值。</p>
+<p><img class="img-fluid" src="/assets/minhash_exp_20240717/figure-html/cell-31-output-1.png"/></p>
+<p>该函数的图像是一个递增的S形曲线。在<span class="math inline">\(p\)</span>的值不超过某个阈值的时候，概率<span class="math inline">\(f(p)\)</span>很小；反之一旦超过这个值，<span class="math inline">\(f(p)\)</span>就骤然增大。</p>
+<p>用通俗的话来说，MinHash方法具有一个很好的性质：相似的两个文档（<span class="math inline">\(p\)</span>的值比较大）有很大的概率（<span class="math inline">\(f(p)\)</span>）使得至少存在一个band，这个band内的两文档的哈希值全部相同——这会使得它们落在同一个bucket内；函数图像中中部的跳变意味著<strong>存在一个可以调控的界限</strong>，在这个界限两端，文档落在同一bucket内的概率有鲜明的差别。</p>
+<p>对于实际应用，该函数图像的“跳变点”是需要调控的一个重要参数。设我们希望提取相似度在阈值<span class="math inline">\(\tau\)</span>以上的数据，那么上图的斜率最大点可以近似为<span class="math inline">\(\tau \approx (1/b)^{1/r}\)</span>，据此可以解出<span class="math inline">\(r,b\)</span>的值。</p>
 </section>
 <section class="level2" data-number="5" id="總結">
-<h2 class="anchored" data-anchor-id="總結" data-number="5"><span class="header-section-number">5</span> 總結</h2>
-<p>回想去年參與了一個大模型項目的數據管理，負責處理源數據，然後轉給資源部標註。在這個項目裡我沒有料到供應商給的源數據居然有大量的重複，就這樣把重複的數據發給資源部了……等到反應過來，已經不知道損失了多少錢。<br/>
+<h2 class="anchored" data-anchor-id="總結" data-number="5"><span class="header-section-number">5</span> 总结</h2>
+<p>回想去年参与了一个大模型项目的数据管理，负责处理源数据，然后转给资源部标注。在这个项目里我没有料到供应商给的源数据居然有大量的重复，就这样把重复的数据发给资源部了……等到反应过来，已经不知道损失了多少钱。<br/>
 _(¦3」∠)_</p>
-<p>一開始用的是暴力的編輯距離或者TFIDF特征比較的方法去重，但隨著數據的增多，兩兩比較的暴力去重開始變得有點應付不過來。後來才學習了基於哈希的去重方法。基於哈希的方法能有更高的效率，精準度高，召回率不如暴力方法。但是深入了解了算法細節，結合項目數據的特征，還是能夠設計出好用的去重策略的。</p>
+<p>一开始用的是暴力的编辑距离或者TFIDF特征比较的方法去重，但随著数据的增多，两两比较的暴力去重开始变得有点应付不过来。后来才学习了基于哈希的去重方法。基于哈希的方法能有更高的效率，精准度高，召回率不如暴力方法。但是深入了解了算法细节，结合项目数据的特征，还是能够设计出好用的去重策略的。</p>
 </section>
 <section class="level2" data-number="6" id="一些參考資料">
-<h2 class="anchored" data-anchor-id="一些參考資料" data-number="6"><span class="header-section-number">6</span> 一些參考資料</h2>
+<h2 class="anchored" data-anchor-id="一些參考資料" data-number="6"><span class="header-section-number">6</span> 一些参考资料</h2>
 <ul>
 <li><a href="https://github.com/chrisjmccormick/MinHash/blob/master/runMinHashExample.py" id="minhash_example">MinHash Example</a></li>
 <li><a href="http://infolab.stanford.edu/~ullman/mmds.html" id="mmds_book">MMDS text book</a></li>
@@ -1087,23 +1097,23 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 自然語言處理">[ 自然語言處理 ]</a></span>
                 <span class="post_date">2024-07-20</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#數據挖掘, </a></span>
+                            <span><a href="/">#數據挖掘, </a></span>
                         
-                            <span><a href="./">#局部敏感哈希, </a></span>
+                            <span><a href="/">#局部敏感哈希, </a></span>
                         
-                            <span><a href="./">#LSH, </a></span>
+                            <span><a href="/">#LSH, </a></span>
                         
-                            <span><a href="./">#MinHash, </a></span>
+                            <span><a href="/">#MinHash, </a></span>
                         
-                            <span><a href="./">#文本去重, </a></span>
+                            <span><a href="/">#文本去重, </a></span>
                         
                     
                 </div>
@@ -1112,30 +1122,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././minhash_exp_20240717.html&text=淺談MinHash：求文檔的交並比&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/minhash_exp_20240717.html&text=浅谈MinHash：求文档的交并比&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././minhash_exp_20240717.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/minhash_exp_20240717.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././minhash_exp_20240717.html&t=淺談MinHash：求文檔的交並比"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/minhash_exp_20240717.html&t=浅谈MinHash：求文档的交并比"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././minhash_exp_20240717.html&title=淺談MinHash：求文檔的交並比"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/minhash_exp_20240717.html&title=浅谈MinHash：求文档的交并比"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=淺談MinHash：求文檔的交並比&amp;body=Viens découvrir un article à propos de [淺談MinHash：求文檔的交並比] sur le site de 執迷. ././minhash_exp_20240717.html"
+                            href="mailto:?subject=浅谈MinHash：求文档的交并比&amp;body=Viens découvrir un article à propos de [浅谈MinHash：求文档的交并比] sur le site de 執迷. /minhash_exp_20240717.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -1182,7 +1192,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./minhash_exp_20240717_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/minhash_exp_20240717.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

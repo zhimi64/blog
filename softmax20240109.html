@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/softmax20240109.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/softmax20240109.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/softmax20240109.html">
+        
         <!-- Site Meta Data -->
-        <title>Softmax函數的性質</title>
+        <title>Softmax函数的性质</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././softmax20240109.html">
-    <meta name="twitter:title" content="執迷的博客 ~ Softmax函數的性質">
+    <meta name="twitter:url" content="/softmax20240109.html">
+    <meta name="twitter:title" content="執迷的博客 ~ Softmax函数的性质">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ Softmax函數的性質"/>
+    <meta property="og:title" content="執迷的博客 ~ Softmax函数的性质"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././softmax20240109.html" rel="bookmark"
-                                                  title="Permalink to Softmax函數的性質">Softmax函數的性質</a></h2>
+            <h2 class="post_title post_detail"><a href="/softmax20240109.html" rel="bookmark"
+                                                  title="Permalink to Softmax函数的性质">Softmax函数的性质</a></h2>
             
     
             <p>
@@ -230,28 +240,28 @@
 <nav class="toc-active" id="TOC" role="doc-toc">
 <h2 id="toc-title">目录</h2>
 <ul>
-<li><a class="nav-link active" data-scroll-target="#數學定義" href="#數學定義" id="toc-數學定義"><span class="header-section-number">1</span> 數學定義</a></li>
-<li><a class="nav-link" data-scroll-target="#softmax的上溢和下溢問題" href="#softmax的上溢和下溢問題" id="toc-softmax的上溢和下溢問題"><span class="header-section-number">2</span> Softmax的上溢和下溢問題</a>
+<li><a class="nav-link active" data-scroll-target="#數學定義" href="#數學定義" id="toc-數學定義"><span class="header-section-number">1</span> 数学定义</a></li>
+<li><a class="nav-link" data-scroll-target="#softmax的上溢和下溢問題" href="#softmax的上溢和下溢問題" id="toc-softmax的上溢和下溢問題"><span class="header-section-number">2</span> Softmax的上溢和下溢问题</a>
 <ul class="collapse">
-<li><a class="nav-link" data-scroll-target="#上溢和下溢問題的應對方法" href="#上溢和下溢問題的應對方法" id="toc-上溢和下溢問題的應對方法"><span class="header-section-number">2.1</span> 上溢和下溢問題的應對方法</a></li>
+<li><a class="nav-link" data-scroll-target="#上溢和下溢問題的應對方法" href="#上溢和下溢問題的應對方法" id="toc-上溢和下溢問題的應對方法"><span class="header-section-number">2.1</span> 上溢和下溢问题的应对方法</a></li>
 </ul></li>
-<li><a class="nav-link" data-scroll-target="#softmax函數求導" href="#softmax函數求導" id="toc-softmax函數求導"><span class="header-section-number">3</span> Softmax函數求導</a></li>
-<li><a class="nav-link" data-scroll-target="#結語" href="#結語" id="toc-結語"><span class="header-section-number">4</span> 結語</a></li>
+<li><a class="nav-link" data-scroll-target="#softmax函數求導" href="#softmax函數求導" id="toc-softmax函數求導"><span class="header-section-number">3</span> Softmax函数求导</a></li>
+<li><a class="nav-link" data-scroll-target="#結語" href="#結語" id="toc-結語"><span class="header-section-number">4</span> 结语</a></li>
 </ul>
 </nav>
 </div>
 <main class="content" id="quarto-document-content">
 
-<p>Softmax是深度學習模型中常用的一種函數，常常用在分類模型的最後一層。向量經過softmax函數後，其總和等於1，因此能夠作爲分類模型的輸出，用來逼近一個真實的概率分佈。</p>
+<p>Softmax是深度学习模型中常用的一种函数，常常用在分类模型的最后一层。向量经过softmax函数后，其总和等于1，因此能够作为分类模型的输出，用来逼近一个真实的概率分布。</p>
 <section class="level2" data-number="1" id="數學定義">
-<h2 class="anchored" data-anchor-id="數學定義" data-number="1"><span class="header-section-number">1</span> 數學定義</h2>
-<p>softmax函數的定義為：</p>
+<h2 class="anchored" data-anchor-id="數學定義" data-number="1"><span class="header-section-number">1</span> 数学定义</h2>
+<p>softmax函数的定义为：</p>
 <p><span class="math display">\[
 \sigma(\vec z)_i = \frac{e^{z_i}}{\sum_j e^{z_j}},
 \qquad(1)
 \]</span></p>
-<p>其中，<span class="math inline">\(\vec z\)</span>為輸入向量。</p>
-<p>下面的代碼展示了softmax函數的一種簡單的實現方式。</p>
+<p>其中，<span class="math inline">\(\vec z\)</span>为输入向量。</p>
+<p>下面的代码展示了softmax函数的一种简单的实现方式。</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="im">import</span> torch </span>
 <span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a></span>
 <span id="cb1-3"><a aria-hidden="true" href="#cb1-3" tabindex="-1"></a><span class="kw">def</span> my_softmax(z, dim):</span>
@@ -267,16 +277,16 @@
 <pre><code>Difference:  6.180256750809576e-09</code></pre>
 </section>
 <section class="level2" data-number="2" id="softmax的上溢和下溢問題">
-<h2 class="anchored" data-anchor-id="softmax的上溢和下溢問題" data-number="2"><span class="header-section-number">2</span> Softmax的上溢和下溢問題</h2>
-<p>softmax在計算機的實際運算過程中，容易遇到上溢和下溢問題。 設<span class="math inline">\(\vec z\)</span>是softmax函數的輸入。假如<span class="math inline">\(\vec z\)</span>中的數值都極小（趨於負無窮大），這時<a href="#eq-softmax-def">公式 1</a>的分母接近0，容易導致產生的數超出浮點型的上限，這被稱爲<strong>下溢</strong>；反之，若<span class="math inline">\(\vec z\)</span>中存在特別大的數，由於函數<span class="math inline">\(e^{x}\)</span>增長極快，輸出的數也很可能超出浮點型的上限，這被稱爲<strong>上溢</strong>。</p>
-<p>下面的代碼展示了softmax的計算中出現上溢出和下溢出的情形。</p>
+<h2 class="anchored" data-anchor-id="softmax的上溢和下溢問題" data-number="2"><span class="header-section-number">2</span> Softmax的上溢和下溢问题</h2>
+<p>softmax在计算机的实际运算过程中，容易遇到上溢和下溢问题。 设<span class="math inline">\(\vec z\)</span>是softmax函数的输入。假如<span class="math inline">\(\vec z\)</span>中的数值都极小（趋于负无穷大），这时<a href="#eq-softmax-def">公式 1</a>的分母接近0，容易导致产生的数超出浮点型的上限，这被称为<strong>下溢</strong>；反之，若<span class="math inline">\(\vec z\)</span>中存在特别大的数，由于函数<span class="math inline">\(e^{x}\)</span>增长极快，输出的数也很可能超出浮点型的上限，这被称为<strong>上溢</strong>。</p>
+<p>下面的代码展示了softmax的计算中出现上溢出和下溢出的情形。</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-hidden="true" href="#cb3-1" tabindex="-1"></a>out <span class="op">=</span> my_softmax(tensor_test <span class="op">+</span> <span class="fl">1e5</span>, <span class="dv">0</span>)</span>
 <span id="cb3-2"><a aria-hidden="true" href="#cb3-2" tabindex="-1"></a><span class="cf">if</span> torch.<span class="bu">any</span>(torch.isnan(out)):</span>
-<span id="cb3-3"><a aria-hidden="true" href="#cb3-3" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'檢測到上溢！'</span>)</span>
+<span id="cb3-3"><a aria-hidden="true" href="#cb3-3" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'检测到上溢！'</span>)</span>
 <span id="cb3-4"><a aria-hidden="true" href="#cb3-4" tabindex="-1"></a></span>
 <span id="cb3-5"><a aria-hidden="true" href="#cb3-5" tabindex="-1"></a>out <span class="op">=</span> my_softmax(tensor_test <span class="op">-</span> <span class="fl">1e5</span>, <span class="dv">0</span>)</span>
 <span id="cb3-6"><a aria-hidden="true" href="#cb3-6" tabindex="-1"></a><span class="cf">if</span> torch.<span class="bu">any</span>(torch.isnan(out)):</span>
-<span id="cb3-7"><a aria-hidden="true" href="#cb3-7" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'檢測到下溢！'</span>)</span>
+<span id="cb3-7"><a aria-hidden="true" href="#cb3-7" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'检测到下溢！'</span>)</span>
 <span id="cb3-8"><a aria-hidden="true" href="#cb3-8" tabindex="-1"></a></span>
 <span id="cb3-9"><a aria-hidden="true" href="#cb3-9" tabindex="-1"></a>out <span class="op">=</span> torch.softmax(tensor_test <span class="op">+</span> <span class="fl">1e5</span>, <span class="dv">0</span>)</span>
 <span id="cb3-10"><a aria-hidden="true" href="#cb3-10" tabindex="-1"></a>out2 <span class="op">=</span> torch.softmax(tensor_test <span class="op">-</span> <span class="fl">1e5</span>, <span class="dv">0</span>)</span>
@@ -284,20 +294,20 @@
 <span id="cb3-12"><a aria-hidden="true" href="#cb3-12" tabindex="-1"></a>    torch.<span class="bu">any</span>(torch.isnan(out)) <span class="kw">or</span> </span>
 <span id="cb3-13"><a aria-hidden="true" href="#cb3-13" tabindex="-1"></a>    torch.<span class="bu">any</span>(torch.isnan(out2))</span>
 <span id="cb3-14"><a aria-hidden="true" href="#cb3-14" tabindex="-1"></a>):</span>
-<span id="cb3-15"><a aria-hidden="true" href="#cb3-15" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'torch.softmax函數沒有出現上溢下溢問題。'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
-<pre><code>檢測到上溢！
-檢測到下溢！
-torch.softmax函數沒有出現上溢下溢問題。</code></pre>
-<p>儘管我們實現的簡單的softmax函數會發生上溢和下溢，但torch的softmax函數沒有出現問題。torch是如何做到的呢？</p>
+<span id="cb3-15"><a aria-hidden="true" href="#cb3-15" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'torch.softmax函数没有出现上溢下溢问题。'</span>)</span></code><button class="code-copy-button" title="Copy to Clipboard"><i class="bi"></i></button></pre></div>
+<pre><code>检测到上溢！
+检测到下溢！
+torch.softmax函数没有出现上溢下溢问题。</code></pre>
+<p>尽管我们实现的简单的softmax函数会发生上溢和下溢，但torch的softmax函数没有出现问题。torch是如何做到的呢？</p>
 <section class="level3" data-number="2.1" id="上溢和下溢問題的應對方法">
-<h3 class="anchored" data-anchor-id="上溢和下溢問題的應對方法" data-number="2.1"><span class="header-section-number">2.1</span> 上溢和下溢問題的應對方法</h3>
-<p>softmax函数有這樣的特性：<span class="math inline">\(softmax(\vec z + y) = softmax(\vec z), \forall y \in \mathbb R\)</span>，即對輸入向量隨意加上任意一個數，輸出都不會變。</p>
-<p>選取<span class="math inline">\(y=-z_k\)</span>，其中<span class="math inline">\(k=\max_j(z_j)\)</span>，可以解决这一问题。这时，<span class="math inline">\(\forall j, e^{z_j +y}\)</span>在<span class="math inline">\(j=k\)</span>时取得最大值，最大值为1，于是不存在上溢。同时，由于分母必然大于等于1，因此也不存在下溢。</p>
-<p>改進後的softmax函數如下：</p>
+<h3 class="anchored" data-anchor-id="上溢和下溢問題的應對方法" data-number="2.1"><span class="header-section-number">2.1</span> 上溢和下溢问题的应对方法</h3>
+<p>softmax函数有这样的特性：<span class="math inline">\(softmax(\vec z + y) = softmax(\vec z), \forall y \in \mathbb R\)</span>，即对输入向量随意加上任意一个数，输出都不会变。</p>
+<p>选取<span class="math inline">\(y=-z_k\)</span>，其中<span class="math inline">\(k=\max_j(z_j)\)</span>，可以解决这一问题。这时，<span class="math inline">\(\forall j, e^{z_j +y}\)</span>在<span class="math inline">\(j=k\)</span>时取得最大值，最大值为1，于是不存在上溢。同时，由于分母必然大于等于1，因此也不存在下溢。</p>
+<p>改进后的softmax函数如下：</p>
 <div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a aria-hidden="true" href="#cb5-1" tabindex="-1"></a><span class="kw">def</span> my_softmax_2(z, dim):</span>
 <span id="cb5-2"><a aria-hidden="true" href="#cb5-2" tabindex="-1"></a>    <span class="co"># z.shape == bn, n</span></span>
 <span id="cb5-3"><a aria-hidden="true" href="#cb5-3" tabindex="-1"></a></span>
-<span id="cb5-4"><a aria-hidden="true" href="#cb5-4" tabindex="-1"></a>    <span class="co"># 減去最大值</span></span>
+<span id="cb5-4"><a aria-hidden="true" href="#cb5-4" tabindex="-1"></a>    <span class="co"># 减去最大值</span></span>
 <span id="cb5-5"><a aria-hidden="true" href="#cb5-5" tabindex="-1"></a>    z <span class="op">-=</span> z.<span class="bu">max</span>(dim<span class="op">=</span>dim)[<span class="dv">0</span>]</span>
 <span id="cb5-6"><a aria-hidden="true" href="#cb5-6" tabindex="-1"></a></span>
 <span id="cb5-7"><a aria-hidden="true" href="#cb5-7" tabindex="-1"></a>    z <span class="op">=</span> torch.exp(z)</span>
@@ -306,11 +316,11 @@ torch.softmax函數沒有出現上溢下溢問題。</code></pre>
 <span id="cb5-10"><a aria-hidden="true" href="#cb5-10" tabindex="-1"></a></span>
 <span id="cb5-11"><a aria-hidden="true" href="#cb5-11" tabindex="-1"></a>out <span class="op">=</span> my_softmax_2(tensor_test <span class="op">+</span> <span class="fl">1e5</span>, <span class="dv">0</span>)</span>
 <span id="cb5-12"><a aria-hidden="true" href="#cb5-12" tabindex="-1"></a><span class="cf">if</span> torch.<span class="bu">any</span>(torch.isnan(out)):</span>
-<span id="cb5-13"><a aria-hidden="true" href="#cb5-13" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'檢測到上溢！'</span>)</span>
+<span id="cb5-13"><a aria-hidden="true" href="#cb5-13" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'检测到上溢！'</span>)</span>
 <span id="cb5-14"><a aria-hidden="true" href="#cb5-14" tabindex="-1"></a></span>
 <span id="cb5-15"><a aria-hidden="true" href="#cb5-15" tabindex="-1"></a>out <span class="op">=</span> my_softmax_2(tensor_test <span class="op">-</span> <span class="fl">1e5</span>, <span class="dv">0</span>)</span>
 <span id="cb5-16"><a aria-hidden="true" href="#cb5-16" tabindex="-1"></a><span class="cf">if</span> torch.<span class="bu">any</span>(torch.isnan(out)):</span>
-<span id="cb5-17"><a aria-hidden="true" href="#cb5-17" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'檢測到下溢！'</span>)</span>
+<span id="cb5-17"><a aria-hidden="true" href="#cb5-17" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'检测到下溢！'</span>)</span>
 <span id="cb5-18"><a aria-hidden="true" href="#cb5-18" tabindex="-1"></a></span>
 <span id="cb5-19"><a aria-hidden="true" href="#cb5-19" tabindex="-1"></a>diff <span class="op">=</span> (my_softmax_2(tensor_test, <span class="dv">0</span>) <span class="op">-</span> torch.softmax(tensor_test, <span class="dv">0</span>)).<span class="bu">abs</span>().mean().item()</span>
 <span id="cb5-20"><a aria-hidden="true" href="#cb5-20" tabindex="-1"></a><span class="cf">assert</span> diff <span class="op">&lt;</span> <span class="fl">1e-6</span>, diff</span>
@@ -319,9 +329,9 @@ torch.softmax函數沒有出現上溢下溢問題。</code></pre>
 </section>
 </section>
 <section class="level2" data-number="3" id="softmax函數求導">
-<h2 class="anchored" data-anchor-id="softmax函數求導" data-number="3"><span class="header-section-number">3</span> Softmax函數求導</h2>
-<p>softmax是一個將向量映射為向量的函數。求其輸出對輸入的導數得到一個雅克比矩陣。為了方便，記<span class="math inline">\(s_i:=\sigma(\vec z)_i\)</span>. 計算該雅克比矩陣要分兩種情況討論。一是<span class="math inline">\(\frac{\partial s_i}{\partial z_i}\)</span>（雅克比矩陣的對角線），二是<span class="math inline">\(\frac{\partial s_i}{\partial z_k}, i\neq k\)</span>的情況。</p>
-<p>第一種情況的導數計算如下：</p>
+<h2 class="anchored" data-anchor-id="softmax函數求導" data-number="3"><span class="header-section-number">3</span> Softmax函数求导</h2>
+<p>softmax是一个将向量映射为向量的函数。求其输出对输入的导数得到一个雅克比矩阵。为了方便，记<span class="math inline">\(s_i:=\sigma(\vec z)_i\)</span>. 计算该雅克比矩阵要分两种情况讨论。一是<span class="math inline">\(\frac{\partial s_i}{\partial z_i}\)</span>（雅克比矩阵的对角线），二是<span class="math inline">\(\frac{\partial s_i}{\partial z_k}, i\neq k\)</span>的情况。</p>
+<p>第一种情况的导数计算如下：</p>
 <p><span class="math display">\[
 \begin{aligned}
 s_i &amp;= \frac{e^{z_i}}{\sum_j e^{z_j}} = \frac{1}{\sum_{j, j\neq i} e^{z_j - z_i} + 1}\\
@@ -330,14 +340,14 @@ s_i &amp;= \frac{e^{z_i}}{\sum_j e^{z_j}} = \frac{1}{\sum_{j, j\neq i} e^{z_j - 
 &amp;= s_i(1 - s_i),
 \end{aligned}
 \]</span></p>
-<p>第二種情況的導數<span class="math inline">\(\frac{\partial s_i}{z_k} (i \neq k)\)</span>計算如下：</p>
+<p>第二种情况的导数<span class="math inline">\(\frac{\partial s_i}{z_k} (i \neq k)\)</span>计算如下：</p>
 <p><span class="math display">\[
 \begin{aligned}
 \frac{\partial s_i}{\partial z_k} &amp;= -\frac{e^{z_i} e^{z_k}}{(\sum_j e^{z_j})^2} \\
 &amp;= -s_i s_k
 \end{aligned}
 \]</span></p>
-<p>因此對softmax函數求導，其雅可比矩陣為： <span class="math display">\[
+<p>因此对softmax函数求导，其雅可比矩阵为： <span class="math display">\[
 \begin{pmatrix}
 s_1(1-s_1) &amp; -s_1 s_2   &amp; -s_1 s_3 &amp; \cdots &amp; -s_1 s_n \\
 -s_2 s_1   &amp; s_2(1-s_2) &amp; -s_2 s_3 &amp; \cdots &amp; -s_2 s_n \\
@@ -345,12 +355,12 @@ s_1(1-s_1) &amp; -s_1 s_2   &amp; -s_1 s_3 &amp; \cdots &amp; -s_1 s_n \\
 -s_n s_1   &amp; -s_n s_2   &amp; -s_n s_3 &amp; \cdots &amp; s_n (1 - s_n) \\
 \end{pmatrix}
 \]</span></p>
-<p>觀察該矩陣，我們可以發現在兩種情況下，矩陣的將會接近0矩陣。一是 當softmax函數的輸出為one hot時（即<span class="math inline">\(\exists s_i = 1\)</span>且<span class="math inline">\(\forall j \neq i, s_j=0\)</span>），得到的雅克比矩陣為<span class="math inline">\(0\)</span>矩陣；另一種情況是softmax的輸出維度較多，且個維度的值都較為均等的情況，此時<span class="math inline">\(s_1\approx s_2 \approx s_3 \cdots \approx s_n \approx 0\)</span>。訓練中，這兩種情況將導致梯度消失，可能影響訓練，因此是我們要提前了解的。</p>
+<p>观察该矩阵，我们可以发现在两种情况下，矩阵的将会接近0矩阵。一是 当softmax函数的输出为one hot时（即<span class="math inline">\(\exists s_i = 1\)</span>且<span class="math inline">\(\forall j \neq i, s_j=0\)</span>），得到的雅克比矩阵为<span class="math inline">\(0\)</span>矩阵；另一种情况是softmax的输出维度较多，且个维度的值都较为均等的情况，此时<span class="math inline">\(s_1\approx s_2 \approx s_3 \cdots \approx s_n \approx 0\)</span>。训练中，这两种情况将导致梯度消失，可能影响训练，因此是我们要提前了解的。</p>
 </section>
 <section class="level2" data-number="4" id="結語">
-<h2 class="anchored" data-anchor-id="結語" data-number="4"><span class="header-section-number">4</span> 結語</h2>
-<p>記得在讀碩士的最後一學期時，有一回面試一家公司。這家公司是國内小有名氣的中厰。面試官問了softmax函數的問題，我便以上面所述的内容對之。結束時，面試官笑著説，記得幾年前，我問同樣的問題，幾乎沒幾個人答得上來。但是，今年同樣的問題，居然人人都能回答上來呢。</p>
-<p>聽到面試官的話，我也不禁感慨。看來這幾年時間過去，深度學習/人工智能的賽道確實是越來越卷了。作爲一名準備面試的學生，這個問題在我看來確實是常識。再過幾年，它會不會成爲一般本科生，甚至中小學生的常識呢。笑。</p>
+<h2 class="anchored" data-anchor-id="結語" data-number="4"><span class="header-section-number">4</span> 结语</h2>
+<p>记得在读硕士的最后一学期时，有一回面试一家公司。这家公司是国内小有名气的中厰。面试官问了softmax函数的问题，我便以上面所述的内容对之。结束时，面试官笑著说，记得几年前，我问同样的问题，几乎没几个人答得上来。但是，今年同样的问题，居然人人都能回答上来呢。</p>
+<p>听到面试官的话，我也不禁感慨。看来这几年时间过去，深度学习/人工智能的赛道确实是越来越卷了。作为一名准备面试的学生，这个问题在我看来确实是常识。再过几年，它会不会成为一般本科生，甚至中小学生的常识呢。笑。</p>
 </section>
 </main>
 <!-- /main column -->
@@ -779,15 +789,15 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 深度學習">[ 深度學習 ]</a></span>
                 <span class="post_date">2024-01-09</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#深度學習, </a></span>
+                            <span><a href="/">#深度學習, </a></span>
                         
                     
                 </div>
@@ -796,30 +806,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././softmax20240109.html&text=Softmax函數的性質&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/softmax20240109.html&text=Softmax函数的性质&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././softmax20240109.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/softmax20240109.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././softmax20240109.html&t=Softmax函數的性質"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/softmax20240109.html&t=Softmax函数的性质"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././softmax20240109.html&title=Softmax函數的性質"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/softmax20240109.html&title=Softmax函数的性质"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=Softmax函數的性質&amp;body=Viens découvrir un article à propos de [Softmax函數的性質] sur le site de 執迷. ././softmax20240109.html"
+                            href="mailto:?subject=Softmax函数的性质&amp;body=Viens découvrir un article à propos de [Softmax函数的性质] sur le site de 執迷. /softmax20240109.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -866,7 +876,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./softmax20240109_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/softmax20240109.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {

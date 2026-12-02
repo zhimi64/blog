@@ -1,16 +1,20 @@
 <!doctype html>
-<html lang="" itemscope itemtype="http://schema.org/Person">
+<html lang="zh-Hans" itemscope itemtype="http://schema.org/Person">
 <head>
     
     
         <meta charset="utf-8">
+        <link rel="canonical" href="https://zhimi.vercel.app/yugioh_small_world_20240502.html">
+        <link rel="alternate" hreflang="zh-Hant" href="https://zhimi.vercel.app/zh-hant/yugioh_small_world_20240502.html">
+        <link rel="alternate" hreflang="zh-Hans" href="https://zhimi.vercel.app/yugioh_small_world_20240502.html">
+        
         <!-- Site Meta Data -->
-        <title>遊戲王小世界現象一卡的檢索鏈分析</title>
+        <title>游戏王小世界现象一卡的检索链分析</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="一名普通算法工程師，關注計算機視覺和大模型。這裡是我的個人博客。">
         <meta name="author" content="執迷">
 
-        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="shortcut icon" href="/favicon.ico">
 
         <!-- schema.org -->
         <meta itemprop="name" content="執迷的博客">
@@ -19,11 +23,14 @@
 
         <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
         <!-- Style Meta Data -->
-        <link rel="stylesheet" href="./theme/css/style.css" type="text/css"/>
-        <link rel="stylesheet" href="./theme/css/pygments.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/style.css" type="text/css"/>
+        <link rel="stylesheet" href="/theme/css/pygments.css" type="text/css"/>
 
         <!-- Feed Meta Data -->
         
+        
+            <link href="/feeds/rss.xml" type="application/rss+xml" rel="alternate"
+                  title="執迷的博客 RSS Feed"/>
         
 
         <!-- Twitter Feed -->
@@ -38,21 +45,21 @@
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="././yugioh_small_world_20240502.html">
-    <meta name="twitter:title" content="執迷的博客 ~ 遊戲王小世界現象一卡的檢索鏈分析">
+    <meta name="twitter:url" content="/yugioh_small_world_20240502.html">
+    <meta name="twitter:title" content="執迷的博客 ~ 游戏王小世界现象一卡的检索链分析">
     <meta name="twitter:description" content="">
 
     <!-- Quarto -->
-    <link href="./theme/css/quarto/quarto.css" rel="stylesheet">
+    <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
-    <script src="./theme/scripts/quarto/bootstrap.min.js"></script>
-    <script src="./theme/scripts/quarto/quarto.js"></script>
+    <script src="/theme/scripts/quarto/bootstrap.min.js"></script>
+    <script src="/theme/scripts/quarto/quarto.js"></script>
 
     <!-- AnchorJS -->
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
-    <meta property="og:title" content="執迷的博客 ~ 遊戲王小世界現象一卡的檢索鏈分析"/>
+    <meta property="og:title" content="執迷的博客 ~ 游戏王小世界现象一卡的检索链分析"/>
     <meta property="og:description" content=""/>
     <meta property="og:image" content=""/>
     
@@ -62,7 +69,7 @@
 <body>
 <!-- Sidebar -->
 <aside>
-    <!--<center><a href="."><img id="avatar" src=""></a></center>-->
+    <!--<center><a href=""><img id="avatar" src=""></a></center>-->
     <h1>執迷的博客</h1>
     
         <p>用喜歡的方式，度過自己的一生。</p>
@@ -75,13 +82,13 @@
         <ul class="list-bare">
 
             
-                <li><a class="nav__link" href="./index.html">Blog</a></li>
+                <li><a class="nav__link" href="/index.html">Blog</a></li>
             
 
             
-                <li><a class="nav__link" href="././about.html">About</a></li>
+                <li><a class="nav__link" href="/about.html">About</a></li>
             
-                <li><a class="nav__link" href="././job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
+                <li><a class="nav__link" href="/job_wanted.html">Job Wanted (*^▽^*)┛</a></li>
             
 
         </ul>
@@ -90,6 +97,9 @@
     <p class="social">
         
         
+        
+            <a href="/feeds/rss.xml" rel="alternate">
+                <img src="/theme/images/icons/rss.png"></a>
         
     </p>
 
@@ -107,7 +117,7 @@
         <span class="job-banner-text">本人求职中！大模型 Post-Training 方向 · 长三角、福建地区优先 · </span>如果您有兴趣，欢迎联系
         <a class="job-banner-email" href="mailto:zhimi64@foxmail.com">zhimi64@foxmail.com</a>
         <span class="job-banner-sep">｜</span>
-        <a class="job-banner-link" href="./job_wanted_zh-cn.html">👀 了解更多</a>
+        <a class="job-banner-link" href="/job_wanted.html">👀 了解更多</a>
     </div>
 </div>
 
@@ -213,8 +223,8 @@
     
     <section id="content">
         <article>
-            <h2 class="post_title post_detail"><a href="././yugioh_small_world_20240502.html" rel="bookmark"
-                                                  title="Permalink to 遊戲王小世界現象一卡的檢索鏈分析">遊戲王小世界現象一卡的檢索鏈分析</a></h2>
+            <h2 class="post_title post_detail"><a href="/yugioh_small_world_20240502.html" rel="bookmark"
+                                                  title="Permalink to 游戏王小世界现象一卡的检索链分析">游戏王小世界现象一卡的检索链分析</a></h2>
             
     
             <p>
@@ -228,39 +238,39 @@
 <div class="page-columns page-rows-contents page-layout-article" id="quarto-content">
 <main class="content" id="quarto-document-content">
 
-<p>當我看到遊戲王出了<strong>小世界現象</strong>這張卡時，不禁會心一笑。</p>
+<p>当我看到游戏王出了<strong>小世界现象</strong>这张卡时，不禁会心一笑。</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img class="img-fluid figure-img" src="yugioh_small_world_20240502/small_world.jpg"/></p>
-<figcaption>“小世界現象”卡圖</figcaption>
+<p><img class="img-fluid figure-img" src="/assets/yugioh_small_world_20240502/small_world.jpg"/></p>
+<figcaption>“小世界现象”卡图</figcaption>
 </figure>
 </div>
 <blockquote class="blockquote">
-<p>這個卡名的卡1回合只能發動1張。①：向對手展示手牌的1只怪獸。從卡組選1只與展示的怪獸的種族·屬性·等級·攻擊力·守備力之中，只有1項相同的怪獸確認，將從手牌將展示的怪獸以裏側表示除外。再從卡組將1只與確認的怪獸的種族·屬性·等級·攻擊力·守備力之中，只有1項相同的怪獸加入手牌，將從卡組確認的卡以裏側表示除外。</p>
+<p>这个卡名的卡1回合只能发动1张。①：向对手展示手牌的1只怪兽。从卡组选1只与展示的怪兽的种族·属性·等级·攻击力·守备力之中，只有1项相同的怪兽确认，将从手牌将展示的怪兽以里侧表示除外。再从卡组将1只与确认的怪兽的种族·属性·等级·攻击力·守备力之中，只有1项相同的怪兽加入手牌，将从卡组确认的卡以里侧表示除外。</p>
 </blockquote>
-<p>“六度分隔理論”認為世界上任何兩個人之間都可以通過六個中間人就可以建立起聯繫。類似的，“小世界現象”這張卡讓你能夠藉助一張中間怪獸，將手中的怪獸換成另一張怪獸。</p>
-<p>注意到這張卡時，我正在玩“魔救·積木龍”卡組，小世界現象的出現為我檢索積木龍（一張關鍵卡）提供了一種額外的途徑。這張卡的有趣之處不僅在於關鍵卡的檢索，還在於它提供了許多有趣的可能。例如，我該如何將手中的一張廢件換成一張有用的手坑呢（例如灰流麗、增殖的G），相應檢索鏈的中間卡是哪張？在思考這個問題的過程中，你會發現小世界現象一卡帶來了種類繁多的可能檢索鏈。人工窮盡這所有的可能幾乎辦不到。</p>
-<p>為了做這件事，我寫了<a href="https://www.kaggle.com/code/outlier4933/yugioh-small-world-searching-chain">一個程序</a>來分析這個問題。 以下展示在一些典型卡組上運行程序得到的結果。</p>
+<p>“六度分隔理论”认为世界上任何两个人之间都可以通过六个中间人就可以建立起联系。类似的，“小世界现象”这张卡让你能够借助一张中间怪兽，将手中的怪兽换成另一张怪兽。</p>
+<p>注意到这张卡时，我正在玩“魔救·积木龙”卡组，小世界现象的出现为我检索积木龙（一张关键卡）提供了一种额外的途径。这张卡的有趣之处不仅在于关键卡的检索，还在于它提供了许多有趣的可能。例如，我该如何将手中的一张废件换成一张有用的手坑呢（例如灰流丽、增殖的G），相应检索链的中间卡是哪张？在思考这个问题的过程中，你会发现小世界现象一卡带来了种类繁多的可能检索链。人工穷尽这所有的可能几乎办不到。</p>
+<p>为了做这件事，我写了<a href="https://www.kaggle.com/code/outlier4933/yugioh-small-world-searching-chain">一个程序</a>来分析这个问题。 以下展示在一些典型卡组上运行程序得到的结果。</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img class="img-fluid figure-img" src="yugioh_small_world_20240502/chain_adamancipator.png"/></p>
-<figcaption>魔救·積木龍卡組的檢索鏈</figcaption>
+<p><img class="img-fluid figure-img" src="/assets/yugioh_small_world_20240502/chain_adamancipator.png"/></p>
+<figcaption>魔救·积木龙卡组的检索链</figcaption>
 </figure>
 </div>
-<p>假如我們手中有A卡，想用小世界現象將其轉化為B卡，可以從圖中看看有沒有C卡能夠作為中間結點，將AB相互鏈接。例如，設A卡是灰流麗，我們想把它換成B卡積木龍。查找這張圖發現我們可以用魔救的鷹石作為中間卡（這是因為鷹石和灰流麗都是0攻，和積木龍都是岩石族）。</p>
-<p>可以看到如泣神像、隕石、增殖的G等結點有許多邊與之連接。這樣的結點好比是卡組中的“明星”結點。許多卡都可以它們為中間卡來檢索得到。</p>
+<p>假如我们手中有A卡，想用小世界现象将其转化为B卡，可以从图中看看有没有C卡能够作为中间结点，将AB相互链接。例如，设A卡是灰流丽，我们想把它换成B卡积木龙。查找这张图发现我们可以用魔救的鹰石作为中间卡（这是因为鹰石和灰流丽都是0攻，和积木龙都是岩石族）。</p>
+<p>可以看到如泣神像、陨石、增殖的G等结点有许多边与之连接。这样的结点好比是卡组中的“明星”结点。许多卡都可以它们为中间卡来检索得到。</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img class="img-fluid figure-img" src="yugioh_small_world_20240502/chain_magician.png"/></p>
-<figcaption>黑魔導卡組的檢索鏈</figcaption>
+<p><img class="img-fluid figure-img" src="/assets/yugioh_small_world_20240502/chain_magician.png"/></p>
+<figcaption>黑魔导卡组的检索链</figcaption>
 </figure>
 </div>
-<p>上圖展示的是黑魔導卡組的檢索鏈。可以看到，效果遮蒙者是一個重要的明星結點；想要構建檢索增殖的G的檢索鏈很困難，因為圖中增殖的G只和壞獸相連接，形成了一個“孤島”。</p>
-<p><img alt="相劍卡組的檢索鏈" class="img-fluid" src="yugioh_small_world_20240502/chain_sword_soul.png"/> 最後展示一個相劍卡組的檢索鏈。如圖，該卡組沒有十分明顯的“明星結點”。卡組沒有明星結點會導致小世界現象的牌效降低，想記住一些實用的檢索鏈也變得很困難。</p>
+<p>上图展示的是黑魔导卡组的检索链。可以看到，效果遮蒙者是一个重要的明星结点；想要构建检索增殖的G的检索链很困难，因为图中增殖的G只和坏兽相连接，形成了一个“孤岛”。</p>
+<p><img alt="相劍卡組的檢索鏈" class="img-fluid" src="/assets/yugioh_small_world_20240502/chain_sword_soul.png"/> 最后展示一个相剑卡组的检索链。如图，该卡组没有十分明显的“明星结点”。卡组没有明星结点会导致小世界现象的牌效降低，想记住一些实用的检索链也变得很困难。</p>
 <section class="level2" id="總結">
-<h2 class="anchored" data-anchor-id="總結">總結</h2>
-<p>本文介紹了小世界現象這張卡，介紹了我寫的用於分析卡組檢索鏈條的小程序。 你可以在<a href="https://www.kaggle.com/code/outlier4933/yugioh-small-world-searching-chain">這裡</a>試用這個程序。</p>
-<p>總的來看，小世界現象不是一張特別強的卡——它需要里側除外一張手卡作為代價。目前的T0卡組總是會有各種各樣的檢索手段和1卡展開方法，投入小世界現象對於它們意義不大。 這張卡的存在對於缺乏關鍵卡檢索手段的娛樂卡組還是很重要的。希望Konami多出一些像小世界現象這樣，有趣、有用而且又不打破平衡的卡吧。</p>
+<h2 class="anchored" data-anchor-id="總結">总结</h2>
+<p>本文介绍了小世界现象这张卡，介绍了我写的用于分析卡组检索链条的小程序。 你可以在<a href="https://www.kaggle.com/code/outlier4933/yugioh-small-world-searching-chain">这里</a>试用这个程序。</p>
+<p>总的来看，小世界现象不是一张特别强的卡——它需要里侧除外一张手卡作为代价。目前的T0卡组总是会有各种各样的检索手段和1卡展开方法，投入小世界现象对于它们意义不大。 这张卡的存在对于缺乏关键卡检索手段的娱乐卡组还是很重要的。希望Konami多出一些像小世界现象这样，有趣、有用而且又不打破平衡的卡吧。</p>
 </section>
 </main>
 <!-- /main column -->
@@ -689,19 +699,19 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             </div>
             <div class="post_list">
                 <span>By </span>
-                <a href="./">@執迷</a>
+                <a href="/">@執迷</a>
                 <span> in </span>
-                <span class="post_category"><a href="./" rel="bookmark"
+                <span class="post_category"><a href="/" rel="bookmark"
                                                title="Permalink to 遊戲">[ 遊戲 ]</a></span>
                 <span class="post_date">2024-05-02</span>
                 <div><span>Tags : </span>
                     
                         
-                            <span><a href="./">#遊戲, </a></span>
+                            <span><a href="/">#遊戲, </a></span>
                         
-                            <span><a href="./">#遊戲王, </a></span>
+                            <span><a href="/">#遊戲王, </a></span>
                         
-                            <span><a href="./">#MasterDuel, </a></span>
+                            <span><a href="/">#MasterDuel, </a></span>
                         
                     
                 </div>
@@ -710,30 +720,30 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
                                              title="Twitter"
-                                             href="https://twitter.com/share?url=././yugioh_small_world_20240502.html&text=遊戲王小世界現象一卡的檢索鏈分析&via="><img
-                            src="./theme/images/icons/twitter-s.png"></a></span>
+                                             href="https://twitter.com/share?url=/yugioh_small_world_20240502.html&text=游戏王小世界现象一卡的检索链分析&via="><img
+                            src="/theme/images/icons/twitter-s.png"></a></span>
 
                     <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=././yugioh_small_world_20240502.html&hl=fr"
+                                           href="https://plus.google.com/share?url=/yugioh_small_world_20240502.html&hl=fr"
                                            rel="nofollow"
                                            onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/google-s.png"></a></span>
+                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=././yugioh_small_world_20240502.html&t=遊戲王小世界現象一卡的檢索鏈分析"><img
-                            src="./theme/images/icons/facebook-s.png"></a></span>
+                                              href="https://www.facebook.com/sharer.php?u=/yugioh_small_world_20240502.html&t=游戏王小世界现象一卡的检索链分析"><img
+                            src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=././yugioh_small_world_20240502.html&title=遊戲王小世界現象一卡的檢索鏈分析"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=/yugioh_small_world_20240502.html&title=游戏王小世界现象一卡的检索链分析"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="./theme/images/icons/linkedin-s.png"></a>
+                            src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=遊戲王小世界現象一卡的檢索鏈分析&amp;body=Viens découvrir un article à propos de [遊戲王小世界現象一卡的檢索鏈分析] sur le site de 執迷. ././yugioh_small_world_20240502.html"
+                            href="mailto:?subject=游戏王小世界现象一卡的检索链分析&amp;body=Viens découvrir un article à propos de [游戏王小世界现象一卡的检索链分析] sur le site de 執迷. /yugioh_small_world_20240502.html"
                             title="Share by Email" target="_blank"><img
-                            src="./theme/images/icons/mail-s.png"></a></span>
+                            src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
             </div>
             
@@ -780,7 +790,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 
 
 <div id="lang-switch-bar">
-    <a href="./yugioh_small_world_20240502_zh-cn.html" title="切换简繁" id="lang-switch-link">简/繁</a>
+    <a href="/zh-hant/yugioh_small_world_20240502.html" title="切换简繁" id="lang-switch-link">简/繁</a>
 </div>
 <style>
 #lang-switch-bar {
