@@ -44,10 +44,10 @@
     
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-    <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="/lean_fol_20250216.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://zhimi.vercel.app/lean_fol_20250216.html">
     <meta name="twitter:title" content="執迷的博客 ~ Lean语言数学之旅——一阶逻辑">
-    <meta name="twitter:description" content="">
+    <meta name="twitter:description" content="命题逻辑又被称为0阶逻辑。而一阶逻辑从更细的粒度分析「句子」。例如，我们可以引入一个「谓词」`IsRed`来表示「是红色的」，用`(IsRed Apple)`表示苹果是红色的。本文介绍Lean语言中的一阶逻辑，介绍了全称量词、存在量词及其相关定理，提供了一些练习和参考答案。">
 
     <!-- Quarto -->
     <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
@@ -59,8 +59,9 @@
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
+    <meta property="og:url" content="https://zhimi.vercel.app/lean_fol_20250216.html"/>
     <meta property="og:title" content="執迷的博客 ~ Lean语言数学之旅——一阶逻辑"/>
-    <meta property="og:description" content=""/>
+    <meta property="og:description" content="命题逻辑又被称为0阶逻辑。而一阶逻辑从更细的粒度分析「句子」。例如，我们可以引入一个「谓词」`IsRed`来表示「是红色的」，用`(IsRed Apple)`表示苹果是红色的。本文介绍Lean语言中的一阶逻辑，介绍了全称量词、存在量词及其相关定理，提供了一些练习和参考答案。"/>
     <meta property="og:image" content=""/>
     
 
@@ -1013,48 +1014,43 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                 <span class="post_category"><a href="/category/%E6%95%B8%E5%AD%B8.html" rel="bookmark"
                                                title="Permalink to 數學">[ 數學 ]</a></span>
                 <span class="post_date">2025-02-16</span>
+                
                 <div><span>Tags : </span>
                     
-                        
-                            <span><a href="/tag/Lean.html">#Lean, </a></span>
-                        
-                            <span><a href="/tag/Lean-4.html">#Lean 4, </a></span>
-                        
-                            <span><a href="/tag/%E4%B8%80%E9%9A%8E%E9%82%8F%E8%BC%AF.html">#一階邏輯, </a></span>
-                        
-                            <span><a href="/tag/%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E.html">#定理證明, </a></span>
-                        
-                            <span><a href="/tag/%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%A9%97%E8%AD%89.html">#形式化驗證, </a></span>
-                        
+                        <span><a href="/tag/Lean.html">#Lean, </a></span>
+                    
+                        <span><a href="/tag/Lean-4.html">#Lean 4, </a></span>
+                    
+                        <span><a href="/tag/%E4%B8%80%E9%9A%8E%E9%82%8F%E8%BC%AF.html">#一階邏輯, </a></span>
+                    
+                        <span><a href="/tag/%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E.html">#定理證明, </a></span>
+                    
+                        <span><a href="/tag/%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%A9%97%E8%AD%89.html">#形式化驗證, </a></span>
                     
                 </div>
+                
 
                 <div class="entry-social">
+                    
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
-                                             title="Twitter"
-                                             href="https://twitter.com/share?url=/lean_fol_20250216.html&text=Lean语言数学之旅——一阶逻辑&via="><img
+                                             title="Twitter / X"
+                                             href="https://twitter.com/intent/tweet?url=https%3A//zhimi.vercel.app/lean_fol_20250216.html&text=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E9%80%BB%E8%BE%91"><img
                             src="/theme/images/icons/twitter-s.png"></a></span>
-
-                    <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=/lean_fol_20250216.html&hl=fr"
-                                           rel="nofollow"
-                                           onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=/lean_fol_20250216.html&t=Lean语言数学之旅——一阶逻辑"><img
+                                              href="https://www.facebook.com/sharer.php?u=https%3A//zhimi.vercel.app/lean_fol_20250216.html&t=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E9%80%BB%E8%BE%91"><img
                             src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=/lean_fol_20250216.html&title=Lean语言数学之旅——一阶逻辑"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A//zhimi.vercel.app/lean_fol_20250216.html&title=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E9%80%BB%E8%BE%91"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
                             src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=Lean语言数学之旅——一阶逻辑&amp;body=Viens découvrir un article à propos de [Lean语言数学之旅——一阶逻辑] sur le site de 執迷. /lean_fol_20250216.html"
+                            href="mailto:?subject=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E9%80%BB%E8%BE%91&amp;body=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E4%B8%80%E9%98%B6%E9%80%BB%E8%BE%91%20%E2%80%94%20https%3A//zhimi.vercel.app/lean_fol_20250216.html"
                             title="Share by Email" target="_blank"><img
                             src="/theme/images/icons/mail-s.png"></a></span>
                 </div>

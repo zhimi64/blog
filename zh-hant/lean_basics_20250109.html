@@ -44,10 +44,10 @@
     
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-    <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="/zh-hant/lean_basics_20250109.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://zhimi.vercel.app/zh-hant/lean_basics_20250109.html">
     <meta name="twitter:title" content="執迷的博客 ~ Lean语言数学之旅——环境配置和一些基础概念">
-    <meta name="twitter:description" content="">
+    <meta name="twitter:description" content="作為Lean 4系列筆記的第一篇，本文介紹了Lean 4語言的基礎特性、自動證明工具的基本概念，安裝和配置Lean 4過程中的注意事項等。">
 
     <!-- Quarto -->
     <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
@@ -59,8 +59,9 @@
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
+    <meta property="og:url" content="https://zhimi.vercel.app/zh-hant/lean_basics_20250109.html"/>
     <meta property="og:title" content="執迷的博客 ~ Lean语言数学之旅——环境配置和一些基础概念"/>
-    <meta property="og:description" content=""/>
+    <meta property="og:description" content="作為Lean 4系列筆記的第一篇，本文介紹了Lean 4語言的基礎特性、自動證明工具的基本概念，安裝和配置Lean 4過程中的注意事項等。"/>
     <meta property="og:image" content=""/>
     
 
@@ -937,46 +938,41 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                 <span class="post_category"><a href="/zh-hant/category/%E6%95%B8%E5%AD%B8.html" rel="bookmark"
                                                title="Permalink to 數學">[ 數學 ]</a></span>
                 <span class="post_date">2025-01-09</span>
+                
                 <div><span>Tags : </span>
                     
-                        
-                            <span><a href="/zh-hant/tag/Lean.html">#Lean, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/Lean-4.html">#Lean 4, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E.html">#定理證明, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%A9%97%E8%AD%89.html">#形式化驗證, </a></span>
-                        
+                        <span><a href="/zh-hant/tag/Lean.html">#Lean, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/Lean-4.html">#Lean 4, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E5%AE%9A%E7%90%86%E8%AD%89%E6%98%8E.html">#定理證明, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%A9%97%E8%AD%89.html">#形式化驗證, </a></span>
                     
                 </div>
+                
 
                 <div class="entry-social">
+                    
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
-                                             title="Twitter"
-                                             href="https://twitter.com/share?url=/zh-hant/lean_basics_20250109.html&text=Lean语言数学之旅——环境配置和一些基础概念&via="><img
+                                             title="Twitter / X"
+                                             href="https://twitter.com/intent/tweet?url=https%3A//zhimi.vercel.app/zh-hant/lean_basics_20250109.html&text=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%92%8C%E4%B8%80%E4%BA%9B%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5"><img
                             src="/theme/images/icons/twitter-s.png"></a></span>
-
-                    <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=/zh-hant/lean_basics_20250109.html&hl=fr"
-                                           rel="nofollow"
-                                           onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=/zh-hant/lean_basics_20250109.html&t=Lean语言数学之旅——环境配置和一些基础概念"><img
+                                              href="https://www.facebook.com/sharer.php?u=https%3A//zhimi.vercel.app/zh-hant/lean_basics_20250109.html&t=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%92%8C%E4%B8%80%E4%BA%9B%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5"><img
                             src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=/zh-hant/lean_basics_20250109.html&title=Lean语言数学之旅——环境配置和一些基础概念"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A//zhimi.vercel.app/zh-hant/lean_basics_20250109.html&title=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%92%8C%E4%B8%80%E4%BA%9B%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
                             src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=Lean语言数学之旅——环境配置和一些基础概念&amp;body=Viens découvrir un article à propos de [Lean语言数学之旅——环境配置和一些基础概念] sur le site de 執迷. /zh-hant/lean_basics_20250109.html"
+                            href="mailto:?subject=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%92%8C%E4%B8%80%E4%BA%9B%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5&amp;body=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%92%8C%E4%B8%80%E4%BA%9B%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5%20%E2%80%94%20https%3A//zhimi.vercel.app/zh-hant/lean_basics_20250109.html"
                             title="Share by Email" target="_blank"><img
                             src="/theme/images/icons/mail-s.png"></a></span>
                 </div>

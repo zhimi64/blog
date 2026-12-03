@@ -44,10 +44,10 @@
     
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-    <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="/zh-hant/ddpm_ddim_20250824.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html">
     <meta name="twitter:title" content="執迷的博客 ~ 從DDPM到DDIM：一些擴散模型的必學基礎">
-    <meta name="twitter:description" content="">
+    <meta name="twitter:description" content="文章回顧兩篇重要工作。一個是DDPM，另一個是DDIM. DDPM展現了擴散模型的強大生成能力，圖像質量可與當時主流GAN媲美。它逐步添加噪聲將圖像轉化為噪聲，再訓練神經網絡學習逆向去噪過程。DDPM原本需要上千步迭代生成圖像，效率較低。後續提出的DDIM通過調整採樣軌跡將推理步數壓縮到50-100步，大幅提升實用性。本文會梳理從DDPM到DDIM的關鍵推導過程，統一兩篇文章的數學符號，讓推理過程更加清晰容易理解。">
 
     <!-- Quarto -->
     <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
@@ -59,8 +59,9 @@
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
+    <meta property="og:url" content="https://zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html"/>
     <meta property="og:title" content="執迷的博客 ~ 從DDPM到DDIM：一些擴散模型的必學基礎"/>
-    <meta property="og:description" content=""/>
+    <meta property="og:description" content="文章回顧兩篇重要工作。一個是DDPM，另一個是DDIM. DDPM展現了擴散模型的強大生成能力，圖像質量可與當時主流GAN媲美。它逐步添加噪聲將圖像轉化為噪聲，再訓練神經網絡學習逆向去噪過程。DDPM原本需要上千步迭代生成圖像，效率較低。後續提出的DDIM通過調整採樣軌跡將推理步數壓縮到50-100步，大幅提升實用性。本文會梳理從DDPM到DDIM的關鍵推導過程，統一兩篇文章的數學符號，讓推理過程更加清晰容易理解。"/>
     <meta property="og:image" content=""/>
     
 
@@ -1491,52 +1492,47 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                 <span class="post_category"><a href="/zh-hant/category/%E8%A8%88%E7%AE%97%E6%A9%9F%E8%A6%96%E8%A6%BA.html" rel="bookmark"
                                                title="Permalink to 計算機視覺">[ 計算機視覺 ]</a></span>
                 <span class="post_date">2025-08-24</span>
+                
                 <div><span>Tags : </span>
                     
-                        
-                            <span><a href="/zh-hant/tag/Diffusion-Model.html">#Diffusion Model, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/Variational-Autoencoder.html">#Variational Autoencoder, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/Generative-Model.html">#Generative Model, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/DDPM.html">#DDPM, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/DDIM.html">#DDIM, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E7%94%9F%E6%88%90%E5%BC%8F%E6%A8%A1%E5%9E%8B.html">#生成式模型, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E6%93%B4%E6%95%A3%E6%A8%A1%E5%9E%8B.html">#擴散模型, </a></span>
-                        
+                        <span><a href="/zh-hant/tag/Diffusion-Model.html">#Diffusion Model, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/Variational-Autoencoder.html">#Variational Autoencoder, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/Generative-Model.html">#Generative Model, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/DDPM.html">#DDPM, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/DDIM.html">#DDIM, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E7%94%9F%E6%88%90%E5%BC%8F%E6%A8%A1%E5%9E%8B.html">#生成式模型, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E6%93%B4%E6%95%A3%E6%A8%A1%E5%9E%8B.html">#擴散模型, </a></span>
                     
                 </div>
+                
 
                 <div class="entry-social">
+                    
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
-                                             title="Twitter"
-                                             href="https://twitter.com/share?url=/zh-hant/ddpm_ddim_20250824.html&text=從DDPM到DDIM：一些擴散模型的必學基礎&via="><img
+                                             title="Twitter / X"
+                                             href="https://twitter.com/intent/tweet?url=https%3A//zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html&text=%E5%BE%9EDDPM%E5%88%B0DDIM%EF%BC%9A%E4%B8%80%E4%BA%9B%E6%93%B4%E6%95%A3%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BF%85%E5%AD%B8%E5%9F%BA%E7%A4%8E"><img
                             src="/theme/images/icons/twitter-s.png"></a></span>
-
-                    <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=/zh-hant/ddpm_ddim_20250824.html&hl=fr"
-                                           rel="nofollow"
-                                           onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=/zh-hant/ddpm_ddim_20250824.html&t=從DDPM到DDIM：一些擴散模型的必學基礎"><img
+                                              href="https://www.facebook.com/sharer.php?u=https%3A//zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html&t=%E5%BE%9EDDPM%E5%88%B0DDIM%EF%BC%9A%E4%B8%80%E4%BA%9B%E6%93%B4%E6%95%A3%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BF%85%E5%AD%B8%E5%9F%BA%E7%A4%8E"><img
                             src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=/zh-hant/ddpm_ddim_20250824.html&title=從DDPM到DDIM：一些擴散模型的必學基礎"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A//zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html&title=%E5%BE%9EDDPM%E5%88%B0DDIM%EF%BC%9A%E4%B8%80%E4%BA%9B%E6%93%B4%E6%95%A3%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BF%85%E5%AD%B8%E5%9F%BA%E7%A4%8E"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
                             src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=從DDPM到DDIM：一些擴散模型的必學基礎&amp;body=Viens découvrir un article à propos de [從DDPM到DDIM：一些擴散模型的必學基礎] sur le site de 執迷. /zh-hant/ddpm_ddim_20250824.html"
+                            href="mailto:?subject=%E5%BE%9EDDPM%E5%88%B0DDIM%EF%BC%9A%E4%B8%80%E4%BA%9B%E6%93%B4%E6%95%A3%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BF%85%E5%AD%B8%E5%9F%BA%E7%A4%8E&amp;body=%E5%BE%9EDDPM%E5%88%B0DDIM%EF%BC%9A%E4%B8%80%E4%BA%9B%E6%93%B4%E6%95%A3%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BF%85%E5%AD%B8%E5%9F%BA%E7%A4%8E%20%E2%80%94%20https%3A//zhimi.vercel.app/zh-hant/ddpm_ddim_20250824.html"
                             title="Share by Email" target="_blank"><img
                             src="/theme/images/icons/mail-s.png"></a></span>
                 </div>

@@ -44,10 +44,10 @@
     
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-    <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="/zh-hant/gradient_descent_20240629.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://zhimi.vercel.app/zh-hant/gradient_descent_20240629.html">
     <meta name="twitter:title" content="執迷的博客 ~ 用numpy實現神經網絡梯度下降">
-    <meta name="twitter:description" content="">
+    <meta name="twitter:description" content="梯度下降法（Gradient Descent）構成了現代深度學習技術的基礎。本文通過numpy庫實現梯度下降，不依賴任何深度學習工具，從而展示了梯度下降的底層實現原理。代碼實現了使用多層感知機擬合sin函數，講解了如何做梯度檢查，附帶介紹了多種常見激活函數的梯度推導。">
 
     <!-- Quarto -->
     <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
@@ -59,8 +59,9 @@
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
+    <meta property="og:url" content="https://zhimi.vercel.app/zh-hant/gradient_descent_20240629.html"/>
     <meta property="og:title" content="執迷的博客 ~ 用numpy實現神經網絡梯度下降"/>
-    <meta property="og:description" content=""/>
+    <meta property="og:description" content="梯度下降法（Gradient Descent）構成了現代深度學習技術的基礎。本文通過numpy庫實現梯度下降，不依賴任何深度學習工具，從而展示了梯度下降的底層實現原理。代碼實現了使用多層感知機擬合sin函數，講解了如何做梯度檢查，附帶介紹了多種常見激活函數的梯度推導。"/>
     <meta property="og:image" content=""/>
     
 
@@ -1070,46 +1071,41 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                 <span class="post_category"><a href="/zh-hant/category/%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92.html" rel="bookmark"
                                                title="Permalink to 深度學習">[ 深度學習 ]</a></span>
                 <span class="post_date">2024-06-29</span>
+                
                 <div><span>Tags : </span>
                     
-                        
-                            <span><a href="/zh-hant/tag/%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92.html">#深度學習, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E5%A4%9A%E5%B1%A4%E6%84%9F%E7%9F%A5%E6%A9%9F.html">#多層感知機, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E6%A2%AF%E5%BA%A6%E5%8F%8D%E5%90%91%E5%82%B3%E6%92%AD.html">#梯度反向傳播, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D.html">#梯度下降, </a></span>
-                        
+                        <span><a href="/zh-hant/tag/%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92.html">#深度學習, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E5%A4%9A%E5%B1%A4%E6%84%9F%E7%9F%A5%E6%A9%9F.html">#多層感知機, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E6%A2%AF%E5%BA%A6%E5%8F%8D%E5%90%91%E5%82%B3%E6%92%AD.html">#梯度反向傳播, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D.html">#梯度下降, </a></span>
                     
                 </div>
+                
 
                 <div class="entry-social">
+                    
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
-                                             title="Twitter"
-                                             href="https://twitter.com/share?url=/zh-hant/gradient_descent_20240629.html&text=用numpy實現神經網絡梯度下降&via="><img
+                                             title="Twitter / X"
+                                             href="https://twitter.com/intent/tweet?url=https%3A//zhimi.vercel.app/zh-hant/gradient_descent_20240629.html&text=%E7%94%A8numpy%E5%AF%A6%E7%8F%BE%E7%A5%9E%E7%B6%93%E7%B6%B2%E7%B5%A1%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D"><img
                             src="/theme/images/icons/twitter-s.png"></a></span>
-
-                    <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=/zh-hant/gradient_descent_20240629.html&hl=fr"
-                                           rel="nofollow"
-                                           onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=/zh-hant/gradient_descent_20240629.html&t=用numpy實現神經網絡梯度下降"><img
+                                              href="https://www.facebook.com/sharer.php?u=https%3A//zhimi.vercel.app/zh-hant/gradient_descent_20240629.html&t=%E7%94%A8numpy%E5%AF%A6%E7%8F%BE%E7%A5%9E%E7%B6%93%E7%B6%B2%E7%B5%A1%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D"><img
                             src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=/zh-hant/gradient_descent_20240629.html&title=用numpy實現神經網絡梯度下降"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A//zhimi.vercel.app/zh-hant/gradient_descent_20240629.html&title=%E7%94%A8numpy%E5%AF%A6%E7%8F%BE%E7%A5%9E%E7%B6%93%E7%B6%B2%E7%B5%A1%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
                             src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=用numpy實現神經網絡梯度下降&amp;body=Viens découvrir un article à propos de [用numpy實現神經網絡梯度下降] sur le site de 執迷. /zh-hant/gradient_descent_20240629.html"
+                            href="mailto:?subject=%E7%94%A8numpy%E5%AF%A6%E7%8F%BE%E7%A5%9E%E7%B6%93%E7%B6%B2%E7%B5%A1%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D&amp;body=%E7%94%A8numpy%E5%AF%A6%E7%8F%BE%E7%A5%9E%E7%B6%93%E7%B6%B2%E7%B5%A1%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D%20%E2%80%94%20https%3A//zhimi.vercel.app/zh-hant/gradient_descent_20240629.html"
                             title="Share by Email" target="_blank"><img
                             src="/theme/images/icons/mail-s.png"></a></span>
                 </div>

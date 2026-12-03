@@ -44,10 +44,10 @@
     
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-    <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="/zh-hant/port_mapping_20241201.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://zhimi.vercel.app/zh-hant/port_mapping_20241201.html">
     <meta name="twitter:title" content="執迷的博客 ~ 記錄一些端口映射的配置命令：iptables、ssh和netsh">
-    <meta name="twitter:description" content="">
+    <meta name="twitter:description" content="分別介紹了使用iptables、ssh、netsh命令配置端口映射的方法，講解了如何在不同的操作系統（Linux/Windows）下配置端口映射，介紹了長期或臨時配置端口映射的方法。">
 
     <!-- Quarto -->
     <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
@@ -59,8 +59,9 @@
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
+    <meta property="og:url" content="https://zhimi.vercel.app/zh-hant/port_mapping_20241201.html"/>
     <meta property="og:title" content="執迷的博客 ~ 記錄一些端口映射的配置命令：iptables、ssh和netsh"/>
-    <meta property="og:description" content=""/>
+    <meta property="og:description" content="分別介紹了使用iptables、ssh、netsh命令配置端口映射的方法，講解了如何在不同的操作系統（Linux/Windows）下配置端口映射，介紹了長期或臨時配置端口映射的方法。"/>
     <meta property="og:image" content=""/>
     
 
@@ -796,52 +797,47 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                 <span class="post_category"><a href="/zh-hant/category/%E5%B7%A5%E5%85%B7.html" rel="bookmark"
                                                title="Permalink to 工具">[ 工具 ]</a></span>
                 <span class="post_date">2024-12-01</span>
+                
                 <div><span>Tags : </span>
                     
-                        
-                            <span><a href="/zh-hant/tag/%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84.html">#端口映射, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/SSH.html">#SSH, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/iptables.html">#iptables, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/netsh.html">#netsh, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/Linux.html">#Linux, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/Windows.html">#Windows, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86.html">#反向代理, </a></span>
-                        
+                        <span><a href="/zh-hant/tag/%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84.html">#端口映射, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/SSH.html">#SSH, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/iptables.html">#iptables, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/netsh.html">#netsh, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/Linux.html">#Linux, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/Windows.html">#Windows, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86.html">#反向代理, </a></span>
                     
                 </div>
+                
 
                 <div class="entry-social">
+                    
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
-                                             title="Twitter"
-                                             href="https://twitter.com/share?url=/zh-hant/port_mapping_20241201.html&text=記錄一些端口映射的配置命令：iptables、ssh和netsh&via="><img
+                                             title="Twitter / X"
+                                             href="https://twitter.com/intent/tweet?url=https%3A//zhimi.vercel.app/zh-hant/port_mapping_20241201.html&text=%E8%A8%98%E9%8C%84%E4%B8%80%E4%BA%9B%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84%E7%9A%84%E9%85%8D%E7%BD%AE%E5%91%BD%E4%BB%A4%EF%BC%9Aiptables%E3%80%81ssh%E5%92%8Cnetsh"><img
                             src="/theme/images/icons/twitter-s.png"></a></span>
-
-                    <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=/zh-hant/port_mapping_20241201.html&hl=fr"
-                                           rel="nofollow"
-                                           onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=/zh-hant/port_mapping_20241201.html&t=記錄一些端口映射的配置命令：iptables、ssh和netsh"><img
+                                              href="https://www.facebook.com/sharer.php?u=https%3A//zhimi.vercel.app/zh-hant/port_mapping_20241201.html&t=%E8%A8%98%E9%8C%84%E4%B8%80%E4%BA%9B%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84%E7%9A%84%E9%85%8D%E7%BD%AE%E5%91%BD%E4%BB%A4%EF%BC%9Aiptables%E3%80%81ssh%E5%92%8Cnetsh"><img
                             src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=/zh-hant/port_mapping_20241201.html&title=記錄一些端口映射的配置命令：iptables、ssh和netsh"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A//zhimi.vercel.app/zh-hant/port_mapping_20241201.html&title=%E8%A8%98%E9%8C%84%E4%B8%80%E4%BA%9B%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84%E7%9A%84%E9%85%8D%E7%BD%AE%E5%91%BD%E4%BB%A4%EF%BC%9Aiptables%E3%80%81ssh%E5%92%8Cnetsh"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
                             src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=記錄一些端口映射的配置命令：iptables、ssh和netsh&amp;body=Viens découvrir un article à propos de [記錄一些端口映射的配置命令：iptables、ssh和netsh] sur le site de 執迷. /zh-hant/port_mapping_20241201.html"
+                            href="mailto:?subject=%E8%A8%98%E9%8C%84%E4%B8%80%E4%BA%9B%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84%E7%9A%84%E9%85%8D%E7%BD%AE%E5%91%BD%E4%BB%A4%EF%BC%9Aiptables%E3%80%81ssh%E5%92%8Cnetsh&amp;body=%E8%A8%98%E9%8C%84%E4%B8%80%E4%BA%9B%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84%E7%9A%84%E9%85%8D%E7%BD%AE%E5%91%BD%E4%BB%A4%EF%BC%9Aiptables%E3%80%81ssh%E5%92%8Cnetsh%20%E2%80%94%20https%3A//zhimi.vercel.app/zh-hant/port_mapping_20241201.html"
                             title="Share by Email" target="_blank"><img
                             src="/theme/images/icons/mail-s.png"></a></span>
                 </div>

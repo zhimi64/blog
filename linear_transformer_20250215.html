@@ -44,10 +44,10 @@
     
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-    <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="/linear_transformer_20250215.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://zhimi.vercel.app/linear_transformer_20250215.html">
     <meta name="twitter:title" content="執迷的博客 ~ 【论文精读】Linear Transformer">
-    <meta name="twitter:description" content="">
+    <meta name="twitter:description" content="本文介绍了 Transformer 模型 O(n²) 时空复杂度的痛点，详细解读了 Linear Transformer 如何通过核方法将注意力线性化，实现 O(n) 的训练和推理复杂度，并给出了梯度计算的完整推导。">
 
     <!-- Quarto -->
     <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
@@ -59,8 +59,9 @@
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
+    <meta property="og:url" content="https://zhimi.vercel.app/linear_transformer_20250215.html"/>
     <meta property="og:title" content="執迷的博客 ~ 【论文精读】Linear Transformer"/>
-    <meta property="og:description" content=""/>
+    <meta property="og:description" content="本文介绍了 Transformer 模型 O(n²) 时空复杂度的痛点，详细解读了 Linear Transformer 如何通过核方法将注意力线性化，实现 O(n) 的训练和推理复杂度，并给出了梯度计算的完整推导。"/>
     <meta property="og:image" content=""/>
     
 
@@ -821,48 +822,43 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                 <span class="post_category"><a href="/category/%E7%AE%97%E6%B3%95.html" rel="bookmark"
                                                title="Permalink to 算法">[ 算法 ]</a></span>
                 <span class="post_date">2025-02-15</span>
+                
                 <div><span>Tags : </span>
                     
-                        
-                            <span><a href="/tag/Transformer.html">#Transformer, </a></span>
-                        
-                            <span><a href="/tag/Linear-Transformer.html">#Linear Transformer, </a></span>
-                        
-                            <span><a href="/tag/%E7%B7%9A%E6%80%A7%E6%B3%A8%E6%84%8F%E5%8A%9B.html">#線性注意力, </a></span>
-                        
-                            <span><a href="/tag/RNN.html">#RNN, </a></span>
-                        
-                            <span><a href="/tag/%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92.html">#深度學習, </a></span>
-                        
+                        <span><a href="/tag/Transformer.html">#Transformer, </a></span>
+                    
+                        <span><a href="/tag/Linear-Transformer.html">#Linear Transformer, </a></span>
+                    
+                        <span><a href="/tag/%E7%B7%9A%E6%80%A7%E6%B3%A8%E6%84%8F%E5%8A%9B.html">#線性注意力, </a></span>
+                    
+                        <span><a href="/tag/RNN.html">#RNN, </a></span>
+                    
+                        <span><a href="/tag/%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92.html">#深度學習, </a></span>
                     
                 </div>
+                
 
                 <div class="entry-social">
+                    
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
-                                             title="Twitter"
-                                             href="https://twitter.com/share?url=/linear_transformer_20250215.html&text=【论文精读】Linear Transformer&via="><img
+                                             title="Twitter / X"
+                                             href="https://twitter.com/intent/tweet?url=https%3A//zhimi.vercel.app/linear_transformer_20250215.html&text=%E3%80%90%E8%AE%BA%E6%96%87%E7%B2%BE%E8%AF%BB%E3%80%91Linear%20Transformer"><img
                             src="/theme/images/icons/twitter-s.png"></a></span>
-
-                    <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=/linear_transformer_20250215.html&hl=fr"
-                                           rel="nofollow"
-                                           onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=/linear_transformer_20250215.html&t=【论文精读】Linear Transformer"><img
+                                              href="https://www.facebook.com/sharer.php?u=https%3A//zhimi.vercel.app/linear_transformer_20250215.html&t=%E3%80%90%E8%AE%BA%E6%96%87%E7%B2%BE%E8%AF%BB%E3%80%91Linear%20Transformer"><img
                             src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=/linear_transformer_20250215.html&title=【论文精读】Linear Transformer"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A//zhimi.vercel.app/linear_transformer_20250215.html&title=%E3%80%90%E8%AE%BA%E6%96%87%E7%B2%BE%E8%AF%BB%E3%80%91Linear%20Transformer"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
                             src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=【论文精读】Linear Transformer&amp;body=Viens découvrir un article à propos de [【论文精读】Linear Transformer] sur le site de 執迷. /linear_transformer_20250215.html"
+                            href="mailto:?subject=%E3%80%90%E8%AE%BA%E6%96%87%E7%B2%BE%E8%AF%BB%E3%80%91Linear%20Transformer&amp;body=%E3%80%90%E8%AE%BA%E6%96%87%E7%B2%BE%E8%AF%BB%E3%80%91Linear%20Transformer%20%E2%80%94%20https%3A//zhimi.vercel.app/linear_transformer_20250215.html"
                             title="Share by Email" target="_blank"><img
                             src="/theme/images/icons/mail-s.png"></a></span>
                 </div>

@@ -44,10 +44,10 @@
     
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-    <meta name="twitter:creator" content="">
-    <meta name="twitter:url" content="/zh-hant/lean_logic_20250111.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://zhimi.vercel.app/zh-hant/lean_logic_20250111.html">
     <meta name="twitter:title" content="執迷的博客 ~ Lean语言数学之旅——命題邏輯">
-    <meta name="twitter:description" content="">
+    <meta name="twitter:description" content="介紹了如何在Lean中證明一個定理。命題邏輯涉及命題與命題之間的關係，有時又被稱為零階邏輯。命題指的是一個可以判斷真假的陳述句，根據其真假命題可以分為真命題或假命題。本章介紹了命題邏輯的與、或、非運算在Lean中的實現以及應用方式。文章給出了一些可供練習的習題和參考答案。">
 
     <!-- Quarto -->
     <link href="/theme/css/quarto/quarto.css" rel="stylesheet">
@@ -59,8 +59,9 @@
     <script src="https://cdn.jsdelivr.net/npm/anchor-js@5/anchor.min.js"></script>
 
     <!-- Facebook Meta Data -->
+    <meta property="og:url" content="https://zhimi.vercel.app/zh-hant/lean_logic_20250111.html"/>
     <meta property="og:title" content="執迷的博客 ~ Lean语言数学之旅——命題邏輯"/>
-    <meta property="og:description" content=""/>
+    <meta property="og:description" content="介紹了如何在Lean中證明一個定理。命題邏輯涉及命題與命題之間的關係，有時又被稱為零階邏輯。命題指的是一個可以判斷真假的陳述句，根據其真假命題可以分為真命題或假命題。本章介紹了命題邏輯的與、或、非運算在Lean中的實現以及應用方式。文章給出了一些可供練習的習題和參考答案。"/>
     <meta property="og:image" content=""/>
     
 
@@ -1406,46 +1407,41 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
                 <span class="post_category"><a href="/zh-hant/category/Lean-4.html" rel="bookmark"
                                                title="Permalink to Lean 4">[ Lean 4 ]</a></span>
                 <span class="post_date">2025-01-12</span>
+                
                 <div><span>Tags : </span>
                     
-                        
-                            <span><a href="/zh-hant/tag/Lean.html">#Lean, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E8%87%AA%E5%8B%95%E8%AD%89%E6%98%8E%E5%99%A8.html">#自動證明器, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E6%95%B8%E5%AD%B8.html">#數學, </a></span>
-                        
-                            <span><a href="/zh-hant/tag/%E5%91%BD%E9%A1%8C%E9%82%8F%E8%BC%AF.html">#命題邏輯, </a></span>
-                        
+                        <span><a href="/zh-hant/tag/Lean.html">#Lean, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E8%87%AA%E5%8B%95%E8%AD%89%E6%98%8E%E5%99%A8.html">#自動證明器, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E6%95%B8%E5%AD%B8.html">#數學, </a></span>
+                    
+                        <span><a href="/zh-hant/tag/%E5%91%BD%E9%A1%8C%E9%82%8F%E8%BC%AF.html">#命題邏輯, </a></span>
                     
                 </div>
+                
 
                 <div class="entry-social">
+                    
                     <span class="twitter"><a target="_blank" rel="nofollow"
                                              onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=400,width=700');return false;"
-                                             title="Twitter"
-                                             href="https://twitter.com/share?url=/zh-hant/lean_logic_20250111.html&text=Lean语言数学之旅——命題邏輯&via="><img
+                                             title="Twitter / X"
+                                             href="https://twitter.com/intent/tweet?url=https%3A//zhimi.vercel.app/zh-hant/lean_logic_20250111.html&text=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E5%91%BD%E9%A1%8C%E9%82%8F%E8%BC%AF"><img
                             src="/theme/images/icons/twitter-s.png"></a></span>
-
-                    <span class="gplus"><a target="_blank" title="Google +"
-                                           href="https://plus.google.com/share?url=/zh-hant/lean_logic_20250111.html&hl=fr"
-                                           rel="nofollow"
-                                           onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
-                            src="/theme/images/icons/google-s.png"></a></span>
 
                     <span class="facebook"><a target="_blank" title="Facebook" rel="nofollow"
                                               onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=500,width=700');return false;"
-                                              href="https://www.facebook.com/sharer.php?u=/zh-hant/lean_logic_20250111.html&t=Lean语言数学之旅——命題邏輯"><img
+                                              href="https://www.facebook.com/sharer.php?u=https%3A//zhimi.vercel.app/zh-hant/lean_logic_20250111.html&t=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E5%91%BD%E9%A1%8C%E9%82%8F%E8%BC%AF"><img
                             src="/theme/images/icons/facebook-s.png"></a></span>
 
                     <a target="_blank" title="Linkedin"
-                       href="https://www.linkedin.com/shareArticle?mini=true&url=/zh-hant/lean_logic_20250111.html&title=Lean语言数学之旅——命題邏輯"
+                       href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A//zhimi.vercel.app/zh-hant/lean_logic_20250111.html&title=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E5%91%BD%E9%A1%8C%E9%82%8F%E8%BC%AF"
                        rel="nofollow"
                        onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=450,width=650');return false;"><img
                             src="/theme/images/icons/linkedin-s.png"></a>
 
                     <span class="mail"><a
-                            href="mailto:?subject=Lean语言数学之旅——命題邏輯&amp;body=Viens découvrir un article à propos de [Lean语言数学之旅——命題邏輯] sur le site de 執迷. /zh-hant/lean_logic_20250111.html"
+                            href="mailto:?subject=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E5%91%BD%E9%A1%8C%E9%82%8F%E8%BC%AF&amp;body=Lean%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%A6%E4%B9%8B%E6%97%85%E2%80%94%E2%80%94%E5%91%BD%E9%A1%8C%E9%82%8F%E8%BC%AF%20%E2%80%94%20https%3A//zhimi.vercel.app/zh-hant/lean_logic_20250111.html"
                             title="Share by Email" target="_blank"><img
                             src="/theme/images/icons/mail-s.png"></a></span>
                 </div>
